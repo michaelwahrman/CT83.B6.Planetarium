@@ -1,0 +1,1912 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+
+<p><head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  
+<script>
+  MathJax = {
+    tex: {
+      tags: 'ams' // show equation <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=numbers">numbers</a>
+    }
+  };
+</script>
+<script id="MathJax-script" async src="/MathJax/es5/tex-chtml.js"></script>
+  <title>Astronomy Answers: Positions in the Sky</title>
+  <link rel="StyleSheet" href="../style.css" type="text/css" />
+</head>
+<body>
+<h1 class="title"><a href="../../cgi-bin/glossary.cgi?l=en&amp;o=astronomy">Astronomy</a> Answers<br>Positions in the Sky</h1>
+
+<hr>
+
+</p>
+
+<div><a href="../index.html"><img src="../../pic/pr.gif" width="30" height="30" title="Astronomy Answers" alt="[Astronomy Answers]" class="button"></a>
+<a href="../woordenboek.html"><img src="../../pic/glossary.gif" width="30" height="30" title="Dictionary" alt="[Dictionary]" class="button"></a>
+<a href="../antwoorden/index.html"><img src="../../pic/book.gif" width="30" height="30" title="AnswerBook" alt="[AnswerBook]" class="button"></a>
+<a href="../boom/index.html"><img src="../../pic/tree.gif" width="30" height="30" title="Universe Family Tree" alt="[Universe Family Tree]" class="button"></a>
+<a href="../wetenschap.html"><img src="../../pic/science.gif" width="30" height="30" title="Science" alt="[Science]" class="button"></a>
+<a href="../sterrenhemel/index.html"><img src="../../pic/sterren.gif" width="30" height="30" title="Starry Sky" alt="[Starry Sky]" class="button"></a>
+<a href="../verschijnselen.html"><img src="../../pic/planeet.gif" width="30" height="30" title="Planet Positions" alt="[Planet Positions]" class="button"></a>
+<a href="../reken.html"><img src="../../pic/reken.gif" width="30" height="30" title="Calculate" alt="[Calculate]" class="button"></a>
+<a href="../colofon.html"><img src="../../pic/copybtn.gif" width="30" height="30" title="Colophon" alt="[Colophon]" class="button"></a></div>
+
+<hr>
+
+<div><a href="#1">1. Positions of the Sun and the Planets</a> ... <a href="#1_1">1.1. The Mean Anomaly</a> ... <a href="#1_2">1.2. The True Anomaly</a> ... <a href="#1_3">1.3. The Distance to the Sun</a> ... <a href="#1_4">1.4. The Rectangular Heliocentric Ecliptical Coordinates</a> ... <a href="#1_5">1.5. The Rectangular Geocentric Ecliptical Coordinates</a> ... <a href="#1_6">1.6. The Geocentric Ecliptical Longitude and Latitude</a> ... <a href="#1_7">1.7. The Right Ascension and Declination</a> ... <a href="#1_8">1.8. The Sidereal Time</a> ... <a href="#1_9">1.9. The Hour Angle</a> ... <a href="#1_10">1.10. The Height and Azimuth</a> ... <a href="#1_11">1.11. The Elongation</a> ... <a href="#1_12">1.12. Accuracy</a> ... <a href="#2">2. Application</a> ... <a href="#2_1">2.1. Culmination or Transit</a> ... <a href="#2_2">2.2. Rise and Set</a> ... <a href="#2_3">2.3. Subsolar Point on Earth</a> ... <a href="#2_4">2.4. Sub-X Point on Y</a> ... <a href="#3">3. Approximations</a> ... <a href="#4">4. Position of the Moon</a></div>
+
+<hr>
+
+<p>\(\def\|{&amp;}\DeclareMathOperator{\D}{\bigtriangleup\!}
+\DeclareMathOperator{\d}{\text{d}\!}\)
+</p>
+
+<p>\( \newcommand{\Matrix}[1]{\left( \begin{matrix} #1 \end{matrix}
+\right)} \DeclareMathOperator{\smod}{smod} \)
+</p>
+
+<p>Here it is explained how you can calculate the approximate position of
+the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Sun">Sun</a> or a <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=planet">planet</a> as seen from another <a href="../antwoorden/planeten.html#planet">planet</a>.  <a href="#maan">Further down</a> the page it is explained how you can
+calculate the approximate position of the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Moon">Moon</a> as seen from the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Earth">Earth</a>.
+</p>
+
+
+<h2>
+<a name="1"></a>1. Positions of the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Sun">Sun</a> and the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=planets">Planets</a></h2>
+<p>If you want to calculate the position of a celestial body in the sky
+or as seen from the <a href="../antwoorden/zonpositie.html#sun">Sun</a> (<a href="../../cgi-bin/glossary.cgi?l=en&amp;o=heliocentric">heliocentric</a>), then you need information
+about that body and perhaps about the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Earth">Earth</a>.  Which information you
+need depends on what exactly you want to calculate and how accurate
+the results should be.  This page explains how you can calculate the
+position in the sky as seen from a particular place on <a href="../antwoorden/planeten.html#Earth">Earth</a> or from
+the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=sun">Sun</a> for a celestial body that orbits the <a href="../antwoorden/zon.html#sun">Sun</a> in a circle or
+ellipse.  For this, you need the following information:
+</p>
+
+<p><ul>
+</p>
+
+<li>
+<p>the length \( a \) of the semimajor axis of the orbit, which indicates
+the size of the orbit.  \( a \) should be measured in <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=astronomical">Astronomical</a>
+Units (<a href="../../cgi-bin/glossary.cgi?l=en&amp;o=AU">AU</a>).  Sometimes the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=perihelion">perihelion</a> distance \( q \) is given
+instead of \( a \).  Then you can calculate \( a \) as follows:
+</p>
+
+<p>\begin{equation} a = \frac{q}{1 − e} \end{equation}
+</p>
+
+</li>
+<li>the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=eccentricity">eccentricity</a> \( e \) of the orbit, which indicates the shape
+of the orbit.</li>
+<li>the argument \( ω \) [omega] of the perihelion, which indicates
+how far the perihelion lies beyond the ascending <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=node">node</a> of the orbit.
+Warning: The symbol \( ω \) is also sometimes used for the sum of
+"our" \( ω \) and \( Ω \).  The symbol \( &piv; \) is also sometimes
+used for that sum, and that symbol resembles \( ω \).  We use \( Π = ω
++ Ω \) for that sum.</li>
+<li>the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=ecliptic">ecliptic</a> <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=longitude">longitude</a> \( Ω \) [large omega] of the ascending node
+of the orbit.</li>
+<li>the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=inclination">inclination</a> \( i \) of the orbit, which indicates how far the
+orbit is tilted compared to the <a href="../antwoorden/hemel.html#ecliptic">ecliptic</a>.</li>
+<li>
+<p>the mean <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=anomaly">anomaly</a> \( M_0 \) at a specific date \( d_0 \), which
+indicates the position of the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=planet">planet</a> in its orbit at that date.
+Sometimes \( L_0 = M_0 + Ω + ω \) is given instead of \( M_0 \), and
+sometimes a date \( d_\text{perihelion} \) is given instead when the object
+was in its perihelion (where \( M \) is equal to 0).  Here are the
+transformation formulas:
+</p>
+
+<p>\begin{align}
+   M_0 \| = L_0 − Ω − ω
+\\ M_0 \| = n (d_0 − d_\text{perihelion}) \label{eq:M}
+\end{align}
+</p>
+
+</li>
+<p></ul>
+</p>
+
+<p>In addition, you need the following information:
+</p>
+
+<p><ul start="7">
+</p>
+
+<li>the obliquity \( ε \) [epsilon] of the ecliptic</li>
+<li>your <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=geographical">geographical</a> longitude \( l \) (measured westward from
+Greenwich) and <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=latitude">latitude</a> \( φ \) [phi] (measured northward from the
+<a href="../../cgi-bin/glossary.cgi?l=en&amp;o=equator">equator</a>)</li>
+<li>your <a href="../antwoorden/tijd.html#time">time</a> zone \( t_\text{z} \), measured as the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=number">number</a> of <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=hours">hours</a>
+that you have to add to your local clock time \( t \) to get Universal
+Time (<a href="../../cgi-bin/glossary.cgi?l=en&amp;o=UTC">UTC</a>)</li>
+<p></ul>
+</p>
+
+<p>All in all, you need (besides the desired date and time) 16 separate
+<a href="../../cgi-bin/glossary.cgi?l=en&amp;o=numbers">numbers</a>: 6 to describe the orbit and position of the <a href="../antwoorden/planeten.html#planet">planet</a> in space,
+6 to describe the orbit and position of the Earth in space, and 4 that
+describe the orientation of the Earth and your position on Earth.  If
+you only want to calculate the heliocentric position, then you need
+fewer numbers.
+</p>
+
+<p>The orbital elements of the <a href="../boom/planeet.html#planets">planets</a> (at noon UTC on 1 January 2000, at
+Julian Day 2451545) are listed in the following table (with \( a \)
+measured in AU, and \( i \), \( ω \), \( Ω \), and \( M_0 \) in
+<a href="../../cgi-bin/glossary.cgi?l=en&amp;o=degrees">degrees</a> relative to the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=equinox">equinox</a> of that date).  The numbers in the
+table come from [<a href="../bib.html#b_Meeus">Meeus</a>].  For the major <a href="../antwoorden/planeten.html#planets">planets</a> they are
+based on the
+<a href="https://en.wikipedia.org/wiki/VSOP_(planets)">VSOP87</a>
+model, and for <a href="../antwoorden/planeten.html#Pluto">Pluto</a> they are based on calculations by Goffin, Meeus,
+and Steyaert from 1986.
+</p>
+
+<p>The <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=angles">angles</a> \( i \), \( ω \), and \( Ω \) depend on the orientation of
+the chosen <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=coordinate system">coordinate system</a>.  In this table they are given relative
+to the ecliptic <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=coordinate">coordinate</a> system of the Earth.
+</p>
+
+<p><a name="baanelementen"></a>
+</p>
+
+<p><a name="table1"></a><span class="tabletitle"></span><table title="Planets: Orbital Elements" >
+<tr>
+<th>     </th><th>  \({a}\)  </th><th> \({e}\)  </th><th> \({i}\) </th><th>  \({ω}\)   </th><th>  \({Ω}\)   </th><th> \({M_0}\)</th></tr>
+
+
+
+<tr>
+<td><a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Mercury">Mercury</a>  </td><td align="right"> 0.38710 </td><td align="right">0.20563 </td><td align="right"> 7.005 </td><td align="right">  29.125  </td><td align="right"> 48.331   </td><td align="right">174.795</td></tr>
+
+
+
+<tr>
+<td><a href="../antwoorden/planeten.html#Venus">Venus</a>  </td><td align="right"> 0.72333 </td><td align="right">0.00677 </td><td align="right"> 3.395 </td><td align="right">  54.884  </td><td align="right"> 76.680   </td><td align="right"> 50.416</td></tr>
+
+
+
+<tr>
+<td><a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Earth">Earth</a>  </td><td align="right"> 1.00000 </td><td align="right">0.01671 </td><td align="right"> 0.000 </td><td align="right"> 288.064  </td><td align="right">174.873   </td><td align="right">357.529</td></tr>
+
+
+
+<tr>
+<td><a href="../antwoorden/planeten.html#Mars">Mars</a>  </td><td align="right"> 1.52368 </td><td align="right">0.09340 </td><td align="right"> 1.850 </td><td align="right"> 286.502  </td><td align="right"> 49.558   </td><td align="right"> 19.373</td></tr>
+
+
+
+<tr>
+<td><a href="../antwoorden/planeten.html#Jupiter">Jupiter</a>  </td><td align="right"> 5.20260 </td><td align="right">0.04849 </td><td align="right"> 1.303 </td><td align="right"> 273.867  </td><td align="right">100.464   </td><td align="right"> 20.020</td></tr>
+
+
+
+<tr>
+<td><a href="../antwoorden/planeten.html#Saturn">Saturn</a>  </td><td align="right"> 9.55491 </td><td align="right">0.05551 </td><td align="right"> 2.489 </td><td align="right"> 339.391  </td><td align="right">113.666   </td><td align="right">317.021</td></tr>
+
+
+
+<tr>
+<td><a href="../antwoorden/planeten.html#Uranus">Uranus</a>  </td><td align="right">19.21845 </td><td align="right">0.04630 </td><td align="right"> 0.773 </td><td align="right">  98.999  </td><td align="right"> 74.006   </td><td align="right">141.050</td></tr>
+
+
+
+<tr>
+<td><a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Neptune">Neptune</a>  </td><td align="right">30.11039 </td><td align="right">0.00899 </td><td align="right"> 1.770 </td><td align="right"> 276.340  </td><td align="right">131.784   </td><td align="right">256.225</td></tr>
+
+
+
+<tr>
+<td><a href="../antwoorden/planeten.html#Pluto">Pluto</a>  </td><td align="right">39.543   </td><td align="right">0.2490  </td><td align="right">17.140 </td><td align="right"> 113.768  </td><td align="right">110.307   </td><td align="right"> 14.882</td></tr>
+
+
+</table>
+</p>
+
+<p>For the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Sun">Sun</a>, \( a \) is equal to 0, so also \( x_\text{Sun} =
+y_\text{Sun} = z_\text{Sun} = 0 \) so you can skip steps 1 through 4
+below.
+</p>
+
+<p>The <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=inclination">inclination</a> of the orbit of the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Earth">Earth</a> relative to the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=equinox">equinox</a> of
+the date is zero by definition, so that orbit has no <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=nodes">nodes</a> and the
+value of the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=ecliptic">ecliptic</a> <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=longitude">longitude</a> \( Ω \) of the ascending <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=node">node</a> is
+immaterial.  The value of \( Ω \) that I provide for the <a href="../antwoorden/planeten.html#Earth">Earth</a> in the
+table is the average of the values that you find a few <a href="../antwoorden/tijd.html#years">years</a> before
+and after 1 January 2000, when the inclination (compared to the
+<a href="../antwoorden/zonpositie.html#equinox">equinox</a> of J2000.0) is different from zero.
+</p>
+
+<p>If you multiply the inclination \( i \) by −1, add 180 <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=degrees">degrees</a> to \( Ω
+\), and suitably adjust the argument \( ω \) of the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=perihelion">perihelion</a>, then
+you still have the same orbit (but with the roles of ascending and
+descending nodes exchanged).  For the other <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=planets">planets</a> than the Earth,
+the inclination is very different from zero, so you can always choose
+it to be positive (by applying the factor of −1 when needed).  Only
+for the orbit of the Earth can be inclination be positive or negative,
+and one source can choose to take the future inclination to be
+positive while another source can take the past inclination to be
+positive.
+</p>
+
+<p>When the inclination is very small, then the length of the ascending
+node is not determined very accurately, so the values that different
+sources give for the length of the ascending node of the Earth can
+differ by many degrees (even if you take a possible sign difference
+for the inclination into account) but this does not make much
+difference to the position of the Earth that you calculate using that
+value, because the <a href="../antwoorden/hemel.html#ecliptic">ecliptic</a> <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=latitude">latitude</a> cannot be greater (in absolute
+sense) than the inclination.
+</p>
+
+<p>Here is a table with some more handy <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=numbers">numbers</a> for each <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=planet">planet</a> that
+depend only on the orbital elements.  \( n \) is measured in degrees
+per day, \( a(1−e^2) \) in <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=AU">AU</a>, and \( Π \) in degrees.  These numbers
+are explained later.
+</p>
+
+<p><a name="table2"></a><span class="tabletitle"></span><table title="Planets: Other Orbital Numbers" >
+<tr>
+<th>    </th><th>\({n}\)    </th><th>\({a(1−e^2)}\) </th><th>\({Π}\)</th></tr>
+
+
+
+<tr>
+<td><a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Mercury">Mercury</a> </td><td align="right">4.092317 </td><td align="right">   0.37073   </td><td align="right"> 77.456</td></tr>
+
+
+
+<tr>
+<td><a href="../antwoorden/planeten.html#Venus">Venus</a> </td><td align="right">1.602136 </td><td align="right">   0.72330   </td><td align="right">131.564</td></tr>
+
+
+
+<tr>
+<td><a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Earth">Earth</a> </td><td align="right">0.985608 </td><td align="right">   0.99972   </td><td align="right">102.937</td></tr>
+
+
+
+<tr>
+<td><a href="../antwoorden/planeten.html#Mars">Mars</a> </td><td align="right">0.524039 </td><td align="right">   1.51039   </td><td align="right">336.060</td></tr>
+
+
+
+<tr>
+<td><a href="../antwoorden/planeten.html#Jupiter">Jupiter</a> </td><td align="right">0.083056 </td><td align="right">   5.19037   </td><td align="right"> 14.331</td></tr>
+
+
+
+<tr>
+<td><a href="../antwoorden/planeten.html#Saturn">Saturn</a> </td><td align="right">0.033371 </td><td align="right">   9.52547   </td><td align="right"> 93.057</td></tr>
+
+
+
+<tr>
+<td><a href="../antwoorden/planeten.html#Uranus">Uranus</a> </td><td align="right">0.011698 </td><td align="right">  19.17725   </td><td align="right">173.005</td></tr>
+
+
+
+<tr>
+<td><a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Neptune">Neptune</a> </td><td align="right">0.005965 </td><td align="right">  30.10796   </td><td align="right"> 48.124</td></tr>
+
+
+
+<tr>
+<td><a href="../antwoorden/planeten.html#Pluto">Pluto</a> </td><td align="right">0.003964 </td><td align="right">  37.09129   </td><td align="right">224.075</td></tr>
+
+
+</table>
+</p>
+
+<p>The steps you must follow to calculate the position of a <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=planet">planet</a> as
+seen from <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Earth">Earth</a> at date \( d \) are then:
+</p>
+
+<p><ol>
+</p>
+
+<li>Calculate the mean <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=anomaly">anomaly</a> \( M \) from \( d \), \( M_0 \), \( d_0
+\) and \( a \).</li>
+<li>Calculate the true anomaly \( ν \) [nu] from \( M \) and \( e
+\).</li>
+<li>Calculate the distance \( r \) to the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Sun">Sun</a>, from \( a \), \( e \)
+and \( ν \).</li>
+<li>Calculate the rectangular (= cartesian) <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=heliocentric">heliocentric</a> <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=ecliptic">ecliptic</a>
+<a href="../../cgi-bin/glossary.cgi?l=en&amp;o=coordinates">coordinates</a> \( (x_\text{planet}, y_\text{planet}, z_\text{planet}) \)
+from \( ν \), \( r \), \( ω \), \( Ω \) and \( i \).</li>
+<li>Calculate the rectangular <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=geocentric">geocentric</a> <a href="../antwoorden/hemel.html#ecliptic">ecliptic</a> coordinates \( (x,
+y, z) \) from \( (x_\text{planet}, y_\text{planet}, z_\text{planet})
+\) and \( (x_\text{earth}, y_\text{earth}, z_\text{earth}) \).</li>
+<li>Calculate the geocentric ecliptic <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=longitude">longitude</a> \( λ \) [lambda] and
+<a href="../../cgi-bin/glossary.cgi?l=en&amp;o=latitude">latitude</a> \( β \) [beta] from \( (x, y, z) \).</li>
+<li>Calculate the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=right ascension">right ascension</a> \( α \) [alpha] and <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=declination">declination</a> \( δ
+\) [delta] from \( λ \), \( β \) and the obliquity \( ε \) [epsilon]
+of the ecliptic.</li>
+<li>Calculate the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=sidereal time">sidereal time</a> \( θ \) [theta] from \( t \), your
+<a href="../../cgi-bin/glossary.cgi?l=en&amp;o=geographical">geographical</a> longitude \( l \) and your <a href="../antwoorden/tijd.html#time">time</a> zone \( t_\text{z}
+\).</li>
+<li>Calculate the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=hour angle">hour angle</a> \( H \) from \( α \) and \( θ \).</li>
+<li>Calculate the height \( h \) and the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=azimuth">azimuth</a> \( A \) from \( H \),
+\( δ \) and your geographical latitude \( φ \) [phi].</li>
+<li>You can calculate the <a href="../antwoorden/hemel.html#elongation">elongation</a> \( ψ \) [psi] of the <a href="../antwoorden/planeten.html#planet">planet</a> from
+the geocentric ecliptic coordinates (cartesian or polar) of the <a href="../antwoorden/zonpositie.html#sun">Sun</a>
+and the <a href="../boom/planeet.html#planet">planet</a>.</li>
+<p></ol>
+</p>
+
+<p>If you want to calculate the heliocentric position of a planet, then
+you should take \( (x_\text{planet}, y_\text{planet}, z_\text{planet}) \)
+for \( (x, y, z) \) in step 5.
+</p>
+
+<p>These steps are explained in more detail below.  As an example, we'll
+calculate the position of <a href="../antwoorden/planeten.html#Jupiter">Jupiter</a> at 01:00 <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=hours">hours</a> Central European
+Standard Time (0:00 hours <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=UTC">UTC</a>) on 1 January 2004 from 52° north
+latitude and 5° east longitude (which is near Utrecht in the
+Netherlands).
+</p>
+
+<p>The section about <a href="benaderingen">approximations</a> details
+approximations that provide less accurate results with less
+calculations.
+</p>
+
+<p>WARNING: These calculations are based on the assumption that the
+<a href="../../cgi-bin/glossary.cgi?l=en&amp;o=planets">planets</a> orbit around the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=sun">Sun</a> in elliptical orbits that never change.
+In reality these orbits do change, but slowly and not by much.  These
+formulas are very suitable to determine whether a particular planet
+will be visible at a certain time, or what <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=star">star</a> it will be close to in
+the sky, but not (for example) to calculate whether a particular
+planet will <a href="../antwoorden/verduisteringen.html#eclipse">eclipse</a> a particular <a href="../antwoorden/sterren.html#star">star</a>.  The accuracy of the results of
+these formulas is discussed <a href="#nauwkeurigheid">later</a>.
+</p>
+
+<p>WARNING 2: Make sure that you use the right units for the
+trigonometric functions such as \( \sin \) and \( \arctan \).  In
+computer programs those functions commonly work with radians.  Many
+calculators can be configured to work with <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=degrees">degrees</a> or radians.
+Calculate \( \sin(1) \) with your calculator or computer program.  If
+the result is approximately 0.8415, then the unit is the radian.  If
+the result is approximately 0.01745, then the unit is the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=degree">degree</a>.  To
+transform from degrees to radians, multiply the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=number">number</a> of degrees by
+π/180 ≈ 0.01745329.
+</p>
+
+
+<h3>
+<a name="1_1"></a>1.1. The Mean <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=anomaly">Anomaly</a></h3>
+<p>First, calculate which <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=angle">angle</a> \( n \) the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=planet">planet</a> traverses on average
+per day, as seen from the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Sun">Sun</a>:
+</p>
+
+<p>\begin{equation} n = \frac{0.9856076686°}{a^{3/2}} \label{eq:n}
+\end{equation}
+</p>
+
+<p>and then the mean anomaly \( M \) for date \( d \) (measured in days)
+from the start date \( d_0 \), the mean anomaly \( M_0 \) on the start
+date, and \( n \):
+</p>
+
+<p>\begin{equation} M = M_0 + n (d − d_0) \end{equation}
+</p>
+
+<p>For \( d \) and \( d_0 \) you could very well use Julian Day <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=numbers">Numbers</a>.
+The values of \( n \) for the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=planets">planets</a> are shown in Table <a href="#table2">2</a>.
+</p>
+
+<div class="example">
+<p>0:00 <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=UTC">UTC</a> at 1 January 2004 is 1460.6 days after the <a href="../antwoorden/tijd.html#time">time</a> for which \(
+M_0 \) from the table is valid, so \( d − d_0 \) is equal to 1460.5.
+The mean anomaly of <a href="../antwoorden/planeten.html#Jupiter">Jupiter</a> at the desired time is equal to \(
+M_\text{Jupiter} = 20.020 + 0.083056 × 1460.5 = 141.324° \) and for the
+<a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Earth">Earth</a> it is \( M_\text{Earth} = 357.529 + 0.985608 × 1460.5 = 357.009°
+\) (after subtracting multiples of 360°).
+</p>
+
+</div>
+
+<h3>
+<a name="1_2"></a>1.2. The True <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=anomaly">Anomaly</a></h3>
+<p>The true anomaly \( ν \) [nu] is the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=angle">angle</a> between the line from the
+focus of the orbit (the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Sun">Sun</a>) to the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=perihelion">perihelion</a> of the orbit and the
+line from the focus to the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=planet">planet</a>.  To calculate the true anomaly, you
+need to solve the Equation of <a href="../antwoorden/heelal.html#Kepler">Kepler</a>.  See the
+<a href="../reken/kepler.html">Page about the Equation of
+Kepler</a> about this.
+</p>
+
+<div class="example">
+<p>For <a href="../antwoorden/planeten.html#Jupiter">Jupiter</a>, the true anomaly that goes with \( M_\text{Jupiter} =
+141.324° \) and \( e_\text{Jupiter} = 0.04849 \) is equal to \(
+ν_\text{Jupiter} = 144.637° \).  For the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Earth">Earth</a>, the true anomaly that goes
+with \( M_\text{Earth} = 357.009° \) and \( e_\text{Earth} = 0.01671 \) is
+equal to \( ν_\text{Earth} = 356.907° \).
+</p>
+
+</div>
+
+<h3>
+<a name="1_3"></a>1.3. The Distance to the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Sun">Sun</a></h3>
+<p>The <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=eccentricity">eccentricity</a> \( e \) indicates the shape of the orbit and cannot
+be negative.  If \( e \) is equal to 0, then the orbit is a circle.
+If \( e \) is greater than 0 but less than 1, then the orbit is an
+ellipse.  If \( e \) is equal to 1, then the orbit is a parabola or a
+straight line.  If \( e \) is greater than 1, then the orbit is a
+hyperbola.
+</p>
+
+<p>The size \( a \) of the semimajor axis of the orbit indicates the size
+of the orbit.  For a circular orbit, \( a \) is equal to the distance
+between the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=planet">planet</a> and the <a href="../antwoorden/zonpositie.html#sun">Sun</a>.  For an elliptic orbit, \( a \) is
+equal to half of the length of the longest line segment that fits
+within the ellipse.
+</p>
+
+<p>The distance \( r \) of the <a href="../antwoorden/planeten.html#planet">planet</a> from the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=sun">Sun</a> is:
+</p>
+
+<p>\begin{equation} r = \frac{a (1 − e^2)}{1 + e \cos ν} \end{equation}
+</p>
+
+<p>The values of \( a(1−e^2) \) for the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=planets">planets</a> are shown in Table
+<a href="#table2">2</a>.
+</p>
+
+<div class="example">
+<p>The distance between <a href="../antwoorden/planeten.html#Jupiter">Jupiter</a> and the <a href="../antwoorden/zon.html#sun">Sun</a>, measured in <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=AU">AU</a>, is then
+</p>
+
+<p>\[ r_\text{Jupiter} = \frac{5.19037}{1 + 0.04849 × \cos(144.637°)} =
+5.40406 \]
+</p>
+
+<p>and for the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Earth">Earth</a>
+</p>
+
+<p>\[ r_\text{Earth} = \frac{0.99972}{1 + 0.01671 × \cos(356.907°)} =
+0.98331 \]
+</p>
+
+</div>
+
+<h3>
+<a name="1_4"></a>1.4. The Rectangular <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=heliocentric">Heliocentric</a> <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=ecliptical">Ecliptical</a> <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=coordinates">Coordinates</a></h3>
+<p>We can now calculate the rectangular heliocentric <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=ecliptic">ecliptic</a>
+coordinates, all measured in <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=AU">AU</a>.  Of those, \( x_\text{planet} \) is
+the distance from the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Sun">Sun</a> as measured along the line from the <a href="../antwoorden/zonpositie.html#sun">Sun</a> to
+the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=vernal equinox">vernal equinox</a>, \( y_\text{planet} \) the distance to the line from
+the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=sun">Sun</a> to the vernal <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=equinox">equinox</a>, measured in the plane of the <a href="../antwoorden/hemel.html#ecliptic">ecliptic</a>,
+and \( z_\text{planet} \) the distance above the plane of the ecliptic.
+</p>
+
+<p>\begin{align}
+   x_\text{planet} \| = r (\cos Ω \cos(ω + ν) − \sin Ω \cos i \sin(ω + ν))
+\\ y_\text{planet} \| = r (\sin Ω \cos(ω + ν) + \cos Ω \cos i \sin(ω + ν))
+\\ z_\text{planet} \| = r \sin i \sin(ω + ν)
+\end{align}
+</p>
+
+<div class="example">
+<p>For <a href="../antwoorden/planeten.html#Jupiter">Jupiter</a> we find
+</p>
+
+<p>\begin{align*}
+   x_\text{Jupiter} \| = 5.40406 × (\cos(100.464°) × \cos(273.867° +
+   144.637°)
+\\ \| − \sin(100.464°) × \cos(1.303°) × \sin(273.867° + 144.637°)) =
+   −5.04289
+\\ y_\text{Jupiter} \| = 5.40406 × (\sin(100.464°) × \cos(273.867° +
+   144.637°)
+\\ \| + \cos(100.464°) × \cos(1.303°) × \sin(273.867° + 144.637°)) =
+   1.93965
+\\ z_\text{Jupiter} \| = 5.40406 × \sin(1.303°) × \sin(273.867° + 144.637°) =
+   0.10478
+\end{align*}
+</p>
+
+<p>and for the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Earth">Earth</a>
+</p>
+
+<p>\begin{align*}
+   x_\text{Earth} \| = 0.98331 × (\cos(174.873°) × \cos(288.064°
+\\ \| + 356.907°) − \sin(174.873°) × \cos(0°) × \sin(288.064° +
+   356.907°)) = −0.16811
+\\ y_\text{Earth} \| = 0.98331 × (\sin(174.873°) × \cos(288.064°
+\\ \| + 356.907°) + \cos(174.873°) × \cos(0°) × \sin(288.064° +
+   356.907°)) = 0.96884
+\\ z_\text{Earth} \| = 0.98331 × \sin(0°) × \sin(288.064° + 356.907°) =
+   0.00000
+\end{align*}
+</p>
+
+</div>
+
+<h3>
+<a name="1_5"></a>1.5. The Rectangular <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=geocentric">Geocentric</a> <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=ecliptical">Ecliptical</a> <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=coordinates">Coordinates</a></h3>
+<p>If you have done steps 1 through 4 for the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=planet">planet</a> and also for the
+<a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Earth">Earth</a>, then you have calculated \( x_\text{planet}, y_\text{planet},
+z_\text{planet}, x_\text{Earth}, y_\text{Earth}, z_\text{Earth} \).  Then we
+can calculate the coordinates of the <a href="../antwoorden/planeten.html#planet">planet</a> relative to the <a href="../antwoorden/planeten.html#Earth">Earth</a>,
+measured in <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=AU">AU</a>:
+</p>
+
+<p>\begin{align}
+   x \| = x_\text{planet} − x_\text{Earth}
+\\ y \| = y_\text{planet} − y_\text{Earth}
+\\ z \| = z_\text{planet} − z_\text{Earth}
+\end{align}
+</p>
+
+<div class="example">
+<p>For the rectangular geocentric coordinates of <a href="../antwoorden/planeten.html#Jupiter">Jupiter</a>, measured in AU,
+we find
+</p>
+
+<p>\begin{align*}
+   x \| = −5.04289 − (−0.16811) = −4.87477
+\\ y \| = 1.93965 − 0.96884 = 0.97081
+\\ z \| = 0.10478 − 0.00000 = 0.10478
+\end{align*}
+</p>
+
+</div>
+
+<h3>
+<a name="1_6"></a>1.6. The <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=geocentric">Geocentric</a> <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=ecliptical">Ecliptical</a> <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=longitude">Longitude</a> and <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=latitude">Latitude</a></h3>
+<p>The <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=ecliptic">ecliptic</a> latitude \( β \) [beta] indicates how far the celestial
+body is from the <a href="../antwoorden/hemel.html#ecliptic">ecliptic</a>.  The ecliptic longitude \( λ \) [lambda]
+shows how far the celestial body is from the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=vernal equinox">vernal equinox</a>, measured
+along the ecliptic.  For the distance \( Δ \) [large delta] of the
+<a href="../../cgi-bin/glossary.cgi?l=en&amp;o=planet">planet</a> from the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Earth">Earth</a> we find
+</p>
+
+<p>\begin{equation} Δ = \sqrt{x^2 + y^2 + z^2} \end{equation}
+</p>
+
+<p>and then
+</p>
+
+<p>\begin{align}
+   x \| = Δ \cos λ \cos β
+\\ y \| = Δ \sin λ \cos β
+\\ z \| = Δ \sin β
+\end{align}
+</p>
+
+<p>It follows that
+</p>
+
+<p>\begin{align}
+   λ \| = \arctan(y, x)
+\\ β \| = \arcsin\left( \frac{z}{Δ} \right)
+\end{align}
+</p>
+
+<p>Here, \( \arctan(y, x) \) is the special arc tangent function with two
+arguments that calculates the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=angle">angle</a> between the x axis and the line
+that goes from the point with <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=coordinates">coordinates</a> \( (0,0) \) to the point
+with coordinates \( (x,y) \).  This special arc tangent function is
+usually not available under that name on electronic calculators, but
+is often available in programming languages (with a name like
+"atan2").  Some calculators have a function that transforms
+rectangular coordinates to polar ones (a distance and an angle), and
+you can use that to calculate the angle that goes with \( x \) and \(
+y \), and that angle is \( λ \).  That function often has a name like
+"R→P" or "Pol".  To check: if you enter \( x = 1 \) and \( y = 0 \),
+then it should yield 0 for the angle, if you enter \( x = 0 \) and \(
+y = 1 \) then the result should be 90°, and if you enter \( x = −1 \)
+and \( y = −1 \) then the result should be −135° or 225° (those differ
+by 360° so they indicate the same angle).
+</p>
+
+<p>If that function is not on your calculator or in your programming
+language, then you can use the ordinary arc tangent function, but then
+you have to do some extra work.  In that case, calculate
+</p>
+
+<p>\begin{equation} λ_0 = \arctan\left( \frac{y}{x} \right)
+\end{equation}
+</p>
+
+<p>If \( \sin λ_0 \) has the same sign (plus or minus) as \( y \) and \(
+\cos λ \) the same sign as \( x \), then \( λ = λ_0 \).  Otherwise, \(
+λ = λ_0 + 180° \).
+</p>
+
+<div class="example">
+<p>We find
+</p>
+
+<p>\begin{align*}
+   Δ \| = \sqrt{(−4.87477)^2 + 0.97081^2 + 0.10478^2} = 4.97161
+\\ λ \| = \arctan(0.97081, −4.87477) = 168.737°
+\\ β \| = \arcsin\left( \frac{0.10478}{4.97161} \right) = 1.208°
+\end{align*}
+</p>
+
+</div>
+
+<h3>
+<a name="1_7"></a>1.7. The Right Ascension and <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=declination">Declination</a></h3>
+<p>The axis of rotation of the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Earth">Earth</a> is not at right <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=angles">angles</a> to the plane
+of the orbit of the <a href="../antwoorden/planeten.html#Earth">Earth</a>, so the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=equator">equator</a> of the Earth makes an <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=angle">angle</a>
+with the plane of the orbit of the Earth.  This angle \( ε \)
+[epsilon] is called the obliquity of the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=ecliptic">ecliptic</a> and its value at the
+beginning of 2000 was
+</p>
+
+<p>\begin{equation} ε = 23.4397° \end{equation}
+</p>
+
+<p>The <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=equatorial">equatorial</a> <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=coordinate system">coordinate system</a> in the sky is tied to the rotation
+axis of the Earth.  The equatorial <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=coordinates">coordinates</a> are the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=right ascension">right ascension</a>
+\( α \) [alpha] and the declination \( δ \) [delta].  The declination
+shows how far the body is from the celestial equator and determines
+from which parts of the Earth the object can be visible.  The right
+ascension shows how far the body is from the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=vernal equinox">vernal equinox</a>, as
+measured along the celestial equator, and determines (together with
+other things) when the object is visible.  We have:
+</p>
+
+<p>\begin{align}
+   \sin α \cos δ \| = \sin λ \cos β \cos ε − \sin β \sin ε \label{eq:sinalpha}
+\\ \cos α \cos δ \| = \cos λ \cos β \label{eq:cosalpha}
+\\ δ \| = \arcsin(\sin β \cos ε + \cos β \sin ε \sin λ)
+\end{align}
+</p>
+
+<p>You can combine formulas \ref{eq:sinalpha} and \ref{eq:cosalpha} to:
+</p>
+
+<p>\begin{equation} α = \arctan(\sin λ \cos ε − \tan β \sin ε, \cos λ)
+\label{eq:alpha} \end{equation}
+</p>
+
+<p>where the special arc tangent function was used again that was
+described at step 6.  The right ascension is usually written as a
+<a href="../antwoorden/tijd.html#time">time</a>, with <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=hours">hours</a>, <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=minutes">minutes</a>, and <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=seconds">seconds</a>.  To transform it from a time
+measured in hours to an angle measured in <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=degrees">degrees</a> (so you can use it
+in formulas with things such as sine functions), you should multiply
+it by 15.
+</p>
+
+<div class="example">
+<p>For <a href="../antwoorden/planeten.html#Jupiter">Jupiter</a> we find
+</p>
+
+<p>\begin{align*}
+   α \| = \arctan(\sin(168.737°) × \cos(23.4397°)
+\\ \| − \tan(1.208°) × \sin(23.4397°), \cos(168.737°)) = 170.120° =
+   \text{11h20m29s}
+\\ δ \| = \arcsin(\sin(1.208°) × \cos(23.4397°)
+\\ \| + \cos(1.208°) × \sin(23.4397°) × \sin(168.737°)) = 5.567°
+\end{align*}
+</p>
+
+<p>If you calculate the right ascension, declination, and distance for
+the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Sun">Sun</a> and all <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=planets">planets</a> from the table, then you find
+</p>
+
+<p><a name="table3"></a><span class="tabletitle"></span><table title="Planet Positions on 1-1-2004 at 0 UTC" >
+<tr>
+<th>Name </th><th align="center" colspan="2"><a href="../../cgi-bin/glossary.cgi?l=en&amp;o=right ascension">right ascension</a>   </th><th><a href="../../cgi-bin/glossary.cgi?l=en&amp;o=declination">declination</a></th><th>distance</th></tr>
+
+
+
+<tr>
+<th>     </th><th><a href="../../cgi-bin/glossary.cgi?l=en&amp;o=degrees">degrees</a> </th><th>  <a href="../antwoorden/tijd.html#time">time</a>    </th><th>degrees    </th><th>  <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=AU">AU</a></th></tr>
+
+
+
+<tr>
+<td>Sun  </td><td align="right">280.710 </td><td align="right">18h42m50s </td><td align="right">−23.074    </td><td align="right"> 0.98331</td></tr>
+
+
+
+<tr>
+<td><a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Mercury">Mercury</a>  </td><td align="right">268.693 </td><td align="right">17h54m46s </td><td align="right">−20.296    </td><td align="right"> 0.70403</td></tr>
+
+
+
+<tr>
+<td><a href="../antwoorden/planeten.html#Venus">Venus</a>  </td><td align="right">316.189 </td><td align="right">21h04m45s </td><td align="right">−18.614    </td><td align="right"> 1.3061</td></tr>
+
+
+
+<tr>
+<td><a href="../antwoorden/planeten.html#Mars">Mars</a>  </td><td align="right">  8.335 </td><td align="right"> 0h33m20s </td><td align="right"> +3.660    </td><td align="right"> 1.1115</td></tr>
+
+
+
+<tr>
+<td><a href="../antwoorden/planeten.html#Jupiter">Jupiter</a>  </td><td align="right">170.120 </td><td align="right">11h20m29s </td><td align="right"> +5.567    </td><td align="right"> 4.9716</td></tr>
+
+
+
+<tr>
+<td><a href="../antwoorden/planeten.html#Saturn">Saturn</a>  </td><td align="right">100.256 </td><td align="right"> 6h41m01s </td><td align="right">+22.420    </td><td align="right"> 8.0443</td></tr>
+
+
+
+<tr>
+<td><a href="../antwoorden/planeten.html#Uranus">Uranus</a>  </td><td align="right">333.148 </td><td align="right">22h12m36s </td><td align="right">−11.868    </td><td align="right">20.654</td></tr>
+
+
+
+<tr>
+<td><a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Neptune">Neptune</a>  </td><td align="right">313.525 </td><td align="right">20h54m06s </td><td align="right">−17.459    </td><td align="right">30.973</td></tr>
+
+
+
+<tr>
+<td><a href="../antwoorden/planeten.html#Pluto">Pluto</a>  </td><td align="right">260.277 </td><td align="right">17h21m07s </td><td align="right">−14.497    </td><td align="right">31.700</td></tr>
+
+
+</table>
+</p>
+
+</div>
+
+<h3>
+<a name="1_8"></a>1.8. The <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=sidereal">Sidereal</a> <a href="../antwoorden/tijd.html#time">Time</a></h3>
+<p>Where a celestial body appears to be in the sky for you depends on the
+orientation of the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Earth">Earth</a> at your location compared to the <a href="../antwoorden/sterren.html#stars">stars</a>.  This
+<a href="../../cgi-bin/glossary.cgi?l=en&amp;o=angle">angle</a> is captured in the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=sidereal time">sidereal time</a> \( θ \) (theta).  The sidereal
+time at a certain moment is equal to the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=right ascension">right ascension</a> that <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=transits">transits</a>
+(culminates, passes through the celestial <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=meridian">meridian</a>) at that moment.
+</p>
+
+<p>If \( t \) is the local clock time and \( t_\text{z} \) is how much
+you have to add to the local time to get Universal Time (<a href="../../cgi-bin/glossary.cgi?l=en&amp;o=UTC">UTC</a>), both
+measured in <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=hours">hours</a>, then the sidereal time measured in <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=degrees">degrees</a> is equal
+to
+</p>
+
+<p>\begin{eqnarray}
+   θ \| = \| Θ − l \pmod{360°} \label{eq:sterrentijd}
+\\ Θ \| = \| M_\text{Earth} + Π_\text{Earth} + 15° (t + t_\text{z})
+   \pmod{360°} \label{eq:Θ}
+\end{eqnarray}
+</p>
+
+<p>where \( Θ \) is the sidereal time on the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=prime meridian">prime meridian</a>, and
+</p>
+
+<p>\begin{equation} Π_\text{Earth} = Ω_\text{Earth} + ω_\text{Earth}
+\end{equation}
+</p>
+
+<p>and \( Π_\text{Earth} \) is shown in Table <a href="#table2">2</a>.  The \( t_\text{z}
+\) is equal to −1 <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=hour">hour</a> for Dutch and Belgian standard time (CET,
+Central European Time), and to −2 hours for Dutch and Belgian daylight
+savings time (CEDT, Central European Daylight Savings Time).  It is
+usually close to \( l/15° \) hours (reduced by one extra hour for
+daylight savings time).  The \( \pmod{360°} \) means that you can add
+or subtract multiples of 360°.
+</p>
+
+<p>The sidereal time is often written as a time rather than an angle,
+just like for the right ascension.
+</p>
+
+<p>Eq. \eqref{eq:Θ} is in terms of time \( t \) in units of 1/24th of a
+mean <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=solar">solar</a> day.  On the <a href="../antwoorden/planeten.html#Earth">Earth</a> that unit is equal to 1 hour.  To use
+that formula on other <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=planets">planets</a>, you'd have to measure \( t \) in units
+of 1/24th of the mean solar day of that <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=planet">planet</a>.
+</p>
+
+<p>An alternative for Eq. \eqref{eq:Θ} is
+</p>
+
+<p>\begin{equation} Θ = θ_0 + θ_1 (J − J_{2000}) \pmod{360°} \label{eq:ΘJ}
+\end{equation}
+</p>
+
+<p>where \( J_{2000} = 2451545 \), and for the Earth \( θ_0 = 280.1470°
+\) and \( θ_1 = 360.9856235°/\text{d} \).
+</p>
+
+<div class="example">
+<p>  
+</p>
+
+<p>  With the value of \( Π_\text{Earth} \) from Table <a href="#table2">2</a>, formula
+  \ref{eq:Θ} becomes
+</p>
+
+<p>  
+</p>
+
+<p>  \[ Θ = M_\text{Earth} + 102.937° + 15° (t + t_\text{z}) \pmod{360°} \]
+</p>
+
+<p>  
+</p>
+
+<p>  For 01:00 hours Central European Standard Time we have \( t = 1 \)
+  and \( t_\text{z} = −1 \).  In step 1 we found that \( M_\text{Earth}
+  = 357.009° \).  All in all, we find
+</p>
+
+<p>  
+</p>
+
+<p>  \begin{eqnarray*}
+     Θ \| = \| 357.009° + 102.937° + 15° (1 + (−1)) = 99.946° =
+     \text{6h39m47s}
+  \\ θ \| = \| 99.946° − (−5°) = 104.946°
+  \end{eqnarray*}
+</p>
+
+<p>  
+</p>
+
+<p>  (after subtracting multiples of 360° or 24h).
+</p>
+
+<p>  
+</p>
+
+<p>  For the chosen date and time we had \( J − J_{2000} = 1460.5 \), so
+  Eq. \eqref{eq:ΘJ} yields
+</p>
+
+<p>  
+</p>
+
+<p>  \begin{eqnarray}
+     Θ \| = \| 280.1470° + 360.9856235° × 1460.5 = 527494.650 = 99.650°
+     \pmod{360°}
+  \\ θ \| = \| 99.650° − (−5°) = 104.650°
+  \end{eqnarray}
+</p>
+
+<p>  
+</p>
+
+<p>  This result differs from that of Eq. \eqref{eq:Θ}.  The difference
+  is likely due to the different sources of the orbital elements.
+</p>
+
+<p>  
+</p>
+
+</div>
+
+<h3>
+<a name="1_9"></a>1.9. The <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=hour">Hour</a> <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=angle">Angle</a></h3>
+<p>The <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=hour angle">hour angle</a> \( H \) indicates how far the celestial body has passed
+beyond the celestial <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=meridian">meridian</a>.  If the hour angle is zero, then the
+body <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=transits">transits</a> and is highest in the sky, on the celestial meridian.
+The hour angle is often written as a <a href="../antwoorden/tijd.html#time">time</a> rather than an angle, just
+like for the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=sidereal time">sidereal time</a> and the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=right ascension">right ascension</a>.  That time is
+approximately equal to how long ago the body was highest in the sky.
+</p>
+
+<p>\begin{equation}  \label{eq:H} H = θ − α \end{equation}
+</p>
+
+<div class="example">
+<p>For <a href="../antwoorden/planeten.html#Jupiter">Jupiter</a>, we find
+</p>
+
+<p>\[ H = 104.946° − 170.120° = −65.174° = \text{6h59m47s} −
+\text{11h20m29s} = \text{−4h20m42s} \]
+</p>
+
+<p>so <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Jupiter">Jupiter</a> will be highest in the sky about 4⅓ <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=hours">hours</a> later.
+</p>
+
+</div>
+
+<h3>
+<a name="1_10"></a>1.10. The Height and <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=azimuth">Azimuth</a></h3>
+<p>The position of a celestial body in the sky is specified by its
+<a href="../../cgi-bin/glossary.cgi?l=en&amp;o=altitude">altitude</a> \( h \) above the <a href="../antwoorden/hemel.html#horizon">horizon</a>, and its azimuth \( A \).  The
+altitude is 0° at the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=horizon">horizon</a>, +90° in the <a href="../antwoorden/hemel.html#zenith">zenith</a> (straight over your
+head), and −90° in the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=nadir">nadir</a> (straight down).  The azimuth is the
+direction along the horizon, which we measure from south to west.
+South has azimuth 0°, west +90°, north +180°, and east +270° (or −90°,
+that's the same thing).  The altitude and azimuth are the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=horizontal">horizontal</a>
+<a href="../../cgi-bin/glossary.cgi?l=en&amp;o=coordinates">coordinates</a>.  If the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Earth">Earth</a> had no <a href="../antwoorden/atmosferen.html#atmosphere">atmosphere</a>, then we'd have, for the
+horizontal coordinates:
+</p>
+
+<p>\begin{align}
+   \sin A \cos h \| = \sin H \cos δ \label{eq:sina}
+\\ \cos A \cos h \| = \cos H \cos δ \sin φ − \sin δ \cos φ
+   \label{eq:cosa}
+\\ \label{eq:h} \sin h \| = \sin φ \sin δ + \cos φ \cos δ \cos H
+\end{align}
+</p>
+
+<p>It follows that
+</p>
+
+<p>\begin{align}
+   A \| = \arctan(\sin H, \cos H \sin φ − \tan δ \cos φ) \label{eq:a}
+\\ h \| = \arcsin(\sin φ \sin δ + \cos φ \cos δ \cos H)
+\end{align}
+</p>
+
+<p>where the special arc tangent function is used which was described
+earlier.
+</p>
+
+<p>The atmosphere of the <a href="../antwoorden/planeten.html#Earth">Earth</a> bends <a href="../antwoorden/licht.html#light">light</a> upward a bit so that it seems
+as if celestial bodies are a bit higher in the sky than they would be
+without an atmosphere.  This effect is on average about 0.57° at the
+horizon and decreases rapidly with height.  Moreover, it varies
+significantly close to the horizon, depending on the circumstances in
+the atmosphere.  If you want to apply a correction to \( h \) for this
+refraction, then you can use the following formula (if you measure \(
+h \) in <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=degrees">degrees</a>):
+</p>
+
+<p>\begin{equation} h_\text{apparent} = h + \frac{0.017}{\tan\left( h +
+\frac{10.26}{h + 5.10} \right)} \end{equation}
+</p>
+
+<div class="example">
+<p>For <a href="../antwoorden/planeten.html#Jupiter">Jupiter</a> at 01:00 <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=hours">hours</a> Central European Standard <a href="../antwoorden/tijd.html#time">Time</a> on 1 January
+2004 as seen from 52° north <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=latitude">latitude</a> and 5° east <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=longitude">longitude</a> we find
+</p>
+
+<p>\begin{align*}
+   h \| = \arcsin(\sin(52°) \sin(5.567°) + \cos(52°) \cos(5.567°)
+   \cos(−65.174°)) = 19.495°
+\\ A \| = \arctan(\sin(−65.174°), \cos(−65.174°) \sin(52°) −
+   \tan(5.567°) \cos(52°)) = −73.383°
+\end{align*}
+</p>
+
+<p><a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Jupiter">Jupiter</a> is then about 19.5 degrees above the horizon, about 16 degrees
+south of east.  The correction for refraction is about 0.05°.
+</p>
+
+</div>
+
+<h3>
+<a name="1_11"></a>1.11. The <a href="../antwoorden/hemel.html#elongation">Elongation</a></h3>
+<p>The <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=elongation">elongation</a> \( ψ \) of a <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=planet">planet</a> is a measure for the distance of
+that <a href="../antwoorden/planeten.html#planet">planet</a> from the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Sun">Sun</a> along the sky.  You can measure that distance
+(1) directly between the <a href="../boom/planeet.html#planet">planet</a> and the <a href="../antwoorden/zonpositie.html#sun">Sun</a>, or (2) only along the
+<a href="../../cgi-bin/glossary.cgi?l=en&amp;o=ecliptic">ecliptic</a>.  These two methods in general give slightly different
+values, except for <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=planets">planets</a> that are exactly on the <a href="../antwoorden/hemel.html#ecliptic">ecliptic</a>.
+</p>
+
+<p>If you know the ecliptic <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=longitude">longitude</a> \( λ_\text{Sun} \) of the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=sun">Sun</a> and
+also the ecliptic longitude \( λ \) and <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=latitude">latitude</a> \( β \) of the
+planet, then you can calculate elongation (1) with
+</p>
+
+<p>\begin{equation} ψ_1 = \arccos(\cos β \cos(λ − λ_\text{Sun}))
+\end{equation}
+</p>
+
+<p>Elongation (2) is then equal to
+</p>
+
+<p>\begin{equation} ψ_2 = λ − λ_\text{Sun} \end{equation}
+</p>
+
+<p>It is customary to add or subtract multiples of 360° to or from \( ψ_2
+\) until the value lies between −180° and 180°.  Elongation (1) can
+only be positive or zero, but elongation (2) can be negative, too.
+Positive means "east of the <a href="../antwoorden/zon.html#sun">Sun</a>" and negative "west of the Sun".
+</p>
+
+<p>If you know the cartesian <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=heliocentric">heliocentric</a> ecliptic <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=coordinates">coordinates</a> \(
+(x_\text{Earth}, y_\text{Earth}, z_\text{Earth}) \) of <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Earth">Earth</a> and the
+cartesian <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=geocentric">geocentric</a> ecliptic coordinates \( (x, y, z) \) of the
+planet, then you can calculate elongation (1) also like this:
+</p>
+
+<p>\begin{align}
+   Δ \| = \sqrt{x^2 + y^2 + z^2}
+\\ r_\text{Earth} \| = \sqrt{x_\text{Earth}^2 + y_\text{Earth}^2 + z_\text{Earth}^2}
+\\ ψ_1 \| = \arccos\left( −\frac{x_\text{Earth} x + y_\text{Earth} y +
+   z_\text{Earth} z}{r_\text{Earth} Δ} \right)
+\end{align}
+</p>
+
+<div class="example">
+<p>We found earlier for <a href="../antwoorden/planeten.html#Jupiter">Jupiter</a> that \( λ = 168.737° \) and \( β = 1.208°
+\).  Similarly, we find for the Sun that \( λ_\text{Sun} = 279.844°
+\).  It follows that
+</p>
+
+<p>\begin{align*}
+   ψ_1 \| = \arccos(\cos(1.208°) × \cos(168.737° − 279.844°)) =
+   111.102°
+\\ ψ_2 \| = 168.737° − 279.844° = −111.063°
+\end{align*}
+</p>
+
+<p>Earlier, we found \( (x_\text{Earth,} y_\text{Earth}, z_\text{Earth}) =
+(−0.16811, 0.96884, 0.00000) \) and \( (x, y, z) = (−4.87477, 0.97081,
+0.10478) \) and, from that, \( Δ = 4.97161 \) and \( r_\text{Earth} =
+0.98331 \), and with these we now find
+</p>
+
+<p>\[ ψ_1 = \arccos\left( −\frac{−0.16811 × −4.87477 + 0.96884 × 0.97081
++ 0 × 0.10478}{4.97161 × 0.98331} \right) = 111.102° \]
+</p>
+
+<p>just like before.
+</p>
+
+</div>
+<p><a name="nauwkeurigheid"></a>
+
+<h3>
+<a name="1_12"></a>1.12. Accuracy</h3>
+</p>
+
+<p>How accurate are the results that these formulas yield? I compared
+those results for every day from 1 January 1980 through 1 January 2020
+with the results that you get if you do the calculations using a
+truncated version of the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=VSOP">VSOP</a> theory according to the book
+"<a href="../../cgi-bin/glossary.cgi?l=en&amp;o=astronomical">Astronomical</a> Algorithms" by J. Meeus, who includes the effects of the
+mutual gravitational attraction of the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=planets">planets</a>, of abberation,
+nutation, the travel <a href="../antwoorden/tijd.html#time">time</a> of <a href="../antwoorden/licht.html#light">light</a>, and the difference between <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=UTC">UTC</a> and
+TDT.  The greatest differences are shown in the next table.
+</p>
+
+<p><table title="Planets: Position Calculation Accuracy">
+<tr>
+<th>Name </th><th>  \({α}\)   </th><th> \({δ}\)    </th><th>  \({Δ}\)</th></tr>
+
+
+
+<tr>
+<th>     </th><th><a href="../../cgi-bin/glossary.cgi?l=en&amp;o=degrees">degrees</a>   </th><th>degrees   </th><th>   <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=AU">AU</a></th></tr>
+
+
+
+<tr>
+<td>Sun  </td><td align="right">  0.03    </td><td align="right">  0.01    </td><td align="right">  0.0000</td></tr>
+
+
+
+<tr>
+<td><a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Mercury">Mercury</a>  </td><td align="right">  0.09    </td><td align="right">  0.04    </td><td align="right">  0.0013</td></tr>
+
+
+
+<tr>
+<td><a href="../antwoorden/planeten.html#Venus">Venus</a>  </td><td align="right">  0.17    </td><td align="right">  0.05    </td><td align="right">  0.0008</td></tr>
+
+
+
+<tr>
+<td><a href="../antwoorden/planeten.html#Mars">Mars</a>  </td><td align="right">  0.26    </td><td align="right">  0.07    </td><td align="right">  0.0018</td></tr>
+
+
+
+<tr>
+<td><a href="../antwoorden/planeten.html#Jupiter">Jupiter</a>  </td><td align="right">  0.32    </td><td align="right">  0.12    </td><td align="right">  0.0093</td></tr>
+
+
+
+<tr>
+<td><a href="../antwoorden/planeten.html#Saturn">Saturn</a>  </td><td align="right">  1.08    </td><td align="right">  0.43    </td><td align="right">  0.049</td></tr>
+
+
+
+<tr>
+<td><a href="../antwoorden/planeten.html#Uranus">Uranus</a>  </td><td align="right">  1.00    </td><td align="right">  0.35    </td><td align="right">  0.047</td></tr>
+
+
+
+<tr>
+<td><a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Neptune">Neptune</a>  </td><td align="right">  0.68    </td><td align="right">  0.2     </td><td align="right">  0.072</td></tr>
+
+
+</table>
+</p>
+
+
+<h2>
+<a name="2"></a>2. Application</h2>
+<p><a name="culmination"></a><a name="transit"></a></p>
+
+<h3>
+<a name="2_1"></a>2.1. <a href="#culmination">Culmination</a> or <a href="#transit">Transit</a></h3>
+<p>The <a href="../antwoorden/hemel.html#culmination">culmination</a> or <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=transit">transit</a> of a celestial body is the moment at which
+the body passes through the celestial <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=meridian">meridian</a> and is highest in the
+sky.  The <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=hour angle">hour angle</a> \( H \) of the body is then 0.  From this it
+follows that
+</p>
+
+<p>\begin{equation} θ_\text{transit} = α \end{equation}
+</p>
+
+<p>so
+</p>
+
+<p>\begin{equation} t_\text{transit} = \frac{α + l − M_\text{Earth} −
+Π_\text{Earth}}{15} − t_\text{z} \end{equation}
+</p>
+
+<p>if you measure the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=angles">angles</a> in <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=degrees">degrees</a> and the times in <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=hours">hours</a>.  With the
+values from the Table <a href="#table1">1</a>, this becomes
+</p>
+
+<p>\begin{equation} t_\text{transit} = \frac{α + l − M_\text{Earth}}{15} +
+\text{17h8m15s} \end{equation}
+</p>
+
+<p>if you measure \( t_\text{transit} \) in Universal <a href="../antwoorden/tijd.html#time">Time</a> (<a href="../../cgi-bin/glossary.cgi?l=en&amp;o=UTC">UTC</a>).  For
+Central European Standard Time (which is valid in <a href="../antwoorden/seizoenen.html#winter">winter</a> in most of
+western Europe, including the Netherlands and Belgium) you should add
+1 <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=hour">hour</a>, but for Daylight Savings Time 2 hours.
+</p>
+
+<div class="example">
+<p>For <a href="../antwoorden/planeten.html#Jupiter">Jupiter</a> on 1 January 2004 we found in step 7 that \( α \)
+is equal to 170.120°, and for the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Earth">Earth</a> we found in step 1 that
+\( M_\text{Earth} \) is equal to 357.009°.  For 5° east <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=longitude">longitude</a>
+(\( l = −5) \) we then find
+</p>
+
+<p>\[ t_\text{transit} = \frac{170.120 + (−5) − 357.009}{15} +
+\text{17h8m15s} = \text{4h20m42s} \]
+</p>
+
+<p>so <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Jupiter">Jupiter</a> culminates (is highest in the sky) at 04:21 hours Universal
+Time, which is equivalent to 05:21 hours Central European Standard
+Time.
+</p>
+
+</div>
+
+<h3>
+<a name="2_2"></a>2.2. Rise and Set</h3>
+<p>When the celestial body rises or sets, then it has a particular height
+\( h \) as calculated for an observer on a smooth spherical <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Earth">Earth</a>
+without an <a href="../antwoorden/atmosferen.html#atmosphere">atmosphere</a> and for a celestial body that looks like a
+point.  The <a href="../antwoorden/planeten.html#Earth">Earth</a> does in fact have an atmosphere, and the other
+conditions need not be met, either, so \( h \) need not be equal to 0
+when the celestial body rises or sets.  We therefore define that the
+rise or set happens when \( h \) is equal to some fixed value \( h_0
+\).  This yields:
+</p>
+
+<p>\begin{equation} H_\text{horizon} = \arccos\left( \frac{\sin h_0 − \sin φ \sin
+δ}{\cos φ \cos δ} \right) \end{equation}
+</p>
+
+<p>so
+</p>
+
+<p>\begin{align}
+   t_\text{rise} \| = t_\text{transit} − \frac{H_\text{horizon}}{15}
+\\ t_\text{set} \| = t_\text{transit} + \frac{H_\text{horizon}}{15}
+\end{align}
+</p>
+
+<p>if you measure the times in <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=hours">hours</a> and the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=hour angle">hour angle</a> in <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=degrees">degrees</a>.
+</p>
+
+<div class="example">
+<p>For <a href="../antwoorden/planeten.html#Jupiter">Jupiter</a> we found, in step 7, that \( δ \) is equal to 5.567°.  For
+52° north <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=latitude">latitude</a> (\( φ = 52° \)) and with \( h_0 = 0 \) we then find
+</p>
+
+<p>\begin{align*}
+   H_\text{horizon} \| = \arccos(−\tan(52°) × \tan(5.567°)) = 97.167° =
+   \text{6h28m40s}
+\\ t_\text{rise} \| = t_\text{transit} − \frac{H_\text{horizon}}{15} =
+   \text{5h20m42s} − \text{6h28m40s} = \text{−1h7m58s} =
+   \text{22h52m2s}
+\\ t_\text{set} \| = t_\text{transit} + \frac{H_\text{horizon}}{15} =
+   \text{5h20m42s} + \text{6h28m40s} = \text{11h49m22s}
+\end{align*}
+</p>
+
+<p>I added 24 hours to get the final result for \( t_\text{rise} \), so
+that <a href="../antwoorden/tijd.html#time">time</a> is one on the previous day.  All in all, <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Jupiter">Jupiter</a> is above
+the <a href="../antwoorden/hemel.html#horizon">horizon</a> from 22h52m to 11h49m CET.  There is no point in quoting
+these times more precise than to the nearest <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=minute">minute</a>.
+</p>
+
+</div>
+
+<h3>
+<a name="2_3"></a>2.3. Subsolar Point on <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Earth">Earth</a></h3>
+<p>The subsolar point is the point on <a href="../antwoorden/planeten.html#Earth">Earth</a> from where the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Sun">Sun</a> appears to
+stand straight overhead, in the <a href="../antwoorden/hemel.html#zenith">zenith</a>.  What are the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=geographical">geographical</a>
+<a href="../../cgi-bin/glossary.cgi?l=en&amp;o=coordinates">coordinates</a> of that point?
+</p>
+
+<p>We assume that the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=equatorial">equatorial</a> coordinates \( α, δ \) of the <a href="../antwoorden/zonpositie.html#sun">Sun</a> as
+seen from Earth are already available.  See above for how to calculate
+them.
+</p>
+
+<p>The reverse of Equations \eqref{eq:H} and \eqref{eq:sina}ff is
+</p>
+
+<p>\begin{align}
+   \sin H \cos δ \| = \sin A \cos h
+\\ \cos H \cos δ \| = \cos A \sin φ \cos h + \sin h \cos φ
+\\ \sin δ \| = \sin φ \sin h − \cos φ \cos h \cos A
+\\ H \| = \arctan(\sin A, \cos A \sin φ + \tan h \cos φ)
+\\ θ \| = α + H
+\end{align}
+</p>
+
+<p>In the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=zenith">zenith</a> \( h = 90° \) so \( \sin h = 1 \) and \( \cos h = 0 \)
+and
+</p>
+
+<p>\begin{eqnarray}
+   \sin δ \| = \| \sin φ
+\\ \sin H \cos δ \| = \| 0
+\\ \cos H \cos δ \| = \| \cos φ
+\end{eqnarray}
+</p>
+
+<p>from which follow \( φ = δ \) and \( θ = α \).
+</p>
+
+<p>Rearranging Eq. \eqref{eq:sterrentijd} leads to
+</p>
+
+<p>\begin{equation} l = Θ − θ \pmod{360°} \end{equation}
+</p>
+
+<div class="example">
+<p>  
+</p>
+
+<p>  For the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=sun">Sun</a> we had \( α = 280.710° \) and \( δ = −23.074° \), so for
+  the sub-<a href="../../cgi-bin/glossary.cgi?l=en&amp;o=solar">solar</a> point \( φ = δ = −23.074° \) and \( θ = α = 280.710°
+  \).
+</p>
+
+<p>  
+</p>
+
+<p>  For the Earth we had \( Θ = 99.650° \), so
+</p>
+
+<p>  
+</p>
+
+<p>  \[ l = 99.650° − 280.710° = 178.940° \pmod{360°} \]
+</p>
+
+<p>  
+</p>
+
+<p>  so the subsolar point on Earth at that <a href="../antwoorden/tijd.html#time">time</a> is at <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=latitude">latitude</a> South
+  23.074° and <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=longitude">longitude</a> West 178.940°.
+</p>
+
+<p>  
+</p>
+
+</div>
+
+<h3>
+<a name="2_4"></a>2.4. Sub-X Point on Y</h3>
+<p>At what point on <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=planet">planet</a> Y does object X appear straight overhead, in
+the <a href="../antwoorden/hemel.html#zenith">zenith</a>?  This is the same question as in Sec. <a href="#2_3">2.3</a>, but
+with object X instead of the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Sun">Sun</a> and <a href="../antwoorden/planeten.html#planet">planet</a> Y instead of the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Earth">Earth</a>.
+We calculate this in the same way as for the <a href="../antwoorden/zonpositie.html#sun">Sun</a> and <a href="../antwoorden/planeten.html#Earth">Earth</a>, except
+that we need to know the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=equatorial">equatorial</a> <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=coordinates">coordinates</a> of X relative to the
+equatorial <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=coordinate system">coordinate system</a> <em>tied to the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=equator">equator</a> of <a href="../boom/planeet.html#planet">planet</a> Y</em>
+instead of to the Earth, and likewise for the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=sidereal time">sidereal time</a>.
+</p>
+
+<div class="example">
+<p>  
+</p>
+
+<p>  For example, what is the sub-Earth point on <a href="../antwoorden/planeten.html#Mars">Mars</a> on 0 <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=UTC">UTC</a> at the
+  beginning of January 1st, 2004?  In other words, from what location
+  on <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Mars">Mars</a> does the Earth appear to stand in the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=zenith">zenith</a> then?
+</p>
+
+<p>  
+</p>
+
+</div>
+<p>We adopt the notation from the <a href="zonpositie.html#16">page about
+the position of the Sun</a>.  A subscript \( _q \) indicates the
+Earth-based equatorial <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=coordinate">coordinate</a> system.  A subscript \( _Q \)
+indicates the planet-Y-based equatorial coordinate system.  Likewise,
+subscripts \( _c \) and \( _C \) indicate the Earth-based and
+planet-Y-based <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=ecliptic">ecliptic</a> coordinate systems.
+</p>
+
+<p>Note that "Earth-based" and "planet-Y-based" do not imply that the
+origin of the coordinate system must be at the center of the Earth or
+planet Y, but only that the primary plane of the coordinate system is
+parallel to the relevant plane that is associated with the Earth or
+planet Y.
+</p>
+
+<p>If all we have are the equatorial coordinates \( α_q, δ_q \) of object
+X as seen from planet Y, measured in the Earth-based equatorial
+coordinate system, then we proceed as follows:
+</p>
+
+<p><ol>
+</p>
+
+<p>  <li>
+</p>
+
+<p>    
+</p>
+
+<p>    Find or calculate \( θ_0 \), \( θ_1 \), and \( Π \) for the
+    planet, and also \( C_{Qq} \) for transforming from Earth-based
+    equatorial coordinates to planet-Y-based equatorial coordinates,
+    as described on the aforementioned
+    <a href="zonpositie.html#16">page</a>.
+</p>
+
+<p>    
+</p>
+
+<p>    <div class="example">
+</p>
+
+<p>      
+</p>
+
+<p>      On the <a href="zonpositie.html#16">other page</a> we find \( C_{cq}
+      \) in its Eq. 61.  Using \( ε_0 = 23.4392911° \) for the obliquity
+      of the <a href="../antwoorden/hemel.html#ecliptic">ecliptic</a> for Earth,
+</p>
+
+<p>      
+</p>
+
+<p>      \[ C_{cq} = \Matrix{1 \|  0         \|  0         \\
+                          0 \| +0.9174821 \| +0.3977772 \\
+                          0 \| −0.3977772 \| +0.9174821}
+      \]
+</p>
+
+<p>      
+</p>
+
+<p>      Just after Eq. 79 on that page we find that for Mars
+</p>
+
+<p>      
+</p>
+
+<p>      \[ C_{Qc} = \Matrix{−0.0864092 \| −0.9960834 \| −0.01874317 \\
+                          +0.8907726 \| −0.0688209 \| −0.4492080 \\
+                          +0.4461587 \| −0.0555116 \| +0.8932306}
+      \]
+</p>
+
+<p>      
+</p>
+
+<p>      Combined, these yield
+</p>
+
+<p>      
+</p>
+
+<p>      \[ C_{Qq} = C_{Qc} C_{cq}
+         = \Matrix{−0.0864092 \| −0.9064330 \| −0.4134157 \\
+                   +0.8907726 \| +0.1155427 \| −0.4395157 \\
+                   +0.4461587 \| −0.4062376 \| +0.7974418}
+      \]
+</p>
+
+<p>      
+</p>
+
+<p>      We find \( Π \) for Mars just after Eq. 76 on that page:
+</p>
+
+<p>      
+</p>
+
+<p>      \[ Π = 71.0041° \]
+</p>
+
+<p>      
+</p>
+
+<p>      We find \( θ_0, θ_1 \) for Mars in Table 5 on that page:
+</p>
+
+<p>      
+</p>
+
+<p>      \begin{eqnarray*}
+         θ_0 \| = \| 313.3827°
+      \\ θ_1 \| = \| 350.89198226°/\text{d}
+      \end{eqnarray*}
+</p>
+
+<p>    </div>
+  </li>
+</p>
+
+<p>  <li>
+</p>
+
+<p>    
+</p>
+
+<p>    Calculate the rectangular coordinates \( \vec{r}_q \) of a unit
+    vector in the direction indicated by \( α_q, δ_q \), relative to
+    the Earth-based equatorial coordinate system \( q \):
+</p>
+
+<p>    
+</p>
+
+<p>    \begin{equation} \vec{r}_q = \Matrix{r_{q1} \\ r_{q2} \\ r_{q3}}
+       = \Matrix{
+       \cos α_q \cos δ_q
+    \\ \sin α_q \cos δ_q
+    \\ \sin δ_q
+    } \end{equation}
+</p>
+
+<p>    <div class="example">
+</p>
+
+<p>      
+</p>
+
+<p>      From Table <a href="#table3">3</a> we see that the Earth-based equatorial
+      coordinates of Mars at that <a href="../antwoorden/tijd.html#time">time</a> are \( α_q = 8.335° \), \( δ_q
+      = +3.660° \).  Someone looking at Earth from Mars is looking in
+      exactly the opposite direction than someone looking at Mars from
+      the Earth, so the Earth-based equatorial coordinates of the
+      Earth as seen from Mars are \( α_q = 188.335° \), \( δ_q =
+      −3.660° \).
+</p>
+
+<p>      
+</p>
+
+<p>      Then
+</p>
+
+<p>      
+</p>
+
+<p>      \[ \vec{r}_q = \Matrix{
+         \cos(188.335°) × \cos(−3.660°) \\
+         \sin(188.335°) × \cos(−3.660°) \\
+         \sin(−3.660°)} = \Matrix{−0.9874194 \\ −0.1446650 \\ −0.0638356}
+      \]
+</p>
+
+<p>    </div>
+</p>
+
+<p>  </li>
+</p>
+
+<p>  <li>
+</p>
+
+<p>    
+</p>
+
+<p>    Transform into the planet-Y-based equatorial coordinate system \(
+    Q \):
+</p>
+
+<p>    
+</p>
+
+<p>    \begin{equation} \vec{r}_Q = C_{Qq} \vec{r}_q \end{equation}
+</p>
+
+<p>    <div class="example">
+</p>
+
+<p>      
+</p>
+
+<p>      We find
+</p>
+
+<p>      
+</p>
+
+<p>      \[ \vec{r}_Q
+          = \Matrix{−0.0864092 \| −0.9064330 \| −0.4134157 \\
+                    +0.8907726 \| +0.1155427 \| −0.4395157 \\
+                    +0.4461587 \| −0.4062376 \| +0.7974418}
+            \Matrix{−0.9874194 \\ −0.1446650 \\ −0.0638356}
+          = \Matrix{+0.2428419 \\ −0.8682244 \\ −0.4326826}
+      \]
+</p>
+
+<p>    </div>
+</p>
+
+<p>  </li>
+</p>
+
+<p>  <li>
+</p>
+
+<p>    
+</p>
+
+<p>    Calculate the corresponding spherical coordinates relative to the
+    planet-Y-based equatorial coordinate system:
+</p>
+
+<p>    
+</p>
+
+<p>    \begin{eqnarray}
+       δ_Q \| = \| \arcsin(r_{Q3})
+    \\ α_Q \| = \| \arctan(r_{Q2}, r_{Q1})
+    \end{eqnarray}
+</p>
+
+<p>    <div class="example">
+</p>
+
+<p>      
+</p>
+
+<p>      We find
+</p>
+
+<p>      
+</p>
+
+<p>      \begin{eqnarray*}
+         δ_Q \| = \| \arcsin(−0.4326826) = −25.638°
+      \\ α_Q \| = \| \arctan(−0.8682244, +0.2428419) = 285.626°
+      \end{eqnarray*}
+</p>
+
+<p>    </div>
+</p>
+
+<p>  </li>
+</p>
+
+<p>  <li>
+</p>
+
+<p>    
+</p>
+
+<p>    Now use the equations from Sec. <a href="#2_3">2.3</a> to calculate the
+    sub-X point on planet Y, reading "planet Y" where those equations
+    refer to the Earth, and "object X" where they refer to the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=sun">Sun</a>.
+</p>
+
+<p>    
+</p>
+
+<p>    <div class="example">
+</p>
+
+<p>      
+</p>
+
+<p>      We find <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=geographical">geographical</a> <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=latitude">latitude</a> \( φ = δ_Q = −25.638° \) and
+      <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=sidereal">sidereal</a> time \( θ = α_Q = 285.626° \).  To calculate the
+      geographical <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=longitude">longitude</a> \( l \) we need to know \( Θ \).
+</p>
+
+<p>      
+</p>
+
+<p>      \begin{eqnarray*}
+         Θ \| = \| θ_0 + θ_1 (J − J_{2000}) = 313.3827° + 350.89198226°
+         × 1460.5 = 512791.122791° = 151.123° \pmod{360°}
+      \\ l \| = \| Θ − θ = 151.123° − 285.626° = −134.503 = 225.497°
+         \pmod{360°}
+      \end{eqnarray*}
+</p>
+
+<p>      
+</p>
+
+<p>      so the sub-Earth point on Mars at that date and time is at
+      Martian geographical latitude South 25.638°, and (West)
+      longitude 225.497°.
+</p>
+
+<p>      
+</p>
+
+<p>    </div>
+</p>
+
+<p>  </li>
+</p>
+
+<p></ol>
+</p>
+
+<p><a name="benaderingen"></a>
+
+<h2>
+<a name="3"></a>3. Approximations</h2>
+</p>
+
+<p>There are several approximations that one can make to simplify the
+calculations:
+</p>
+
+<p><ul>
+</p>
+
+<li>approximate the elliptical orbit by a circular one (i.e., set \( e
+\) equal to 0).  Then \( ν = M \) and \( r = a \) so steps 2 and 3
+have become very simple.</li>
+<li>
+<p>assume that the orbit is nearly a circle, so \( e \) is much smaller
+than 1.  Then, approximately,
+</p>
+
+<p>\begin{equation} ν ≈ M + 2 e \sin M + \frac{5}{4} e^2 \sin 2M
+\end{equation}
+</p>
+
+<p>and then step 2 has become simpler.
+</p>
+
+</li>
+<li>
+<p>ignore the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=angle">angle</a> between the plane of the orbit and the plane of the
+orbit of the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Earth">Earth</a> (i.e., set \( i \) equal to 0).  Then step 4
+becomes much simpler, namely
+</p>
+
+<p>\begin{align}
+   x_\text{planet} \| = r \cos(Ω + ω + ν)
+\\ y_\text{planet} \| = r \sin(Ω + ω + ν)
+\\ z_\text{planet} \| = 0
+\end{align}
+</p>
+
+<p>where \( Π = Ω + ω \) and the value of \( Π \) for the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=planets">planets</a> is
+displayed in the table <a href="#table2">2</a>.
+</p>
+
+<p>This held for the <a href="../antwoorden/planeten.html#Earth">Earth</a> anyway (according to our model), so then we
+also have \( β \) equal to 0, and then step 7 becomes
+</p>
+
+<p>\begin{align}
+   α \| = \arctan(\sin λ \cos ε, \cos λ)
+\\ δ \| = \arcsin(\sin ε \sin λ)
+\end{align}
+</p>
+
+</li>
+<li>
+<p>approximate sines and cosines of \( ε \) with polynomials.  That only
+yields short formulas if you also assume that \( i \) is equal to 0
+(which holds, for example, for the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Sun">Sun</a> as seen from Earth).  Then,
+approximately,
+</p>
+
+<p>\begin{align}
+   α \| ≈ λ − \frac{1}{4} ε^2 \sin 2λ
+\\ δ \| ≈ ε \sin λ
+\end{align}
+</p>
+
+</li>
+<li>
+<p>assume that \( h_0 \) is much smaller than 10°.  Then, approximately,
+</p>
+
+<p>\begin{equation} H_\text{horizon} ≈ \arccos(−\tan δ \tan φ) −
+\frac{h_0}{\sqrt{\cos^2 δ − \sin^2 φ}} \end{equation}
+</p>
+
+</li>
+<p></ul>
+</p>
+
+<p>The next table shows the largest differences between the results that
+you get using some of these approximations and the results if you use
+the complete formulas mentioned before the section about
+approximations.  The approximations of which the errors are shown here
+are (1) assume that the orbit is almost a circle, (2) ignore the angle
+between the orbit of the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=planet">planet</a> and the orbit of the Earth, and (3)
+approximate the sines and cosines of \( ε \) with polynomials.  In
+general, approximation 1 yields the greatest reduction in the
+calculation <a href="../antwoorden/tijd.html#time">time</a>.
+</p>
+
+<p><table title="Planets: Position Approximation Accuracy">
+<tr>
+<th>     </th><th align="center" colspan="4">      \({α}\) (<a href="../../cgi-bin/glossary.cgi?l=en&amp;o=degrees">degrees</a>)    </th><th align="center" colspan="4">    \({δ}\) (degrees)     </th><th align="center" colspan="4">    \({Δ}\) (<a href="../../cgi-bin/glossary.cgi?l=en&amp;o=AU">AU</a>)</th></tr>
+
+
+
+<tr>
+<th>     </th><th align="right">1+2+3 </th><th align="right">  1+2  </th><th align="right"> 1    </th><th>none  </th><th align="right">1+2+3 </th><th align="right"> 1+2 </th><th align="right">   1  </th><th> none  </th><th align="right"> 1+2+3  </th><th align="right">  1+2   </th><th align="right">  1     </th><th>none</th></tr>
+
+
+
+<tr>
+<td>Sun  </td><td align="right"> 0.14 </td><td align="right"> 0.032 </td><td align="right">0.032 </td><td align="right">0.032 </td><td align="right"> 0.26 </td><td align="right">0.011</td><td align="right"> 0.011</td><td align="right"> 0.011 </td><td align="right">0.0001  </td><td align="right">0.0001  </td><td align="right">0.0001  </td><td align="right">0.0001</td></tr>
+
+
+
+<tr>
+<td><a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Mercury">Mercury</a>  </td><td align="right"> 2.3  </td><td align="right"> 2.3   </td><td align="right">0.45  </td><td align="right">0.088 </td><td align="right"> 5.0  </td><td align="right">4.9  </td><td align="right"> 0.23 </td><td align="right"> 0.045 </td><td align="right">0.0084  </td><td align="right">0.0084  </td><td align="right">0.0056  </td><td align="right">0.0013</td></tr>
+
+
+
+<tr>
+<td><a href="../antwoorden/planeten.html#Venus">Venus</a>  </td><td align="right"> 3.4  </td><td align="right"> 3.4   </td><td align="right">0.17  </td><td align="right">0.17  </td><td align="right"> 8.2  </td><td align="right">7.9  </td><td align="right"> 0.05 </td><td align="right"> 0.05  </td><td align="right">0.0045  </td><td align="right">0.0045  </td><td align="right">0.00078 </td><td align="right">0.00077</td></tr>
+
+
+
+<tr>
+<td><a href="../antwoorden/planeten.html#Mars">Mars</a>  </td><td align="right"> 2.6  </td><td align="right"> 2.6   </td><td align="right">0.41  </td><td align="right">0.26  </td><td align="right"> 6.3  </td><td align="right">6.5  </td><td align="right"> 0.14 </td><td align="right"> 0.074 </td><td align="right">0.0028  </td><td align="right">0.0028  </td><td align="right">0.0026  </td><td align="right">0.0017</td></tr>
+
+
+
+<tr>
+<td><a href="../antwoorden/planeten.html#Jupiter">Jupiter</a>  </td><td align="right"> 0.87 </td><td align="right"> 0.86  </td><td align="right">0.32  </td><td align="right">0.32  </td><td align="right"> 1.8  </td><td align="right">1.6  </td><td align="right"> 0.12 </td><td align="right"> 0.12  </td><td align="right">0.0095  </td><td align="right">0.0095  </td><td align="right">0.0094  </td><td align="right">0.0093</td></tr>
+
+
+
+<tr>
+<td><a href="../antwoorden/planeten.html#Saturn">Saturn</a>  </td><td align="right"> 1.2  </td><td align="right"> 1.2   </td><td align="right">1.1   </td><td align="right">1.1   </td><td align="right"> 3.2  </td><td align="right">3.0  </td><td align="right"> 0.44 </td><td align="right"> 0.43  </td><td align="right">0.049   </td><td align="right">0.049   </td><td align="right">0.049   </td><td align="right">0.049</td></tr>
+
+
+
+<tr>
+<td><a href="../antwoorden/planeten.html#Uranus">Uranus</a>  </td><td align="right"> 1.1  </td><td align="right"> 0.99  </td><td align="right">1.0   </td><td align="right">1.0   </td><td align="right"> 1.1  </td><td align="right">1.1  </td><td align="right"> 0.35 </td><td align="right"> 0.35  </td><td align="right">0.047   </td><td align="right">0.047   </td><td align="right">0.047   </td><td align="right">0.047</td></tr>
+
+
+
+<tr>
+<td><a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Neptune">Neptune</a>  </td><td align="right"> 1.1  </td><td align="right"> 1.1   </td><td align="right">0.68  </td><td align="right">0.68  </td><td align="right"> 1.4  </td><td align="right">1.4  </td><td align="right"> 0.27 </td><td align="right"> 0.27  </td><td align="right">0.072   </td><td align="right">0.072   </td><td align="right">0.072   </td><td align="right">0.072</td></tr>
+
+
+</table>
+</p>
+
+<p>For example: if you calculate the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=declination">declination</a> \( δ \) of Mecury
+without approximations 1 - 3 (but with the approximation that its
+orbit is a fixed ellipse, which is assumed everywhere on this page),
+then the greatest difference relative to the results of the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=VSOP">VSOP</a>
+theory is 0.045°.  If you use only approximation 1, then it becomes
+0.23°.  If you use approximations 1 and 2, then it becomes 4.9°.  If
+you use approximations 1 - 3 then the greatest difference is 5.0°.
+</p>
+
+<p><a name="maan"/>
+</p>
+
+
+<h2>
+<a name="4"></a>4. Position of the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Moon">Moon</a></h2>
+<p>The position of the <a href="../antwoorden/zonpositie.html#moon">Moon</a> cannot be calculated in the same fashion as
+the positions of the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=planets">planets</a>, because the orbit of the <a href="../boom/maan.html#moon">Moon</a> around the
+<a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Earth">Earth</a> itself spins around with a period of only about 18 <a href="../antwoorden/tijd.html#years">years</a>, so
+that the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=nodes">nodes</a> of the orbit of the <a href="../antwoorden/planeten.html#Earth">Earth</a> shift once around the whole
+<a href="../../cgi-bin/glossary.cgi?l=en&amp;o=ecliptic">ecliptic</a> in that period.  If you want to calculate the position of the
+<a href="../antwoorden/maan.html#moon">Moon</a> very accurately, then you must take into account thousands of
+terms and add them up.  Here, I ignore all of those terms except for
+the very largest ones.
+</p>
+
+<p>Use the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=numbers">numbers</a> from the next table to calculate the mean <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=geocentric">geocentric</a>
+<a href="../antwoorden/hemel.html#ecliptic">ecliptic</a> <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=longitude">longitude</a> \( L \) compared to the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=equinox">equinox</a> of the date, the
+mean <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=anomaly">anomaly</a> \( M \), and the mean distance \( F \) of the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=moon">Moon</a> from
+its ascending <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=node">node</a>, measured in <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=degrees">degrees</a>.  The value of such a quantity
+is equal to \( c_0 + c_1 (d − d_0) \) where \( c_0 \) and \( c_1 \)
+come from the table and \( d − d_0 \) is the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=number">number</a> of days since 1
+January 2000, 12:00 <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=UTC">UTC</a>, just like in the calculations for the
+<a href="../boom/planeet.html#planets">planets</a>.
+</p>
+
+<p><table>
+<tr>
+<th>      </th><th>\({c_0}\) </th><th> \({c_1}\)</th></tr>
+
+
+
+<tr>
+<td>\({L}\) </td><td align="right">218.316 </td><td align="right">13.176396</td></tr>
+
+
+
+<tr>
+<td>\({M}\) </td><td align="right">134.963 </td><td align="right">13.064993</td></tr>
+
+
+
+<tr>
+<td>\({F}\) </td><td align="right"> 93.272 </td><td align="right">13.229350</td></tr>
+
+
+</table>
+</p>
+
+<p>Now calculate the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=geocentric">geocentric</a> <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=ecliptic">ecliptic</a> <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=coordinates">coordinates</a> \( λ \) (<a href="../../cgi-bin/glossary.cgi?l=en&amp;o=longitude">longitude</a>),
+\( β \) (<a href="../../cgi-bin/glossary.cgi?l=en&amp;o=latitude">latitude</a>), and \( Δ \) (distance), with the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=angles">angles</a> in <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=degrees">degrees</a>
+and the distance in kilometers:
+</p>
+
+<p>\begin{align}
+   λ \| = L + 6.289 \sin M
+\\ β \| = 5.128 \sin F
+\\ Δ \| = 385001 − 20905 \cos M
+\end{align}
+</p>
+
+<p>You can now use step 7 and later ones from the method for the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=planets">planets</a>
+to calculate the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=right ascension">right ascension</a> and <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=declination">declination</a> or the height and
+<a href="../../cgi-bin/glossary.cgi?l=en&amp;o=azimuth">azimuth</a>.
+</p>
+
+<div class="example">
+<p>We calculate the position of the <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=Moon">Moon</a> for 0:00 <a href="../../cgi-bin/glossary.cgi?l=en&amp;o=UTC">UTC</a> on 1 January 2004,
+which is 1460.5 days after \( d_0 \).  Then
+</p>
+
+<p>\begin{align*}
+   L \| = 218.316 + 13.176396 × 1460.5 = 19462.44° = 22.44°
+\\ M \| = 134.963 + 13.064993 × 1460.5 = 19216.39° = 136.39°
+\\ F \| = 93.272 + 13.229350 × 1460.5 = 19414.74° = 334.74°
+\end{align*}
+</p>
+
+<p>This yields
+</p>
+
+<p>\begin{align*}
+   λ \| = 22.44 + 6.289 × \sin(136.39°) = 26.78°
+\\ β \| = 5.128 × \sin(334.74°) = −2.19°
+\\ Δ \| = 385001 − 20905 × \cos(136.39°) = 400136 \text{km}
+\end{align*}
+</p>
+
+</div>
+<p>I calculated the position of the <a href="../antwoorden/zonpositie.html#moon">Moon</a> (\( λ \), \( β \), \( Δ \)) for
+every day between 1950 and 2050 according to the above method and also
+according to a much more accurate method (of which the above method
+includes only the very largest terms).  The largest error in \( λ \)
+was 2.57 degrees (standard deviation 1.04 degrees), that in \( β \)
+0.81 degrees (standard deviation 0.31 degrees), and that in \( Δ \)
+7645 km (standard deviation 3388 km).
+</p>
+
+<br clear=left>
+<hr>
+
+<a href="index.html"><img src="../../pic/pr.gif" width="30" height="30" title="AA" alt="[AA]" class="button"></a>
+<br>
+<p>languages: <a href="../../en/reken/hemelpositie.html">[en]</a> <a href="../../nl/reken/hemelpositie.html">[nl]</a>
+</p>
+
+<p><em>//aa.quae.nl/en/reken/hemelpositie.html;
+  
+  <br>Last updated: 2025-07-06
+  
+</em>
+</body>
+
+</html>
+

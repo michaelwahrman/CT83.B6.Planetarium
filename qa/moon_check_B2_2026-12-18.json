@@ -1,0 +1,8 @@
+{
+  "what": "CT83.B2 item 98: our Moon's phase and altitude in the app against JPL Horizons",
+  "when": "2026-12-19 02:03 UT (2026-12-18 21:03 EST), Hayden Planetarium site (lat 40.7813, lon -73.9733)",
+  "app": { "illuminated_percent": 70, "waxing": true, "altitude_deg": 53 },
+  "jpl_horizons": { "illuminated_percent": 68.62, "apparent_elevation_deg": 51.14, "azimuth_deg": 228.32, "file": "research/2026-12-18_jpl-horizons_moon-phase/horizons_moon_2026-12-19_0203UT_hayden.txt" },
+  "difference": { "illuminated_points": 1.4, "altitude_deg": 1.9 },
+  "verdict": "within the known 1-2 deg error of the A2 moon formula (ISSUES I7); the phase percentage uses (1 - cos elongation)/2"
+}

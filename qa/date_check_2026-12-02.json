@@ -1,0 +1,116 @@
+{
+ "source": "JPL Horizons API (DE441), geocentric astrometric RA/Dec ICRF, converted to the J2000 ecliptic; raw replies in research/2026-12-02_jpl-horizons_date-check/",
+ "unit": "degrees between the model and Horizons",
+ "rows": [
+  {
+   "date": "2026-12-02 02:00",
+   "jd": 2461376.58333,
+   "sun": 0,
+   "moon": 1.417,
+   "mercury": 0.004,
+   "venus": 0.003,
+   "mars": 0.001,
+   "jupiter": 0.033,
+   "saturn": 0.08
+  },
+  {
+   "date": "1969-07-20 20:17",
+   "jd": 2440423.34514,
+   "sun": 0.001,
+   "moon": 0.95,
+   "mercury": 0.01,
+   "venus": 0.004,
+   "mars": 0.011,
+   "jupiter": 0.011,
+   "saturn": 0.131
+  },
+  {
+   "date": "1900-01-01 00:00",
+   "jd": 2415020.5,
+   "sun": 0.001,
+   "moon": 0.826,
+   "mercury": 0.002,
+   "venus": 0.007,
+   "mars": 0.002,
+   "jupiter": 0.011,
+   "saturn": 0.141
+  },
+  {
+   "date": "1800-06-01 00:00",
+   "jd": 2378647.5,
+   "sun": 0.003,
+   "moon": 1.766,
+   "mercury": 0.003,
+   "venus": 0.004,
+   "mars": 0.006,
+   "jupiter": 0.061,
+   "saturn": 0.148
+  },
+  {
+   "date": "1600-01-01 00:00 (Greg.)",
+   "jd": 2305447.5,
+   "sun": 0.001,
+   "moon": 1.381,
+   "mercury": 0.006,
+   "venus": 0.004,
+   "mars": 0.011,
+   "jupiter": 0.774,
+   "saturn": 1.279
+  },
+  {
+   "date": "1054-07-04 00:00 (Jul.)",
+   "jd": 2106215.5,
+   "sun": 0.013,
+   "moon": 1.384,
+   "mercury": 0.017,
+   "venus": 0.02,
+   "mars": 0.003,
+   "jupiter": 1.41,
+   "saturn": 4.044
+  },
+  {
+   "date": "3000-01-01 00:00",
+   "jd": 2816787.5,
+   "sun": 0.007,
+   "moon": 0.153,
+   "mercury": 0.002,
+   "venus": 0.003,
+   "mars": 0.059,
+   "jupiter": 1.665,
+   "saturn": 4.496
+  },
+  {
+   "date": "-499-03-21 00:00 (Jul., 500 BC)",
+   "jd": 1538877.5,
+   "sun": 0.169,
+   "moon": 0.253,
+   "mercury": 0.26,
+   "venus": 0.198,
+   "mars": 0.12,
+   "jupiter": 5.129,
+   "saturn": 14.987
+  },
+  {
+   "date": "-2999-01-01 00:00 (Jul., 3000 BC)",
+   "jd": 625673.5,
+   "sun": 0.774,
+   "moon": 2.549,
+   "mercury": 1.435,
+   "venus": 0.985,
+   "mars": 0.559,
+   "jupiter": 5.724,
+   "saturn": 25.57
+  },
+  {
+   "date": "-8999-01-01 00:00 (Jul., 9000 BC)",
+   "jd": -1565826.5,
+   "sun": 3.895,
+   "moon": 14.387,
+   "mercury": 6.222,
+   "venus": 4.694,
+   "mars": 2.782,
+   "jupiter": 15.851,
+   "saturn": 25.959
+  }
+ ]
+}

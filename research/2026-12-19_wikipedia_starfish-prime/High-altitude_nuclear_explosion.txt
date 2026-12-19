@@ -1,0 +1,58 @@
+High-altitude nuclear explosions are the result of nuclear weapons testing within the upper layers of the Earth's atmosphere and in outer space. Several such tests were performed at high altitudes by the United States and the Soviet Union between 1958 and 1962. 
+The Partial Test Ban Treaty was passed in October 1963, ending atmospheric and exoatmospheric nuclear tests. The Outer Space Treaty of 1967 banned the stationing of nuclear weapons in space, in addition to other weapons of mass destruction. The Comprehensive Nuclear-Test-Ban Treaty of 1996  prohibits all nuclear testing; whether over- or underground, underwater or in the atmosphere, but has yet to enter into force as it has  been ratified by some of the states party to the Treaty.
+
+
+== EMP generation ==
+
+The strong electromagnetic pulse (EMP) that results has several components. In the first few tenths of nanoseconds, about a tenth of a percent of the weapon yield appears as powerful gamma rays with energies of one to three mega-electron volts (MeV, a unit of energy). The gamma rays penetrate the atmosphere and collide with air molecules, depositing their energy to produce huge quantities of positive ions and recoil electrons (also known as Compton electrons). These MeV-energy Compton electrons then accelerate and spiral along the Earth's magnetic field lines. The resulting transient electric fields and currents generate electromagnetic emissions in the radio frequency range of 15 MHz to 250 MHz. This high-altitude EMP occurs between 30 and 50 kilometers (19 and 31 miles) above the Earth's surface.
+The potential as an anti-satellite weapon became apparent in August 1958 during Hardtack Teak. The EMP observed at the Apia Observatory at Samoa was four times more powerful than any created by solar storms, while in July 1962 the Starfish Prime test damaged electronics in Honolulu and New Zealand (approximately 1,300 kilometres (810 mi) away), fused 300 street lights on Oahu (Hawaii), set off about 100 burglar alarms, and caused the failure of a microwave repeating station on Kauai, which cut off the sturdy telephone system from the other Hawaiian islands. The radius for an effective satellite kill for the Compton radiation produced by such a nuclear weapon in space was determined to be roughly 80 kilometres (50 mi). Further testing to this end was carried out, and embodied in a Department of Defense program, Program 437.
+
+
+== Drawbacks ==
+
+There are problems with nuclear weapons carried over to testing and deployment scenarios, however. Because of the very large radius associated with nuclear events, it was nearly impossible to prevent indiscriminate damage to other satellites, including one's own satellites.  Starfish Prime produced an artificial radiation belt in space that soon destroyed three satellites (Ariel, TRAAC, and Transit 4B all failed after traversing the radiation belt, while Cosmos V, Injun I and Telstar 1 suffered minor degradation, due to some radiation damage to solar cells, etc.). The radiation dose rate was at least 0.6 Gy/day at four months after Starfish for a well-shielded satellite or crewed capsule in a polar circular earth orbit, which caused NASA concern with regard to its crewed space exploration programs.
+
+
+== Differences from atmospheric tests ==
+
+In general, nuclear effects in space (or very high altitudes) have a qualitatively different display. While an atmospheric nuclear explosion has a characteristic mushroom-shaped cloud, high-altitude and space explosions tend to manifest a spherical 'cloud' until distorted by Earth's magnetic field. The charged particles resulting from the blast are accelerated along the Earth's magnetic field lines to create an auroral display at the conjugate point, which has led documentary maker Peter Kuran to characterize these detonations as 'the rainbow bombs'. The visual effects of a high-altitude or space-based explosion may last longer than atmospheric tests, sometimes in excess of 30 minutes. Heat from the Bluegill Triple Prime shot, at an altitude of 50 kilometers (31 miles), was felt by personnel on the ground at Johnston Atoll, and this test caused retina burns to two personnel at ground zero who were not wearing their safety goggles.
+
+
+== Soviet high-altitude tests ==
+The Soviets detonated four high-altitude tests in 1961 and three in 1962. During the Cuban Missile Crisis in October 1962, both the US and the USSR detonated several high-altitude nuclear explosions as a form of saber rattling.
+The worst effects of a Soviet high-altitude test occurred on 22 October 1962, in the Soviet Project K nuclear tests (ABM System A proof tests) when a 300 kt missile-warhead detonated near Dzhezkazgan at 290-kilometre (180 mi) altitude. The EMP fused 570 kilometres (350 mi) of overhead telephone line with a measured current of 2,500 A, started a fire that burned down the Karaganda power plant, and shut down 1,000 kilometres (620 mi) of shallow-buried power cables between Tselinograd and Alma-Ata.
+
+
+== List of high-altitude nuclear explosions ==
+
+
+== See also ==
+Nuclear weapons testing
+Nuclear electromagnetic pulse
+Operation Argus
+Operation Fishbowl
+Outer Space Treaty
+Partial Test Ban Treaty
+Project Highwater
+Soviet Project K nuclear tests
+
+
+== References ==
+
+
+== External links ==
+"High-altitude nuclear explosions"
+Peter Kuran's Nukes in Space: The Rainbow Bombs Archived 2016-10-10 at the Wayback Machine – documentary film from 1999
+United States high-altitude test experiences – A Review Emphasizing the Impact on the Environment
+Measured EMP waveform data and actual effects from high-altitude nuclear weapons tests by America and Russia
+American and British official analyses of photography from high-altitude nuclear explosions
+US Government Films:
+
+Operation Argus
+Operation Dominic
+Starfish Prime
+Operation Fishbowl
+Operation Dominic – Christmas Island
+Operation Dominic – Johnston Island
+High-Altitude Effects – Phenomenology
+High-Altitude Effects – Systems Interference

@@ -1,0 +1,1090 @@
+IMO INFO(3-25) 1
+International Meteor Organization
+2026 Meteor Shower Calendar
+edited by J¨ urgen Rendtel1
+1 Introduction
+Welcome to the thirty-sixth edition of the International Me teor Organization (IMO) Meteor
+Shower Calendar. Its main goal is to draw the attention of obs ervers to both regularly returning
+meteor showers and to events which may be possible according to model calculations. Additional
+peaks and/or enhanced rates found by observations, and obse rvational evidence of no rate or
+density enhancement at predicted moments are of scientiﬁc i nterest. Rate and timing data may
+help to improve our knowledge about meteoroid streams. We ho pe the Calendar continues to
+be a useful tool to plan your meteor observing activities.
+Video meteor camera networks are collecting data throughout the year. Nevertheless, visual
+observations comprise an important data sample for many sho wers, and the well established
+analysing procedures allow us to derive reliable ﬂux densit y data. Because visual observers are
+more aﬀected by moonlit skies than video cameras, we conside r the moonlight circumstances
+when describing the visibility of meteor showers. For the th ree strongest annual shower peaks
+in 2026, we ﬁnd the Quadrantid peak at Full Moon and moon-free nights for the peaks of the
+Perseids and the Geminids. The η-Aquariid maximum occurs about four days after the Full
+Moon and conditions are also poor for the maximum periods of t he Southern δ-Aquariids, the
+Aurigids and the Ursids. No moonlight disturbance will aﬀect ne ar-maximum observations of the
+April Lyrids, the September ε-Perseids, the October Draconids, the Orionids and the Leon ids.
+The heart of the Calendar is the Working List of Visual Meteor S howers (Table 5, page 25)
+which is continuously updated so that it is the single most ac curate listing available anywhere
+today for visual meteor observing. Nevertheless, it is a Working List which is subject to further
+modiﬁcations, based on the best data we had at the time the Cal endar was written. Observers
+should always check for later changes noted in the IMO’s jour nal WGN or on the IMO website.
+Vice versa, we are always interested to receive information w henever you ﬁnd any anomalies!
+In the Calendar we refer to the shower designation as listed b y the IAU’s Meteor Data Center,
+which has 110 “established showers” (2025 June 13).
+1Based on information in the Meteor Observers Workbook 2014 , edited by J¨ urgen Rendtel (referred to as ‘WB’
+in the Calendar), and “A Comprehensive List of Meteor Showers Obtained from 10 Years of Observations with
+the IMO Video Meteor Network” by Sirko Molau and J¨ urgen Rendtel (refe rred to as ‘VID’ in the Calendar),
+as amended by subsequent discussions and additional material extracte d from data analyses produced since as
+well as publications which are listed in the References in section 8. Masahiro Koseki helped with important
+data concerning the SLY and COM activities. I particularly thank Mik hail Maslov, Mikiya Sato and J´ er´ emie
+Vaubaillon for new information and comments in respect of events in 2026. Hiros hi Ogawa and Chris Steyaert
+evaluated information concerning daytime showers detectable by rad io forward scatter observations. Last but
+not least thanks to Alastair McBeath, Tim Cooper, Robert Lunsford, Mikhai l Maslov, Chris Steyaert and Cis
+Verbeeck for carefully checking the contents.
+2 IMO INFO(3-25)
+Interesting encounters are listed in Table 6a (page 27). Sin ce there is always a possibility of
+completely unexpected events, ideally meteor observing sh ould be performed throughout the
+year. This way we can improve the data for established meteor oid streams covering their entire
+activity periods. Combining data obtained with diﬀerent te chniques improves the reliability of
+derived quantities and is helpful for calibrating purposes .
+Video meteor observations allow us to detect weak sources. An i ncreasing number of conﬁrmed
+radiants provides us with more possibilities to establish r elations between meteoroid streams and
+their parent objects. Some of the sources may produce only si ngle events but no annual recurring
+showers, such as, for example, the June Bo¨ otids, the τ -Herculids or the α-Monocerotids.
+Observing techniques which allow the collection of useful s hower data include visual, video and
+still-imaging along with radar and radio forward scatter me thods. Visual and video data allow
+rate and ﬂux density calculations as well as determination o f the particle size distribution in terms
+of the population index r or the mass index s. Multi-station camera setups provide us with orbital
+data, essential for meteoroid-stream investigations. Sho wers with radiants too near the Sun for
+observing by the various optical methods can be detected by f orward-scatter radio or back-
+scatter radar observations. The list of daytime showers (Ta ble 7) has been updated referring to
+IAU-established showers including comments on their detect ability provided by Hiroshi Ogawa.
+The IMO’s aims are to encourage, collect, analyze, and publi sh combined meteor data obtained
+from sites all over the globe, to improve our understanding o f the meteor activity detectable
+from the Earth’s surface. For best eﬀects, it is recommended that all observers should follow
+the standard IMO observing guidelines when compiling infor mation, and submit those data
+promptly to the appropriate Commission for analysis (conta ct details are at the end of the
+Calendar). Many analyses try to combine data obtained by mor e than one method, extending
+the ranges and coverage but also to calibrate results from di ﬀerent techniques. Thanks to the
+eﬀorts of the many IMO observers worldwide since 1988 that ha ve done this, we have been able
+to achieve as much as we have to date, including keeping the sh ower listings vibrant. This is not
+a matter for complacency however, since it is solely by the co ntinued support of many people
+across the planet that our attempts to construct a better and more complete picture of the
+near-Earth meteoroid ﬂux can proceed.
+Timing predictions are included below on all the more active night-time and daytime shower
+maxima as reliably as possible. However, it is essential to un derstand that in many cases, such
+maxima are not known more precisely than to the nearest degre e of solar longitude. In addition,
+variations in individual showers from year to year mean past returns are only a guide as to when
+even major shower peaks can be expected. As noted already, the information given here may be
+updated and added-to after the Calendar has been published. Some showers are known to show
+particle mass-sorting within their meteoroid streams, so t he radar, radio, still-imaging, video
+and visual meteor maxima may occur at diﬀerent times from one another, and not necessarily
+just in those showers. The majority of data available are for visual shower maxima, so this must
+be borne in mind when employing other observing techniques.
+Whenever you are able to observe, we wish you all a most success ful year’s work and very much
+look forward to receiving your data, whose input is possible via the online form on the IMO’s
+website www.imo.net. Clear skies!
+IMO INFO(3-25) 3
+2 Antihelion Source
+The Antihelion Source (ANT) is a large, roughly oval area of abou t 30 ◦ in right ascension and
+15◦ in declination, centred about 12 ◦ east of the solar opposition point on the ecliptic, hence its
+name. It is not a true shower at all (and therefore has no IAU sh ower number2), but is rather a
+region of sky in which a number of variably, if weakly, active minor showers have their radiants.
+IMO video results have shown that even instrumentally, it wa s impossible to deﬁne distinct and
+constantly observable radiants for many of the showers here ! Thus we recommend observers
+simply to identify meteors from these showers as coming from the ANT alone.
+Apart from this, we have been able to retain the α-Capricornids and particularly the Southern
+δ-Aquariids in July to August as apparently distinguishable sho wers separate from the ANT.
+Later in the year, the Taurid showers dominate the activity f rom the Antihelion region meaning
+the ANT should be considered inactive while the Taurids are und erway, from late September
+into December. To assist observers, a set of charts showing t he location for the ANT and any
+other nearby shower radiants is included here, to complemen t the numerical positions of Table 6,
+while comments on the ANT’s location and likely activity are gi ven in the quarterly summary
+notes.
+3 January to March
+Meteor observers may be able to check on an interesting possi ble minor event just after the
+start of the year. Maslov ﬁnds that meteoroids ejected from comet 255P/Levy in 1897 will
+approach the Earth on January 1 at 12 h46m UT ( λ⊙ = 280 .◦752). Particles which may cause
+meteors will have left the comet at high velocities, and the t rail is thin, hence the activity is
+expected to be low. Unfortunately, bright moonlight will bad ly aﬀect any observations. The
+computed radiant of the slow meteors (18 km/s) is at α = 330 ◦, δ = +60 ◦, which is about 2 ◦
+northwest of ζ Cephei.
+The ﬁrst of the large annual showers, the Quadrantids (010 QUA) , peak on January 3 close to
+21h UT. At this time we ﬁnd the Full Moon near β Geminorum thus illuminating the sky during
+the entire night. Even if the sky is very transparent and moon light is shielded, the number of
+visual shower meteors will be reduced a lot.
+Some meteors of the Comae Berenicids (020 COM) can be observed until end January.
+On 2015 January 10 at 02 h50m UT, radar and video data showed an outburst of the κ-Cancrids
+(793 KCA; radiant at α = 138 ◦, δ = +9 ◦) at λ⊙ = 289 .◦315. Data of the SonotaCo Network
+ﬁnd the shower annually over the past decade around January 10 . There are hints that the
+KCA event of 2015 may have been an enhancement of the o-Leonids (515 OLE). Both are in the
+working list of the IAU MDC and require more data. The outburs t position of the 2015 activity
+is reached on 2026 January 9 near 22 h30m UT (disturbed by the Moon at last quarter). At this
+time, the radiant of the Antihelion source centre is located a t α = 122 ◦, δ = +19 ◦, roughly 20 ◦
+northeast of the KCA radiant; KCA meteors ( V∞ = 47 km/s) are faster than those from the
+ANT ( V∞ = 30 km/s).
+Around January 18 we ﬁnd weak activity of the γ-Ursae Minorids (404 GUM) .
+The ι-Centaurids (919 ICN) – not in our working list – appear to be active annually, albei t
+with fairly low rates. In 2024 Tim Cooper from South Africa rep orted enhanced activity between
+January 21–26. The shower of fast meteors ( V∞ = 64km/s) with a radiant at α = 199 ◦, δ = −39◦
+could beneﬁt from dedicated visual observation; this time w ith no moonlight disturbance.
+2There is an entry in the IAU Meteor Shower DataBase: 1079 ANT = August ν-Taurids. In our Calendar we
+use ANT for the Antihelion meteors only; the 1079 ANT do not cause visually dete ctable activity.
+4 IMO INFO(3-25)
+The α-Centaurids (102 ACE) reach their maximum around February 8 and perhaps later –
+see the ACE description on page 5.
+The ANT’s radiant centre is in south-east Gemini in early January, and c rosses Cancer during
+much of the month, before passing into southern Leo for most o f February. It then shifts through
+southern Virgo during March – see the chart shown below.
+Probable ZHRs will be of the order of 2 to 3 during most of the tim e. Video meteor ﬂux density
+data indicate a slight increase in March around λ⊙ ≈ 355◦ (corresponding to 2026 March 15/16).
+γ-Ursae Minorids (404 GUM)
+Active: January 10–22; Maximum: around January 18 ( λ⊙ = 298 ◦); ZHR ≈ 3;
+Radiant: α = 228 ◦, δ = 67 ◦; Radiant drift: see Table 6; V∞ = 31 km/s; r = 3.0.
+This minor shower has been found in both video
+and visual data recently. It was included in our
+Working List from 2017 onwards, and has been
+observed annually since. Considering the veloc-
+ity, meteors from this far northern radiant should
+be similar to the Ursids in their appearance. All
+data about the activity period and shower param-
+eters should be treated as tentative and require
+further conﬁrmation. New Moon on January 18
+allows undisturbed observations during the entire
+activity period.
+
+IMO INFO(3-25) 5
+α-Centaurids (102 ACE)
+Active: January 31–February 20; Maximum: February 8 ( λ⊙ = 319 .◦4);
+ZHR variable, usually ≈ 6;
+Radiant: α = 211 ◦, δ = −58◦; Radiant drift: see Table 6; V∞ = 58 km/s; r = 2.0.
+The α-Centaurids are mainly known from their
+appearances in 1974 and 1980 when bursts of
+only a few hours’ duration apparently yielded
+ZHRs close to 20–30. The average peak ZHR
+between 1988–2007 was merely 6 though (WB,
+p. 18), albeit coverage has frequently been ex-
+tremely patchy. Signiﬁcant activity was re-
+ported on 2015 February 14 (airborne obser-
+vation) although there was no conﬁrmation of
+an outburst predicted for 2015 February 8. An
+outburst during 2021 February 13–15 associ-
+ated with the γ-Crucids (1047 GCR) might have
+been a return of the α-Centaurids.
+Conditions for visual observations are better for
+the period after the assumed maximum (last
+quarter Moon on Feb 09).
+Further data is needed to obtain information about the strea m which is not clearly detectable
+recently by visual and video observations. The shower’s rad iant is nearly circumpolar for much
+of the sub-equatorial inhabited Earth and is at a useful elev ation from late evening onwards.
+4 April to June
+In this period the meteor rates increase signiﬁcantly, but m uch of the total meteor activity in
+late April into May remains unobservable for optical methods as it is caused by daytime showers
+with their radiants located less than about 30 ◦ distant from the Sun.
+There is a chance to observe meteors originating from comet 249P/LINEAR on April 18
+centred at 14 h42m UT when dust released from the comet in 1969 approaches the Ear th as
+calculated by Maslov. The radiant of the slow meteors (28 km/ s) is at α = 206 ◦, δ = −20◦.
+This is about 8 ◦ SSE from α Vir (Spica). The more favourable locations to observe from cl ose
+to the given time are Australia, New Zealand and parts of Southe ast Asia (no moonlight). Rate
+estimates are diﬃcult, but there may be “a few dozen”. The com et passed its perihelion on 2025
+February 1.
+The maximum of the April Lyrids (006 LYR) is due on April 22. On April 24, the ﬁrst quarter
+Moon will disturb optical observations of the π-Puppid (137 PPU) maximum as their radiant
+is only above the horizon in the evening hours.
+Observations of the maximum of the η-Aquariids (031 ETA) will be disturbed by the gibbous
+waning Moon. Conditions are better for the minor η-Lyrids (145 ELY) with activity around
+May 11. Recent video data indicate that the maximum of the wea k June Bo¨ otids (170 JBO)
+may be expected on June 22.
+According to analyses of visual and video IMO data, the ANT should produce ZHRs of the
+order of 4–5 with insigniﬁcant variations. The radiant area drifts from south-east Virgo through
+6 IMO INFO(3-25)
+Libra in April, then across the northern part of Scorpius to so uthern Ophiuchus in May, and on
+into Sagittarius for much of June (charts below).
+Daytime showers: In the second half of May and throughout June, most of the mete or action
+switches to sources with their radiants in the daylight sky ( see also Table 7 at page 27). Here we
+give the data of the IAU MDC and recent ﬁndings (Ogawa, 2022; 2 023) and some brief comments.
+Shower Maximum λ⊙ (Date)
+IAU MDC Ogawa
+April Piscids (144 APS) 26 .◦0 (Apr 16) 32 .◦6 (Apr 23)
+N. ω-Cetids (152 NOC) 47 .◦8 (May 08) 52 .◦0 (May 13)
+S. ω-Cetids (153 OCE) 48 .◦6 (May 09) 48 .◦8 (May 09)
+S. May Arietids (156 SMA) 52 .◦7 (May 13)
+Arietids (171 ARI) 76 .◦7 (Jun 07) 77 .◦8 (Jun 08)
+ζ-Perseids (172 ZPE) 78 .◦6 (Jun 09) 83 .◦5 (Jun 14)
+β-Taurids (173 BTA) 96 .◦7 (Jun 28)
+IMO INFO(3-25) 7
+For the April Piscids (144 APS) , Ogawa (2022) ﬁnds an activity which seems to be of similar
+strength to the radio Ursids of December in the period λ⊙ = 30 .◦5 − 34 .◦5 and a maximum at
+λ⊙ = 32 .◦6. This diﬀers signiﬁcantly from the values in the IAU MDC dat abase: maximum
+at λ⊙ = 26 ◦ (April 16) or even earlier. This early date is before the start date found by
+Ogawa (2022) and requires observations. Later in May there a re three showers: 152 NOC,
+153 OCE, 156 SMA, with radiants relatively close to one another and overlapping activity periods.
+Therefore it is probably not possible to separate the activi ty of these showers in radio forward
+scatter observations. We may perhaps identify a broad activ ity proﬁle around λ⊙ = 50 ◦ (2026
+May 10/11). The Arietids (171 ARI) is the strongest of the daytime showers, but again we
+ﬁnd an overlap, now with the ζ-Perseids (172 ZPE) between 73◦and 88 ◦. The actual duration
+of the shower(s) is not well known.
+April Lyrids (006 LYR)
+Active: April 14–30; Maximum: April 22, 19 h40m UT ( λ⊙ = 32 .◦32, but may vary – see text);
+ZHR = 18 (can be variable, up to 90);
+Radiant: α = 271 ◦, δ = +34 ◦; Radiant drift: see Table 6;
+V∞ = 49 km/s; r = 2.1.
+The λ⊙ = 32 .◦32 (2026 April 22, 19 h40m UT) timing given here refers to the ideal maximum
+position found in IMO results from 1988–2000. However, the maximum time was variab le from
+year to year. The recent maxima have been found between λ⊙ = 32 .◦2–32 .◦5 (equivalent to 2026
+April 22, 16 h40m to April 23, 00 h00m UT). Usually, the peak activity at the ideal time produced
+higher ZHRs, ≈ 23. It seems that the further the peak happened from the refer ence position,
+the lower the reported ZHRs were, down to ≈ 14 – a relation which needs to be conﬁrmed.
+Further, the shower’s peak length varied. A ZHR of more than ha lf of the peak value was found
+on average for 32.1 hours, but this duration varied between 1 4.8 and 61.7 hours. The best rates
+are normally achieved for just a few hours. The analysis also conﬁrmed that occasionally, as
+their highest rates occurred, the Lyrids produced a brief inc rease in fainter meteors. In 1982 a
+short-lived ZHR of 90 was recorded.
+For 2026 there are no predictions
+for any activity increase from the-
+oretical modelling of this shower
+associated with the long-period
+comet C/1861 G1 (Thatcher).
+Lyrid meteors are best viewed
+from the northern hemisphere,
+but are visible from many sites
+north and south of the equator.
+As the radiant rises during the
+night, watches can be carried out
+usefully after about 22 h30m local
+time from mid-northern sites, but
+only well after midnight from the
+mid-southern hemisphere. The
+Moon reaches its ﬁrst quarter on
+April 24, so will cause no observ-
+ing problems.
+
+8 IMO INFO(3-25)
+η-Lyrids (145 ELY)
+Active: May 5–14; Maximum: May 10 ( λ⊙ = 50 ◦); ZHR = 3;
+Radiant: α = 291 ◦, δ = +43 ◦; Radiant drift: see Table 6; V∞ = 43 km/s; r = 3.0.
+This weak shower is associated with Comet
+C/1983 H1 IRAS-Araki-Alcock. Most of the ob-
+servational data on the shower has come from
+video results which deﬁne the radiant and the
+maximum position reliably.
+Visual data obtained between 2007 and 2021 yield
+an average peak ZHR of 3–4 between λ⊙ = 49 ◦
+and 50 ◦. Care needs to be taken to separate any
+potential η-Lyrids from the sporadics. The ra-
+diant area is usefully on-view all night from the
+northern hemisphere (primarily). The maximum
+occurs after the last quarter of the Moon, so the
+circumstances to observe meteors of the shower
+are reasonably good.
+June-Bo¨ otids (170 JBO)
+Active: June 22–July 2; Maximum: June 22, 01 h UT ( λ⊙ = 90 .◦3);
+ZHR = variable, 0–100+;
+Radiant: α = 221 ◦, δ = +48 ◦; Radiant drift: see Table 6; V∞ = 18 km/s; r = 2.2.
+This shower is known for its returns of 1998 and
+2004. The return predicted in 2010 yielded a
+poorly established ZHR < 10 on June 23–24.
+Prior to 1998, only three more probable returns
+had been detected, in 1916, 1921 and 1927 (how-
+ever, with diﬀerent reliability).
+The orbit of the parent comet 7P/Pons-Winnecke
+(orbital period about 6.3 years, last perihelion
+passage on 2021 May 27) currently lies around
+0.23 astronomical units outside the Earth’s at its
+closest approach.
+The 1998 and 2004 events resulted from meteoroids ejected fr om the comet in the past when
+the comet was still in a diﬀerent orbit. For the 2026 return, t here are no predictions of peculiar
+activity published. Nevertheless, we encourage all observe rs to monitor throughout the proposed
+period, in case of any activity. From mid-northerly latitud es the radiant is observable almost all
+night, but the prolonged – in some places continuous – twilig ht overnight keeps the useable time
+short. Koseki reported that recent video meteor observatio ns of the SonotaCo and GMN show
+weak activity of the June-Bo¨ otids annually. A maximum occur s at λ⊙ = 90 .◦3, i.e. 2026 June
+22, 01 h UT with a radiant near α = 221 ◦, δ = +48 ◦. Activity from the radiant known from the
+1998 and 2004 events is currently not observable. So observe rs should try to cover not only the
+given time but also the adjacent intervals.
+IMO INFO(3-25) 9
+5 July to September
+The ANT is the chief focus for visual attention in the ﬁrst half of July , as its radiant area moves
+steadily through eastern Sagittarius, then across norther n Capricornus into southwest Aquarius
+(see chart below). ZHRs for most of the month should be ≈ 2 to 3. From around September 20,
+the Southern Taurids (002 STA) eﬀectively take over the near-ecliptic activity from the ANT
+through to December (see chart on page 17).
+Some weak activity July Pegasids (175 JPE) is possible around July 10. After mid-July the
+large ANT radiant area overlaps that of the minor α-Capricornids (001 CAP) into August,
+but the lower apparent velocity of the CAP allows observers to separate the two. The stronger
+and faster Southern δ-Aquariids (005 SDA) should be distinguishable from the ANT as
+well. The end-July period when the highest CAP and SDA rates are due, is close to Full Moon.
+On 2016 July 28 at 00 h07m UT ( λ⊙ = 125 .◦132) the July γ-Draconids (184 GDR) produced
+an outburst detected by radar and video observations. The sa me position is reached in 2026 on
+July 28 near 13 h UT (this time close to the Full Moon). Although no extra activit y was observed
+in 2017 – 2024, it may be worth checking because SonotaCo Netwo rk observations indicate that
+the GDR is an annual shower with a sharp but variable maximum f rom year to year (Koseki,
+2020). The radiant of the slow meteors ( V∞ = 27 km/s) is at α = 280 ◦, δ = +51 ◦.
+The η-Eridanids (191 ERI) are expected to reach a weak maximum around August 7. The
+next maximum is that of the Perseids (007 PER) on August 13, followed by the κ-Cygnid
+(012 KCG) activity. New Moon on August 12 provides good circumstances fo r the observation
+around the maxima of these three showers. Full Moon on August 2 8 will badly aﬀect observations
+of the Aurigid (206 AUR) maximum in the night August 31 – September 1.
+Model calculations of Maslov hint at possible weak activity of the χ-Capricornids (420
+CCA) on September 9. The Earth may encounter dust released from co met 45P/Honda-Mrkos-
+Pajduˇ s´ akov´ a which is associated with the shower at 22h17m UT. Meteoroids should have left the
+comet at high ejection velocities to come close to the Earth’ s orbit. Therefore the number of
+visible meteors is expected to be low or even zero. Since ther e is no moonlight eﬀect, it is worth
+checking what happens. The radiant of the fast meteors (65 km /s) is at α = 344 ◦, δ = −3◦.
+Conditions are good to record the maximum of the September ε-Perseids (208 SPE) on
+September 9/10 and to check for any additional activity that may be possible, according to
+recent modelling (details on page 12).
+10 IMO INFO(3-25)
+The ε-Eridanids (209 EER) – not to be mixed up with the η-Eridanids (191 ERI) – seem to
+be related to comet C/1841 L1 Klinkerfues. The possible weak activity from the 1216 trail on
+2025 September 12 mentioned in the previous Calendar still h as to come. Since the period has
+no moonlight in 2026, it may be of interest to obtain some refe rence observations.
+Activity from the region Auriga-Lynx should be recorded as September Lyncids (081 SLY)
+between mid September and mid October.
+For radio observers , daytime activity decreases (see remarks to Table 7 on page 2 7). We may
+detect the κ-Leonids (212 KLE) at λ⊙ = 183 ◦ (September 25) as another established daytime
+shower. The Daytime Sextantid (221 DSX) maximum follows at λ⊙ = 188 ◦ (October 1).
+Very few meteors of this shower may also be detected by optica l methods.
+July Pegasids (175 JPE)
+Active: July 1–20, Maximum: July 10, λ⊙ = 108 ◦; ZHR = 3;
+Radiant: α = 347 ◦, δ = 11 ◦; Radiant drift: see Table 6; V∞ = 63 km/s; r = 3.0.
+Meteors of this essentially northern shower have been
+observed repeatedly, and the shower was described in
+the 1995 edition of the IMO’s Meteor Observer Hand-
+book. Recent video meteor data (VID as well as
+Koseki, 2021) suggest an activity period which may
+extend well over the end given here, perhaps to end-
+July or into early August.
+The radiant is above the horizon all night for observers
+at mid-northern latitudes, with conditions best after
+local midnight. Meteors of this shower appear fast.
+The Moon reaches its last quarter on July 7 so that
+most of the activity can be observed with no distur-
+bances.
+η-Eridanids (191 ERI)
+Active: July 31–August 19; Maximum: August 07, λ⊙ = 135 ◦; ZHR = 3;
+Radiant: α = 41 ◦, δ = −11◦; Radiant drift: see Table 6; V∞ = 64 km/s; r = 3.0.
+The η-Eridanids (191 ERI) included in our working
+list recently may be associated with comet C/1852
+K1 (Chacornac). The activity period given here has
+been adapted from Koseki (2021; pp. 140–141).
+It seems that the activity continues long after its max-
+imum which requires observational conﬁrmation. The
+radiant of these fast meteors in the northwestern part
+of Eridanus is best observed after midnight, prefer-
+ably from southern locations. The period after the
+tentative maximum can be used with no moonlight
+interference.
+
+IMO INFO(3-25) 11
+Perseids (007 PER)
+Active: July 17–August 24; Maximum: August 13, 02 h to 04 h UT (node at λ⊙ = 140 .◦0 −
+140 .◦1), but see text; ZHR = 100;
+Radiant: α = 48 ◦, δ = +58 ◦; Radiant drift: see Table 6; V∞ = 59 km/s; r = 2.2.
+Previous IMO observations (see WB
+pp. 32–36) found the timing of the
+mean or ‘traditional’ broad maximum
+varied between λ⊙ ≈ 139 .◦8 to 140 .◦3,
+equivalent to 2026 August 12, 21 h −
+09h UT. The orbital period of the par-
+ent comet 109P/Swift-Tuttle is about
+130 years. The Perseids produced
+strong activity from a primary maxi-
+mum throughout the 1990s. Enhanced
+activity was last observed in 2016 due
+to passages through separated dust
+trails. High activity well after the main
+peak has been reported during some
+recent returns in 2018, 2020 and 2021
+about 0.7 to 1.5 days after the main
+maximum. Nothing similar was ob-
+served in 2022—2024.
+Maslov’s modelling indicates that the background (permane nt) activity is expected to be notably
+lower than the usually quoted ZHR of 100 until 2026. Only in 202 7 will the Earth pass sections
+of the stream that have been disturbed by Jupiter once more, wh ich may then cause higher
+general rates again.
+Vaubaillon’s calculations show an approach to the 1079 dust trail in 2026. The trail is split into
+three parts. The Earth is expected to encounter one of these b ranches on August 12 at 16 h53m
+UT ( λ⊙ = 139 .◦859). Since it is a very old trail, no activity estimate is giv en.
+An encounter of a weak ﬁlament of 109P is listed in Table 5d of Jen niskens (2006). The calculated
+position is λ⊙ = 139 .◦97 ± 0 .◦2, corresponding to 2026 August 13, 01 hUT ( ±5h). The expected
+ZHR of ≤ 43 is similar to the calculated ﬁlaments in 2013, 2014 and 202 5 ((the latter still to
+come when this Calendar was written). Although the calculate d ﬁlament occurs close to the
+main maximum and only shortly after the above mentioned 1079 trail passage, the trail and
+ﬁlament may become detectable if the background rate is lowe r.
+Since the trail and ﬁlament meteoroid size distribution may be diﬀerent, it is advised to report
+also magnitude data for intervals of 30 minutes or less.
+New Moon on August 12 provides excellent conditions for all opt ical observations. With all the
+extra events seen after the nodal peak during some past retur ns it is recommended to include the
+nights around the main maximum in the observing program to re cord peculiarities. Mid-northern
+latitude sites are best for Perseid observing, as from here, the radiant has reached a reasonable
+elevation from 22 h–23h local time onwards. Regrettably, the shower cannot be prope rly viewed
+from most of the southern hemisphere, or from latitudes nort h of about 60 ◦N.
+12 IMO INFO(3-25)
+κ-Cygnids (012 KCG)
+Active: August 3–28; Maximum: August 17 ( λ⊙ = 144 ◦); ZHR = 3;
+Radiant: α = 288 ◦, δ = +55 ◦; Radiant drift: see Table 6; V∞ = 23 km/s; r = 3.0.
+Enhanced κ-Cygnid activity was observed in
+2007, 2014 and 2021 supporting an assumed 7-
+year period of the stream. This indicates that
+we do not expect enhanced rates in 2026.
+An average ﬂux density proﬁle for the period
+2012–2018 from video data shows a clear max-
+imum at 144 ◦ and detectable activity between
+August 2 and September 3.
+Research by Koseki (2014) has shown a com-
+plex radiant structure extending into Draco and
+Lyra. The isolated radiant position and the low
+velocity of the meteoroids should be used to as-
+sociate KCG meteors to the complex assuming a
+slightly larger radiant area. The shower is best-
+observed from northern hemisphere sites, from
+where the radiant is easily available all night.
+Visual observations are not suitable to distinguish between the sub-radiants identiﬁed with other
+techniques, but provide the total activity from radiants in the mentioned area.
+September ε-Perseids (208 SPE)
+Active: September 5–21; Maximum: September 9, 18 h UT ( λ⊙ = 166 .◦7), ZHR = 8;
+Radiant: α = 48 ◦, δ = +40 ◦; Radiant drift: see Table 6; V∞ = 64 km/s; r = 2.5.
+This shower produced high rates on 2008 Septem-
+ber 9, between roughly λ⊙ = 166 .◦894–166 .◦921,
+and another bright-meteor event with a very sharp
+peak at λ⊙ = 167 .◦188 in 2013 but no later un-
+ambiguous increase subsequently. Generally, the
+shower is rich in bright meteors.
+Sato (2025) and Vaubaillon (2025) ran model cal-
+culations assuming that meteoroids ejected from
+a parent object one orbital revolution ago caused
+the outburst observed in 2013. Sato adds that the
+assumption may be not valid because in 2018 no
+SPE activity was seen under similar conditions as
+for 2026. Vaubaillon notes that the bulk of this
+modelled trail will be well outside the Earth’s or-
+bit, and thus the possible activity should be low.
+All observations will thus be very important.
+
+IMO INFO(3-25) 13
+The assumed ejection years diﬀer between the calculations, but all three modelling runs yield a
+possible encounter on 2026 September 10 near 06 h10m UT:
+Ejection Earth encounter 2026 Author
+year UT λ⊙ and remarks
+1583 06:09 167 .◦199 Sato; 450yr orbital period
+1085 06:10 167 .◦200 Sato; 950yr orbital period
+1848 06:13 167 .◦200 Vaubaillon
+New Moon on September 11 provides optimal conditions to recor d data around the maximum
+and the possible encounter time of this primarily northern- hemisphere shower. The radiant area
+is well on-view all night from about 22 h–23h local time for mid-northern locations.
+September Lyncids (081 SLY)
+Active: September 10–October 8; Maximum: September 13 ( λ⊙ = 170 ◦); ZHR ≈ 3 − 4;
+Radiant: α = 113 ◦, δ = +56 ◦; Radiant drift: see Table 6; V∞ = 60 km/s; r = 3.0.
+There is easily detectable activity from the Lynx region aft er mid-September well into October.
+On 2023 September 25 close to 00 h30m UT a short burst was observed. It was suggested that it
+could be associated with either the September Lyncids (081 S LY) or the β-Aurigids (210 BAU).
+However, there is some confusion about the radiants and activ ity periods of some far northern
+showers not too far from the apex in this time. It seems that th ere are activities of at least two
+sources grouped together (Koseki, 2024). The ﬁrst maximum o ccurs at λ⊙ = 170 ◦ (Sep 13) and
+a weaker one at λ⊙ = 192 ◦ (Oct 5). Further, the radiant centres are separated by about 15◦ in
+right ascension. The respective entries are also found in th e entry for the 081 SLY in the IAU
+database.
+Due to the diﬃcult case, we suggest that visual observers sum marise the activity from this
+complex – which is close to the Earth’s apex – under the label September Lyncids (081
+SLY) applying the parameters given here and considering a radian t size of about 10 ◦. The
+activity start is set to the end of the SPE period and may last u ntil mid-October. We have to
+evaluate the case with more data and perhaps adjust the param eters.
+14 IMO INFO(3-25)
+6 October to December
+The maxima of the Orionids (008 ORI) and Leonids (013 LEO) occur when the Moon is
+near its ﬁrst quarter. There is only a waxing crescent at the Geminid (004 GEM) maximum
+while the Ursids (015 URS) reach their maximum on December 22, 22 hUT, two days before
+Full Moon. Jenniskens’ (2006) Table 5b mentions a weak Ursid ﬁl ament encounter on December
+22 close to 14 hUT with a ZHR of less than 20. This comparable with ﬁlaments whic h were
+calculated for the returns in 2023 and 2024. The 96% illumina ted Moon is in Taurus so that the
+chances for reliable optical data are small.
+The two Taurid branches reach their highest rates around November 05 (South ern Taurids,
+002 STA) and November 12 (Northern Taurids, 017 NTA), respectivel y, in a moon-free period.
+The ANT activity resumes only around December 10, as the Northern Tau rids fade away. The
+radiant centre tracks from Taurus across southern Gemini du ring later December. The typical
+ZHR level is about 2.
+Several minor showers are active in the last quarter of the ye ar. The maximum of the October
+Camelopardalids (281 OCT) occurs on October 6, followed by the October Draconids
+(009 DRA) reach their maximum on October 9 – both under good circumstan ces. This also
+holds for the ε-Geminids (023 EGE , maximum October 18). Later, the Leonis Minorids
+(022 LMI , maximum on October 24) suﬀer from moonlight. This is also th e case a month later
+for the α-Monocerotids (246 AMO) . There are no expectations for enhanced rates for the
+maximum on 2026 November 22. The maximum of the November Orionids (250 NOO) on
+November 28 is only four days after Full Moon.
+In the past years, there were several activity signs from the Andromedids (018 AND) on 2021
+November 28 and 2018 December 02. There is nothing predicted f or the 2026 return. Modelling
+by Wiegert et al. (2013) gives higher rates for 2027. Neverthel ess, observers might want to
+check for slow AND meteors. Recent analyses indicate that weak AND activity is observable
+annually. The radiant drifts signiﬁcantly northwards in de clination from end November to early
+December (Shiba, 2022). The very late part is listed as 446 DP C (December ϕ-Cassiopeids;
+activity observed in 2011). However, we recommend that visua l observers report all meteors
+ﬁtting the radiant and very low velocity (18 km/s) given in th e short list below as ‘AND’.
+IMO INFO(3-25) 15
+λ⊙ Date α δ Shower
+230◦ Nov 12 22 ◦ +32◦ AND
+240◦ Nov 22 24 ◦ +41◦ AND
+250◦ Dec 01 23 ◦ +50◦ AND
+255◦ Dec 06 20 ◦ +55◦ DPC
+The maximum of the weak periodic Phoenicids (254 PHO) on December 2 coincides with
+the last quarter Moon. No peculiar activity is predicted for 2 026. Observers are reminded, that
+in 2024 possible activity had been calculated to occur aroun d mid-November from a radiant in
+Cetus (see IMO Shower Calendar 2024, p. 18).
+The complex Puppid-Velids (301 PUP ; reference date December 7) is well observable. This
+also holds for the Monocerotids (019 MON) and the σ-Hydrids (016 HYD) with their
+maxima on December 9.
+The maximum of the weak and long-lasting Comae Berenicids (020 COM) is due around
+or shortly before December 23. There are several showers wit h similar radiants and also orbital
+elements to the COM. Due to the complex situation (especiall y for the visual observer – see
+Rendtel, 2023) we suggest to summarise all meteors from the ( extended) COM/DLM-region
+under “COM” for the entire activity period – see the descript ion on page 21.
+At the end of the year, the ﬁrst Quadrantids (010 QUA) can be seen.
+October Camelopardalids (281 OCT)
+Active: October 5–6; Maximum: October 6, 04 h40m (λ⊙ = 192 .◦58); ZHR = 5(?)
+Radiant: α = 164 ◦, δ = 79 ◦; Radiant drift: negligible; V∞ = 47 km/s; r = 2.5 (uncertain).
+Activity from this north-circumpolar radiant was recorded a nnually since 2005, with a peak at
+λ⊙ = 192 .◦58. By assuming a long-period parent object, and using the we ll-documented 2005
+outburst as its reference point, Esko Lyytinen calculated t hat there might be detectable visual
+activity near λ⊙ = 192 .◦529 in 2018 and 2019.
+In both years, some activity was indeed recorded,
+with a slightly higher rate on 2018 October 6,
+00h30mUT ± 1.3h (192 .◦45 ± 0 .◦05; ZHR ≈ 5).
+Surprises are possible because the stream is ei-
+ther a long-period one with an atypically wide 1-
+revolution trail, or we are still to encounter the
+densest part of the trail. However, for 2026 no
+activity prediction has been issued.
+Draconids (009 DRA)
+Active: October 6–10; Maximum: October 9, 01 h UT ( λ⊙ = 195 .◦4); ZHR = 5 (?);
+Radiant: α = 263 ◦, δ = +56 ◦; Radiant drift: negligible; V∞ = 20 km/s; r = 2.6.
+Perfectly moonless observing conditions for the October Dr aconids allow the recording of data
+during their entire activity period this year. The radiant i s north-circumpolar for latitudes north
+of about 45 ◦N. Draconid meteors are exceptionally slow-moving.
+16 IMO INFO(3-25)
+The shower produced spectacular meteor storms in
+1933 and 1946, and enhanced but lower rates in sev-
+eral other years (ZHRs ≈ 20–500+). Recent out-
+bursts happened in 2011 (ZHR ≈ 300; predicted)
+and in 2012 (rich in faint radar meteors; unex-
+pected). The 2018 return yielded a ZHR of about
+150 persisting for about 4 hours. For the 2026 re-
+turn there are no predictions of enhanced rates.
+The parent comet 21P/Giacobini-Zinner passed its
+perihelion on 2025 March 25. Like in 2025, we ad-
+vise observers to pay attention to a period about
+24 hours around the given nodal crossing time as
+there may be meteors from old dust trails which
+produce no signiﬁcant rates alone but perhaps will
+cause some detectable activity.
+ε-Geminids (023 EGE)
+Active: October 14–27; Maximum: October 18 ( λ⊙ = 205 ◦); ZHR = 3;
+Radiant: α = 102 ◦, δ = +27 ◦; Radiant drift: see Table 6;
+V∞ = 70 km/s; r = 3.0.
+A weak minor shower with characteristics
+and activity nearly coincident with the Ori-
+onids, so great care must be taken to sepa-
+rate meteors of the two sources. First Quar-
+ter Moon on October 18 leaves the second
+half of the night with high radiant elevation
+undisturbed. Northern observers have a radi-
+ant elevation advantage and can observe from
+about local midnight onwards. There is still
+some uncertainty about the shower’s param-
+eters. Both visual and video data indicate
+that the maximum may be later than listed;
+at least it is not well deﬁned with ZHRs of
+about 3 for more than one day.
+Orionids (008 ORI)
+Active: October 2–November 7; Maximum: October 21 ( λ⊙ = 208 ◦); ZHR = 20+;
+Radiant: α = 95 ◦, δ = +16 ◦; Radiant drift: see Table 6;
+V∞ = 66 km/s; r = 2.5.
+The shower’s radiant (see chart in the preceding EGE section ) is at a useful elevation from local
+midnight or so in either hemisphere, somewhat before in the n orth. The waxing moon leaves
+some moon-free hours at least until the maximum of the shower .
+Each return from 2006 to 2009 produced unexpectedly strong Z HRs of around 40–70 on two
+or three consecutive dates. An earlier IMO analysis of the sho wer, using data from 1984–2001,
+IMO INFO(3-25) 17
+found both the peak ZHR and r parameters varied somewhat from year to year, with the highe st
+mean ZHR ranging from ≈ 14–31 during the examined interval.
+A suspected 12-year periodicity in stronger returns claime d earlier in the 20th century is not
+detectable from visual data but seems to occur in CMOR radar d ata since 2002 (Egal et al.,
+2020). Higher activity due to the suspected cycle was mention ed for the period between 2020–
+2022 in previous calendars. The average maximum Orionid ZHRs in the years 2012–2020 was
+in the range of 20–30. The available data does not allow us to d raw a conclusion about the
+periodicity question.
+The Orionids may also provide several lesser maxima and some times the activity may be similar
+for several consecutive nights centred on the main peak.
+Southern Taurids (002 STA)
+Active: September 20–November 20; Maximum: November 05 ( λ⊙ = 223 ◦); ZHR = 5–10;
+Radiant: α = 52 ◦, δ = +15 ◦; Radiant drift: see Table 6; V∞ = 27 km/s; r = 2.3.
+This stream, with its Northern counterpart, forms part of the complex associated with Comet
+2P/Encke. Observers ﬁnd a superposition of activities. For shower association, assume the
+radiant to be an oval area, about 20 ◦ in α by 10 ◦ in δ, centred on the radiant position for any
+given date. Its near-ecliptic radiant makes the shower a tar get for observers at all latitudes,
+albeit those in the northern hemisphere are somewhat better -placed, as here suitable radiant
+zenith distances persist for much of the night.
+The Taurid activity overall dominates the Antihelion Source area’s during the northern autumn,
+so much so that the ANT is considered inactive while either bran ch of the Taurids is present.
+The brightness and relative slowness of many Taurid meteors makes them ideal targets for
+still-imaging, while these factors coupled with low, stead y, Taurid rates makes them excellent
+subjects for newcomers to practice their visual plotting te chniques. The main maximum (ZHR
+5–10) of the STA is found around November 05, but there is an ear ly maximum (ZHR near
+5) around October 13 – a date which often was listed as actual S TA maximum. There are
+several components contributing to the STA activity. Kosek i remarks that the activity around
+the October-maximum may be somewhat higher than the average in 2026.
+18 IMO INFO(3-25)
+Northern Taurids (017 NTA)
+Active: October 20–December 10; Maximum: November 12 ( λ⊙ = 230 ◦); ZHR = 5;
+Radiant: α = 58 ◦, δ = +22 ◦; Radiant drift: see Table 6; V∞ = 29 km/s; r = 2.3.
+The large, oval radiant region to be used for shower associat ion, the shower’s excellent visibility
+overnight, and its dominance over the ANT during September to De cember are essentially the
+same as discussed in the STA section above. As previous result s had suggested seemingly plateau-
+like maximum rates persisted for roughly ten days in early to mid November, the NTA peak
+may not be so sharp as its single maximum date might imply. New M oon on November 9 allows
+undisturbed optical observations especially in the period between the dates given as maxima of
+the two Taurid branches.
+Leonids (013 LEO)
+Active: November 6–30; Maximum: November 17, 23 h45m UT (nodal crossing at λ⊙ =
+235 .◦27), but see text; ZHR ≈ 15
+Radiant: α = 152 ◦, δ = +22 ◦; Radiant drift: see Table 6; V∞ = 71 km/s; r = 2.5.
+The regular nodal Leonid maximum at λ⊙ =
+235 .◦27 should occur on 2026 November 17
+at 23 h45m UT. Maslov (2007) gives 2026
+November 17, 16 h UT (i.e. λ⊙ = 234 .◦95)
+with an expected ZHR of about 15. The
+next perihelion of the Leonids’ parent comet,
+55P/Tempel-Tuttle, is due on 2031 May 20.
+Hence, the meteoroids we observe now are
+ahead of the comet.
+Model calculations of Vaubaillon (2025) and
+Sato (2025) show that there should be several
+encounters with trails of low densities.
+The calculated times in 2026 are:
+Date UT λ⊙ Ejection Author and comment
+Nov 17 10:33 234 .◦716 1533 weak; Sato
+Nov 18 21:55 236 .◦202 1800 low level; Vaubaillon
+Nov 19 03:31 236 .◦438 1699 weak; Sato
+Nov 19 03:52 236 .◦452 1699 low level; Sato
+Nov 19 16:26 236 .◦981 1600 weak; Sato
+Nov 19 16:42 231 .◦992 1600 very weak; Vaubaillon
+Notes by Vaubaillon (2025): the 1800 dust trail makes it to the Earth, but the number of
+meteoroids will not be suﬃcient for a signiﬁcant outburst. T he older and split trail of 1600 also
+comes close to the Earth but the distance is too large to cause signiﬁcant activity.
+Notes by Sato (2025): the trails have low dust densities. Lowe r ejection velocities compared to
+similar cases in recent years may imply a modest increase of m eteor activity.
+IMO INFO(3-25) 19
+Puppid-Velids (301 PUP)
+Active: December 1–15(?); Maximum: December ≈ 7 ( λ⊙ ≈ 255◦); ZHR ≈ 10;
+Radiant: α = 123 ◦, δ = −45◦; Radiant drift: see Table 6; V∞ = 44 km/s; r = 2.9.
+The Puppid-Velids is a traditional designation for a system of poorly-studied showers (see, e.g.
+Jenniskens 2006, p. 517). It is visible chieﬂy from locations south of the equator.
+The designation 301 PUP which we use here
+represents an “average” position which is close
+to the 746 EVE (e-Velids). The radiants sum-
+marised here as PUP are tightly clustered so
+that visual observing cannot separate them.
+The activity is not well established, though
+slightly higher rates seem to occur in early to
+mid December and perhaps around December
+20 again (then being close to a radiant which
+is given as 784 KVE ( κ-Velids) in the IAU
+database. There are more weak showers listed
+in the database, extending activity possibly into
+January – close to the detection threshold and
+thus not listed here.
+All this has “working” status and needs further investigatio n. New Moon on Decmber 9 allows
+monitoring the activity during the period mentioned here. T he radiant area is on-view all night
+from tropical and southern locations, highest towards dawn . Visual observers should consider
+an extended radiant size (as for example in the case of the κ-Cygnids in August). Occasional
+bright ﬁreballs, notably around the suggested maximum, hav e been reported.
+Monocerotids (019 MON)
+Active: December 1–December 19; Maximum: December 9 ( λ⊙ = 257 ◦); ZHR = 3;
+Radiant: α = 100 ◦, δ = +08 ◦; Radiant drift: see Table 6; V∞ = 41 km/s; r = 3.0.
+This shower (also called December Mono-
+cerotids) is well known for a long time, but
+the amount of data is not suﬃcient to inves-
+tigate details. In most years, visual data give
+a maximum ZHR = 3 at λ⊙ ≈ 257◦ while the
+general ZHR level is about 2. In a few years,
+we also ﬁnd an apparent slight enhancement
+in the Geminid peak night – perhaps an eﬀect
+of Geminids erroneously classiﬁed as MON.
+Video data (2011–2022) show a peak of
+roughly 0 .◦4 width centred at λ⊙ ≈ 262◦ (i.e.
+December 14) with a ZHR of the order of 8
+coinciding with the Geminid peak. A much
+weaker ZHR ≈ 3 appears near λ⊙ = 255 .◦5◦.
+This still needs to be clariﬁed.
+
+20 IMO INFO(3-25)
+Care needs to be taken to clearly distinguish MON from GEM and NOO. Visual observers should
+choose their ﬁeld of view such that the radiants do not line up . (Field centres north of Taurus
+in the evening or near Leo in the morning are possible choices .) The radiant area is available
+virtually all night for much of the globe, culminating at abo ut 01 h30m local time.
+σ-Hydrids (016 HYD)
+Active: December 3–20; Maximum: December 9 ( λ⊙ = 257 ◦); ZHR = 7;
+Radiant: α = 125 ◦, δ = +02 ◦; Radiant drift: see Table 6; V∞ = 58 km/s; r = 3.0.
+The σ-Hydrids are often thought to be a very minor shower with rates close to the visual detection
+threshold for much of the activity period. However, some brig ht meteors are repeatedly seen
+and the maximum ZHR reliably reaches 5–8. A maximum occasiona lly found nearer λ⊙ ≈ 262◦
+(December 14) is probably caused by mis-aligned Geminids as described for the MON.
+Visual IMO data from the period 2010–2021 show
+a maximum at λ⊙ = 257 ◦ − 258◦ (December 9–
+10). Video data from 2010–2021 indicate a peak
+at λ⊙ ≈ 255 .◦5 (December 6), and that HYD ac-
+tivity might persist till December 24. A careful
+choice of the observing ﬁeld is necessary to dis-
+tinguish HYD from GEM and MON which are
+active at the same time (see notes in the MON
+section above). Since the HYD radiant rises in
+the late evening hours, it is best viewed after lo-
+cal midnight from either hemisphere.
+Geminids (004 GEM)
+Active: December 4–20; Maximum: December 14, 14 h UT ( λ⊙ = 262 .◦2); ZHR = 150;
+Radiant: α = 112 ◦, δ = +33 ◦; Radiant drift: see Table 6;
+V∞ = 35 km/s; r = 2.6.
+The best and most reliable of the major annual
+showers presently observable reaches its broad
+moon-free maximum on December 14 centred
+at 14 h UT. The shower is known for bright me-
+teors and ﬁreballs.
+Well north of the equator, the radiant rises
+about sunset, reaching a usable elevation
+already from the local evening hours onwards.
+Observing locations at middle and northern
+latitudes are best suited. In the southern
+hemisphere, the radiant appears only around
+local midnight or so. It culminates near 02 h
+local time.
+IMO INFO(3-25) 21
+The peak has shown little variability in its timing in recent years, with the more reliably-reported
+maxima during the past two decades (WB, p. 66) all having occur red within λ⊙ = 261 .◦5 to
+262 .◦4, that is 2026 December 13, 21 h to December 14, 18 h UT.
+The Geminids are known for their broad maximum, producing ZH R of 100 and more over roughly
+10–12 hours. During most returns a mass sorting was observed : there is a larger portion of bright
+Geminids towards the end of the main maximum period. Since th e Geminids are on a short-
+period orbit, relatively rapid changes may happen. So all ob servations of each return may help
+to follow and understand the evolution of this unique stream . Around the maximum observers
+should report their rate and magnitude data for short interv als (no longer than 15 minutes).
+Comae Berenicids (020 COM)
+Active: December 4–January 30; Maximum: December 23 ( λ⊙ = 271 ◦); ZHR = 2 − 3;
+Radiant: α = 164 ◦, δ = +29 ◦; Radiant drift: see Table 6;
+V∞ = 65 km/s; r = 3.0.
+For many years, we listed two meteor showers in our working li st: the Comae Berenicids (020
+COM) and the December Leonis Minorids (032 DLM) between earl y December to early February.
+The data, however, was not consistent as there are more radia nts in the IAU database with similar
+showers (Rendtel & Molau, 2022). For the visual observer it i s not possible to distinguish between
+these showers. Therefore, we recommend to summarise activi ty associated with radiants in the
+region north of Leo as Comae Berenicids (COM). We consider λ⊙ = 271 ◦ (December 23) as the
+reference value.
+Visual data of December 2019, 2020 and 2021 show no signiﬁcant rate variation, but a trend
+to slightly higher ZHRs around December 20–23 similar to the v ideo data. At this time, the
+(mean) radiant position is at α = 164 ◦, δ = +29 ◦. This is less than 3 ◦ south of the star ξ Ursae
+Majoris. Nevertheless, we keep the designation COM.
+Video meteor activity data and visual ZHR data suggest that the COM activity is most obvious
+between December 17 and 29 ( λ⊙ = 265 −277◦). Overall, meteors from this region are detectable
+from December 4 ( λ⊙ = 251 ◦) until January 31 ( λ⊙ = 311 ◦).
+22 IMO INFO(3-25)
+7 Radiant sizes and meteor plotting for visual observers
+by Rainer Arlt
+If you are not observing during a major-shower maximum, it is essential to associate meteors with
+their radiants correctly, since the total number of meteors will be small for each source. Meteor
+plotting allows shower association by more objective crite ria after your observation than the
+simple imaginary back-prolongation of paths under the sky. With meteors plotted on gnomonic
+maps, you can trace them back to their radiants by extending t heir straight line paths. If a
+radiant lies on another chart, you should ﬁnd common stars on an adjacent chart to extend this
+back-prolongation correctly.
+How large a radiant should be assumed for shower association? The real physical radiant size is
+very small, but visual plotting errors cause many true showe r meteors to miss this real radiant
+area. Thus we have to assume a larger eﬀective radiant to allo w for these errors. Unfortunately,
+as we enlarge the radiant, so more and more sporadic meteors w ill appear to line up accidentally
+with this region. Hence we have to apply an optimum radiant dia meter to compensate for the
+plotting errors loss, but which will not then be swamped by sp oradic meteor pollution. Table 1
+gives this optimum diameter as a function of the distance of t he meteor from the radiant.
+Table 1. Optimum radiant diameters to be assumed for shower associat ion of
+minor-shower meteors as a function of the radiant distance D of the meteor.
+D optimum diameter
+15◦ 14◦
+30◦ 17◦
+50◦ 20◦
+70◦ 23◦
+Note that this radiant diameter criterion applies to all show er radiants except those of the
+Southern and Northern Taurids, and the Antihelion Source. The optimum α × δ size to be
+assumed for the STA and NTA is instead 20 ◦ × 10◦, while that for the ANT is still larger, at
+30◦×15◦. In a few cases, we add information about radiant extensions in the shower descriptions.
+Path-direction is not the only criterion for shower associa tion. The angular velocity of the meteor
+should match the expected speed of the given shower meteors a ccording to their geocentric
+velocities. Angular velocity estimates should be made in deg rees per second ( ◦/s). To do this,
+make the meteors you see move for one second in your imaginati on at the speed you saw them.
+The path length of this imaginary meteor is the angular veloc ity in ◦/s. Note that typical speeds
+are in the range 3 ◦/s to 25 ◦/s. Typical errors for such estimates are given in Table 2.
+Table 2. Error limits for the angular velocity.
+angular velocity [ ◦/s] 5 10 15 20 30
+permitted error [ ◦/s] 3 5 6 7 8
+IMO INFO(3-25) 23
+If you ﬁnd a meteor in your plots which passes the radiant with in the diameter given by Table 1,
+check its angular velocity. Table 3 gives the angular speeds for a few geocentric velocities, which
+can then be looked up in Table 5 for each shower.
+Table 3. Angular velocities as a function of the radiant distance of th e meteor ( D) and the
+elevation of the meteor above the horizon ( h) for three diﬀerent geocentric velocities ( V∞). All
+velocities are in ◦/s.
+V∞ = 25 km/s V∞ = 40 km/s V∞ = 60 km/s
+h\D 10◦ 20◦ 40◦ 60◦ 90◦ 10◦ 20◦ 40◦ 60◦ 90◦ 10◦ 20◦ 40◦ 60◦ 90◦
+10◦ 0.4 0.9 1.6 2.2 2.5 0.7 1.4 2.6 3.5 4.0 0.9 1.8 3.7 4.6 5.3
+20◦ 0.9 1.7 3.2 4.3 4.9 1.4 2.7 5.0 6.8 7.9 1.8 3.5 6.7 9.0 10
+40◦ 1.6 3.2 5.9 8.0 9.3 2.6 5.0 9.5 13 15 3.7 6.7 13 17 20
+60◦ 2.2 4.3 8.0 11 13 3.5 6.8 13 17 20 4.6 9.0 17 23 26
+90◦ 2.5 4.9 9.3 13 14 4.0 7.9 15 20 23 5.3 10 20 26 30
+8 References and Abbreviations
+References:
+Brown P., Wong D.K., Weryk R.J., Wiegert P., 2010: A meteoroid stream su rvey using the Canadian
+Meteor Orbit Radar. (II), Icarus 207, 66–81.
+Jenniskens P., 2006: Meteor showers and their parent comets. Cambr. Uni v. Press. (esp. Tables 5ﬀ).
+Jenniskens P., 2023: Atlas of Earth’s meteor showers. Elsevier.
+Koseki M., 2020: Cygnid-Draconid Complex ( κ-Cygnids) II: Call for observations, κ-Cygnids 2021,
+WGN 48, 129-136.
+Koseki M., 2021: The activity of meteor showers recorded by SonotaCo Net vid eo observations 2007–
+2018, eMN 6, 91–246.
+Molau S., Rendtel J., 2009: A comprehensive list of meteor showers obtain ed from 10 years of observa-
+tions with the IMO Video Meteor Network, WGN 37, 98–121.
+Ogawa H., 2022: Long-term studies of major and daytime meteor showers using world wide radio
+meteor observations, WGN 50, 148–157.
+Rendtel J. (Ed.), 2014: Meteor Observers Workbook 2014, IMO.
+Rendtel J., Molau S., 2020: Meteor activity from the Perseus-Auriga region in September and October,
+WGN 38, 161–166.
+Rendtel J., 2023: Observation of a short activity burst of the September Lyncids or Beta Aurigids?,
+WGN 51, 141–142.
+Rendtel J., Molau S., 2022: High inclination meteor showers in December an d January, WGN 50,
+158–164.
+Sato M., 2025: personal communication (June 26).
+Shiba Y., 2022: Jupiter family meteor showers by SonotaCo Network observati ons, WGN 50, 38–61.
+Vaubaillon J., 2025: personal communication (June 6).
+Wiegert P.A., Brown P.G., Weryk R.J., Wong D.K., 2013: The return of th e Andromedids meteor
+shower, Astron. J. 145, 70–82.
+24 IMO INFO(3-25)
+Abbreviations and symbols:
+α, δ: Coordinates for a shower’s radiant position, usually at ma ximum. α is right ascension, δ
+is declination. Radiants drift across the sky each day due to the Earth’s own orbital motion
+around the Sun, and this must be allowed for using the details in Table 6 for nights away from
+the listed shower maxima.
+r: The population index, a term computed from each shower’s me teor magnitude distribution.
+r = 2 .0 − 2.5 implies a larger fraction of brighter meteors than average , while r above 3.0 is
+richer in fainter meteors than average.
+λ⊙: Solar longitude, a precise measure of the Earth’s position on its orbit which is not dependent
+on the vagaries of the calendar. All λ⊙ are given for the equinox 2000.0.
+V∞: Pre-atmospheric or apparent meteoric velocity, given in k m/s. Velocities range from about
+11 km/s (very slow) to 72 km/s (very fast). 40 km/s is roughly m edium speed.
+ZHR: Zenithal Hourly Rate, a calculated maximum number of meteors an ideal observer would
+see in perfectly clear skies (reference limiting magnitude +6.5) with the shower radiant over-
+head. This ﬁgure is given in terms of meteors per hour.
+9 Tables: lunar and shower data
+Table 4. Lunar phases for 2026.
+New Moon First Quarter Full Moon Last Quarter
+January 3 January 10
+January 18 January 26 February 1 February 9
+February 17 February 24 March 3 March 11
+March 19 March 25 April 2 April 10
+April 17 April 24 May 1 May 9
+May 16 May 23 May 31 June 8
+June 15 June 21 June 30 July 7
+July 14 July 21 July 29 August 6
+August 12 August 20 August 28 September 4
+September 11 September 18 September 26 October 3
+October 10 October 18 October 26 November 1
+November 9 November 17 November 24 December 1
+December 9 December 17 December 24 December 30
+IMO INFO(3-25) 25
+Table 5. Working List of Visual Meteor Showers. Details in this Table were correct
+according to the best information available in June 2025, wit h maximum dates accurate only
+for 2026. The parenthesized maximum date for the Puppids-Ve lids indicates a reference date for
+the radiant only, not necessarily a true maximum. The given Z HR is based on recent observed
+returns. Possibly periodic showers are noted as ‘Var’ = vari able. For more information check
+the updates published e.g. in the IMO Journal WGN.
+Shower Activity Maximum Radiant V∞ r ZHR Date λ⊙ α δ km/s
+Antihelion Source (ANT) Dec 10–Sep 20 March–April, see Table 6 30 3.0 4
+– late May, late June
+Quadrantids (010 QUA) Dec 28–Jan 12 Jan 03 283 .◦15 230 ◦ +49◦ 41 2.1 80
+γ-Ursae Minorids (404 GUM) Jan 10–Jan 22 Jan 18 298 ◦ 228◦ +67◦ 31 3.0 3
+α-Centaurids (102 ACE) Jan 31–Feb 20 Feb 08 319 .◦4 211 ◦ −58◦ 58 2.0 6
+April Lyrids (006 LYR) Apr 14–Apr 30 Apr 22 32 .◦32 271 ◦ +34◦ 49 2.1 18
+π-Puppids (137 PPU) Apr 15–Apr 28 Apr 24 33 .◦5 110 ◦ −45◦ 18 2.0 Var
+η-Aquariids (031 ETA) Apr 19–May 28 May 06 45 .◦5 338 ◦ −01◦ 66 2.4 50
+η-Lyrids (145 ELY) May 03–May 14 May 11 50 .◦0 291 ◦ +43◦ 43 3.0 3
+Dayt. Arietids (171 ARI) May 14–Jun 24 Jun 07 76 .◦7 43 ◦ +24◦ 38 2.8 30
+June Bootids (170 JBO) Jun 22–Jul 02 Jun 22 90 .◦3 221 ◦ +48◦ 18 2.2 Var
+July Pegasids (175 JPE) Jul 01–Jul 20 Jul 10 108 .◦0 347 ◦ +11◦ 63 3.0 3
+July γ-Draconids (184 GDR) Jul 25–Jul 31 Jul 28 125 .◦13 280 ◦ +51◦ 27 3.0 5
+S. δ-Aquariids (005 SDA) Jul 12–Aug 23 Jul 31 128 ◦ 340◦ −16◦ 41 2.5 25
+α-Capricornids (001 CAP) Jul 03–Aug 15 Jul 31 128 ◦ 307◦ −10◦ 23 2.5 5
+η-Eridanids (191 ERI) Jul 31–Aug 19 Aug 07 135 ◦ 41◦ −11◦ 64 3.0 3
+Perseids (007 PER) Jul 17–Aug 24 Aug 13 140 .◦0 48 ◦ +58◦ 59 2.2 100
+κ-Cygnids (012 KCG) Aug 03–Aug 28 Aug 17 144 ◦ 286◦ +59◦ 23 3.0 3
+Aurigids (206 AUR) Aug 28–Sep 05 Sep 01 158 .◦6 91 ◦ +39◦ 66 2.5 6
+Sep. ε-Perseids (208 SPE) Sep 05–Sep 21 Sep 09 166 .◦7 48 ◦ +40◦ 64 2.5 8
+Sep. Lyncids (081 SLY) Sep 10–Oct 08 Sep 13 170 ◦ 113◦ +56◦ 60 3.0 3
+Dayt. Sextantids(221 DSX) Sep 20–Oct 06 Oct 01 188 ◦ 156◦ −02◦ 32 2.5 5
+Oct. Camelopard. (281 OCT) Oct 05–Oct 06 Oct 06 192 .◦58 164 ◦ +79◦ 47 2.5 5
+Draconids (009 DRA) Oct 06–Oct 10 Oct 09 195 .◦4 262 ◦ +54◦ 20 2.6 5
+ε-Geminids (023 EGE) Oct 14–Oct 27 Oct 18 205 ◦ 102◦ +27◦ 70 3.0 3
+Orionids (008 ORI) Oct 02–Nov 07 Oct 21 208 ◦ 95◦ +16◦ 66 2.5 20
+Leonis Minorids (022 LMI) Oct 19–Oct 27 Oct 24 211 ◦ 162◦ +37◦ 62 3.0 2
+S. Taurids (002 STA) Sep 20–Nov 20 Nov 05 223 ◦ 52◦ +15◦ 27 2.3 7
+N. Taurids (017 NTA) Oct 20–Dec 10 Nov 12 230 ◦ 58◦ +22◦ 29 2.3 5
+Leonids (013 LEO) Nov 06–Nov 30 Nov 17 235 .◦27 152 ◦ +22◦ 71 2.5 15
+α-Monocerotids (246 AMO) Nov 15–Nov 25 Nov 22 239 .◦32 117 ◦ +01◦ 65 2.4 Var
+Nov. Orionids (250 NOO) Nov 13–Dec 06 Nov 28 246 ◦ 91◦ +16◦ 44 3.0 3
+Phoenicids (254 PHO) Dec 01–Dec 05 Dec 02 249 .◦5 08 ◦ −27◦ 15 2.8 Var
+Puppid-Velids (301 PUP) Dec 01–Dec 15 (Dec 07) (255 ◦) 123 ◦ −45◦ 44 2.9 10
+Monocerotids (019 MON) Dec 01–Dec 19 Dec 09 257 ◦ 100◦ +08◦ 41 3.0 3
+σ-Hydrids (016 HYD) Dec 03–Dec 20 Dec 09 257 ◦ 125◦ +02◦ 58 3.0 7
+Geminids (004 GEM) Dec 04–Dec 20 Dec 14 262 .◦2 112 ◦ +33◦ 35 2.6 150
+Comae Berenicids (020 COM) Dec 04–Jan 30 Dec 23 271 ◦ 164◦ +29◦ 65 3.0 3
+Ursids (015 URS) Dec 17–Dec 26 Dec 22 270 .◦7 217 ◦ +76◦ 33 2.8 10
+T able 6 (next page). Radiant positions during the year in α and δ.
+26 IMO INFO(3-25)
+Date ANT QUA COM
+Jan 0 112 ◦ +21◦ 228◦ +50◦ 172◦ +25◦
+Jan 5 117 ◦ +20◦ 231◦ +49◦ 176◦ +24◦ GUM
+Jan 10 122 ◦ +19◦ 234◦ +48◦ 180◦ +23◦ 220◦ +71◦
+Jan 15 127 ◦ +17◦ 185◦ +21◦ 224◦ +69◦
+Jan 20 132 ◦ +16◦ 189◦ +19◦ 228◦ +67◦
+Jan 25 138 ◦ +15◦ 194◦ +17◦ ACE 232◦ +65◦
+Jan 30 143 ◦ +13◦ 198◦ +16◦ 199◦ −56◦
+Feb 5 149 ◦ +11◦ 206◦ −58◦
+Feb 10 154 ◦ +9◦ 213◦ −59◦
+Feb 15 159 ◦ +7◦ 219◦ −61◦
+Feb 20 164 ◦ +5◦ 224◦ −62◦
+Feb 28 172 ◦ +2◦
+Mar 5 177 ◦ 0◦
+Mar 10 182 ◦ −2◦
+Mar 15 187 ◦ −4◦
+Mar 20 192 ◦ −6◦
+Mar 25 197 ◦ −7◦
+Mar 30 202 ◦ −9◦
+Apr 5 208 ◦ −11◦
+Apr 10 213 ◦ −13◦ L YR PPU
+Apr 15 218 ◦ −15◦ 263◦ +34◦ 106◦ −44◦ ET A
+Apr 20 222 ◦ −16◦ 269◦ +34◦ 109◦ −45◦ 323◦ −7◦
+Apr 25 227 ◦ −18◦ 274◦ +34◦ 111◦ −45◦ 328◦ −5◦
+Apr 30 232 ◦ −19◦ 279◦ +34◦ 332◦ −3◦ EL Y
+May 05 237 ◦ −20◦ 337◦ −1◦ 286◦ +43◦
+May 10 242 ◦ −21◦ 341◦ +1◦ 291◦ +43◦
+May 15 247 ◦ −22◦ 345◦ +3◦ 296◦ +44◦
+May 20 252 ◦ −22◦ 349◦ +5◦
+May 25 256 ◦ −23◦ 353◦ +7◦
+May 30 262 ◦ −23◦ ARI
+Jun 5 267 ◦ −23◦ 42◦ +24◦
+Jun 10 272 ◦ −23◦ 47◦ +24◦
+Jun 15 276 ◦ −23◦
+Jun 20 281 ◦ −23◦ JBO
+Jun 25 286 ◦ −22◦ 221◦ +48◦
+Jun 30 291 ◦ −21◦ 222◦ +47◦ CAP JPE
+Jul 5 296 ◦ −20◦ 285◦ −16◦ SDA 343◦ +10◦
+Jul 10 300 ◦ −19◦ PER 289◦ −15◦ 325◦ −19◦ 347◦ +11◦
+Jul 15 305 ◦ −18◦ 6◦ +50◦ 294◦ −14◦ 329◦ −19◦ 351◦ +12◦
+Jul 20 310 ◦ −17◦ 11◦ +52◦ 299◦ −12◦ 333◦ −18◦ 356◦ +13◦ GDR
+Jul 25 315 ◦ −15◦ 22◦ +53◦ 303◦ −11◦ 337◦ −17◦ 277◦ +51◦
+Jul 30 319 ◦ −14◦ 29◦ +54◦ 307◦ −10◦ 340◦ −16◦ ERI KCG 282◦ +51◦
+Aug 5 325 ◦ −12◦ 37◦ +56◦ 313◦ −8◦ 345◦ −14◦ 39◦ −14◦ 281◦ +45◦
+Aug 10 330 ◦ −10◦ 45◦ +57◦ 318◦ −6◦ 349◦ −13◦ 44◦ −12◦ 284◦ +49◦
+Aug 15 335 ◦ −8◦ 51◦ +58◦ 352◦ −12◦ 48◦ −10◦ 287◦ +53◦
+Aug 20 340 ◦ −7◦ 57◦ +58◦ AUR 356◦ −11◦ 52◦ −9◦ 289◦ +56◦
+Aug 25 344 ◦ −5◦ 63◦ +58◦ 85◦ +40◦ 291◦ +59◦
+Aug 30 349 ◦ −3◦ 90◦ +39◦ SPE 293◦ +62◦
+Sep 5 355 ◦ −1◦ 96◦ +39◦ 43◦ +40◦
+Sep 10 0 ◦ +1◦ 102◦ +39◦ 48◦ +40◦
+Sep 15 5 ◦ +2◦ ST A 53◦ +40◦ SL Y
+Sep 20 18 ◦ +5◦ DSX 59◦ +41◦ 120◦ +48◦
+Sep 25 21 ◦ +6◦ 152◦ −2◦ 127◦ +47◦
+Sep 30 25 ◦ +7◦ 156◦ −2◦ ORI 133◦ +46◦ OCT
+Oct 5 28 ◦ +8◦ 160◦ −2◦ 85◦ +14◦ 140◦ +45◦ 164◦ +79◦ DRA
+Oct 10 32 ◦ +9◦ EGE 88◦ +15◦ 147◦ +44◦ 262◦ +54◦
+Oct 15 NT A 36◦ +11◦ 99◦ +27◦ 91◦ +15◦ LMI
+Oct 20 38 ◦ +18◦ 40◦ +12◦ 104◦ +27◦ 94◦ +16◦ 158◦ +39◦
+Oct 25 43 ◦ +19◦ 43◦ +13◦ 109◦ +27◦ 98◦ +16◦ 163◦ +37◦
+Oct 30 47 ◦ +20◦ 47◦ +14◦ 101◦ +16◦ 168◦ +35◦
+Nov 5 52 ◦ +21◦ 52◦ +15◦ 105◦ +17◦ LEO
+Nov 10 56 ◦ +22◦ 56◦ +15◦ NOO 147◦ +24◦ AMO
+Nov 15 61 ◦ +23◦ 60◦ +16◦ 81◦ +16◦ 150◦ +23◦ 112◦ +2◦
+Nov 20 65 ◦ +24◦ 64◦ +16◦ 84◦ +16◦ 153◦ +21◦ 116◦ +1◦
+Nov 25 70 ◦ +24◦ 88◦ +16◦ PHO 156◦ +20◦ PUP 120◦ 0◦
+Nov 30 74 ◦ +24◦ GEM 92◦ +16◦ 7◦ −27◦ 159◦ +19◦ 119◦ −45◦ 91◦ +8◦
+Dec 5 85 ◦ +23◦ 103◦ +33◦ 148◦ +35◦ 10◦ −27◦ 122◦ +3◦ 122◦ −45◦ 98◦ +9◦
+Dec 10 90 ◦ +23◦ 108◦ +33◦ 152◦ +34◦ 13◦ −28◦ 126◦ +2◦ 125◦ −45◦ 101◦ +8◦
+Dec 15 96 ◦ +23◦ 113◦ +33◦ 157◦ +32◦ 130◦ +1◦ 128◦ −45◦ 105◦ +7◦
+Dec 20 101 ◦ +23◦ 118◦ +32◦ 161◦ +30◦ 134◦ 0◦ 217◦ +76◦ 108◦ +7◦
+Dec 25 106 ◦ +22◦ 166◦ +28◦ HYD 217◦ +74◦ MON
+Dec 30 111 ◦ +21◦ 226◦ +50◦ 170◦ +26◦ URS
+ANT QUA COM
+IMO INFO(3-25) 27
+Table 6a. Dates and radiant positions (in α and δ) for the sources of possible or
+additional activity described in the text.
+Shower Activity λ⊙ Radiant Details
+Date 2000.0 α δ see page
+255P/Levy (1897) Jan 01 280 .◦752 330 ◦ +60◦ 3
+κ-Cancrids (793 KCA) Jan 09 289 .◦315 138 ◦ +9◦ 3
+ι-Centaurids (919 ICN) Jan 21–26 199 ◦ −39◦ 3
+July γ-Draconids (184 GDR) Jul 28 125 .◦132 280 ◦ +51◦ 9
+Perseids (007 PER) Aug 12 139 .◦859 11
+Aug 13 139 .◦97 11
+χ-Capricornids (420 CCA) Sep 09 166 .◦880 344 ◦ −3◦ 9
+Sep. ε-Perseids (208 SPE) Sep 10 167 .◦200 48 ◦ +40◦ 12
+Leonids (013 LEO) Nov 17 234 .◦716 18
+Nov 17 234 .◦95 18
+Nov 18 236 .◦202 18
+Nov 19 236 .◦438 18
+Nov 19 236 .◦452 18
+Nov 19 236 .◦981–.992 18
+Table 7. Working List of Daytime Radio Meteor Showers. According to the naming
+rules, all shower names have the preﬁx ‘Daytime’ which is omi tted in our Table. We only included
+showers which are listed as “established” in the IAU MDC data base and are strong enough for
+forward scatter observations ( WCmax > 500 in Brown et al., 2010). For recent activity data
+compiled here see Ogawa (2022; 2023). See also the Table of no rthern summer daytime showers
+on page 6. In most cases, the start and end of the activity peri od are uncertain and the given
+values are tentative. For the 144 APS we refer to the values pro vided by Ogawa (2022) and
+described on page 6.
+Shower Activity Max λ⊙ Radiant Date 2000.0 α δ
+April Piscids (144 APS) Apr 20 – Apr 25 Apr 22 32 .◦6 5 ◦ +5◦
+N. ω-Cetids (152 NOC) May 01 – May 17 May 06 45 .◦5 9 ◦ +17◦
+S. ω-Cetids (153 OCE) May 01 – May 17 May 06 45 .◦5 20 ◦ −6◦
+S. May Arietids (156 SMA) May 01 – May 17 May 07 47 .◦1 28 ◦ +8◦
+Arietids (171 ARI) May 25 – Jun 20 Jun 07 77 .◦0 43 ◦ +24◦
+ζ-Perseids (172 ZPE) May 30 – Jun 20 Jun 09 78 .◦6 67 ◦ +23◦
+β-Taurids (173 BTA) Jun 15 – Jul 05 Jun 25 94 ◦ 82◦ +20◦
+κ-Leonids (212 KLE) Sep 20 – Sep 30 Sep 25 183 ◦ 162◦ +15◦
+Sextantids (221 DSX) Sep 20 – Oct 06 Oct 01 188 ◦ 156◦ −2◦
+28 IMO INFO(3-25)
+10 Useful addresses
+On the IMO’s website http://www.imo.net you ﬁnd online forms to submit visual reports and
+reports of ﬁreball sightings. It is also possible to submit r eports of visual observation sessions
+for other observers. You can also access all reports in the da tabase, both of visual data and
+ﬁreball reports.
+Visual reports: http://www.imo.net → Observations → Add a visual observation session
+Fireball reports: http://www.imo.net → Observations → Report a ﬁreball
+For more information on observing techniques, to see the lat est results from well-observed major
+meteor showers and unusual shower outbursts, or when you wis h to submit your results, please
+use the IMO’s website, www.imo.net as your ﬁrst stop. The web page also allows access to the
+data for your own analyses. Questions can be mailed to the app ropriate address (note the word
+“meteor” must feature in your message’s “subject” line to pass the anti-sp am ﬁlters):
+For especially bright meteors: fireball@imo.net
+For meteor still imaging: photo@imo.net
+For forward-scatter radio observing: radio@imo.net
+For meteor moving-imaging: video@imo.net
+For visual observing: visual@imo.net
+The IMO has Commssions for various ﬁelds, about which you may enquire with the respective
+director:
+Photographic Commission: William Ward, 84 Woodwynd, Kilwinning, KA13 7DJ, Scotland,
+U.K.; e-mail: bill meteor@yahoo.com
+Radio Commission: Christian Steyaert, Kruisven 66, 2400 Mol, Belgium;
+e-mail: observations@rmob.org
+Video Commission Sirko Molau, Abenstalstraße 13b, 84072 Seysdorf, Germany;
+e-mail: sirko@molau.de
+Visual Commission: J¨ urgen Rendtel, Eschenweg 16, 14476 Potsdam, Germany;
+e-mail: jrendtel@web.de
+You can join the International Meteor Organization by visit ing the web page www.imo.net →
+“Join the IMO”.
+As an alternative or to obtain additional information, you ma y contact the Secretary-General
+via lunro.imo.usa@cox.net.
+Those unable to access the Internet may write for informatio n to Robert Lunsford, IMO Secretary-
+General, 14884 Quail Valley Way, El Cajon, CA 92021-2227, USA. When using ordinary mail,
+please try to enclose return postage, either in the form of st amps (same country only) or as an
+International Reply Coupon (I.R.C. – available from main po stal outlets). Thank you!
+DOI: 10.13140/RG.2.2.36179.08480
+©c International Meteor Organization, 2025.

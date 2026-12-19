@@ -1,0 +1,222 @@
+<!doctype html>
+<!-- © 2026 Michael Wahrman. All rights reserved.
+     Disclaimer: These mini-applications are sketches, not final or well-tested code. They are intended to be finger exercises to judge the utility of AI coding for a variety of real-time and/or animated applications. Because some of them are at least somewhat entertaining, I make them available in order to increase the perceived well-being of my fellow biped mammals. Use with caution. Remember that you get what you pay for, generally speaking. No fitness for purpose is implied. Comments, hopefully complements, can be sent to michael.wahrman@gmail.com. Tips are gratefully accepted. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>CT83.B6.Planetarium · the Zeiss Model VI planetarium projector in its dome (WebGL)</title>
+<style>
+  :root { --panel: #2c3530; --panel2: #36413b; --line: #1a201d; --ink: #e9e6da; --dim: #a7ab9f; --amber: #f2b552; --red: #e0483c; --lamp: #ffcf6a; }
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; font: 13px/1.4 "Segoe UI", system-ui, sans-serif; color: var(--ink); }
+  body { display: flex; flex-direction: row; }
+  #stage { position: relative; flex: 1 1 auto; min-width: 0; }
+  #stage canvas { display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+  #hud { position: absolute; left: 10px; top: 30px; font: 11px/1.45 ui-monospace, Consolas, monospace; color: rgba(232,228,218,0.75); pointer-events: none; white-space: pre; display: none; }
+  body.info #hud { display: block; }
+  #stage #compass { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); width: 420px; height: 44px; pointer-events: none; cursor: default; }   /* B6 (item 110) */
+  body.nocompass #compass { display: none; }
+  #copy { position: absolute; left: 10px; bottom: 6px; font-size: 10.5px; color: rgba(232,228,218,0.5); pointer-events: none; }
+  #copy a { pointer-events: auto; }
+  #notice { position: absolute; left: 10px; top: 6px; font-size: 10.5px; color: rgba(232,228,218,0.6); max-width: calc(100% - 80px); }
+  #notice a { color: rgba(242,181,82,0.85); }
+  #toast { position: absolute; left: 50%; top: 14px; transform: translateX(-50%); max-width: 80%; padding: 7px 14px; border-radius: 6px; background: rgba(25,25,28,0.92); border: 1px solid #444; display: none; z-index: 7; }
+  #toast.on { display: block; } #toast a { color: var(--amber); }
+  #recDot { position: absolute; right: 14px; top: 12px; padding: 4px 10px; border-radius: 20px; background: rgba(35,34,43,.8); font-weight: 600; display: none; }
+  body.recording #recDot { display: block; }
+  #recDot i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--red); margin-right: 6px; animation: blink 1s steps(2) infinite; vertical-align: -1px; }
+  @keyframes blink { 50% { opacity: 0; } }
+  #barBtn { position: absolute; right: 10px; bottom: 10px; z-index: 6; width: 38px; height: 38px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.25); background: rgba(30,30,32,0.75); color: #eee; font-size: 18px; cursor: pointer; }
+  /* the console: a reconstruction (see the .md) — grey-green enamel, black knobs with white index, illuminated push buttons */
+  #bar { flex: 0 0 300px; display: flex; flex-direction: column; gap: 8px; padding: 10px 10px 14px; background: linear-gradient(#2f3833, #262d29); border-left: 2px solid #111; overflow-y: auto; }
+  body.nobar #bar { display: none; }
+  #bar h2 { font: 600 13px/1.2 "Segoe UI", sans-serif; margin: 0; letter-spacing: .04em; } #bar .ver { font-weight: 400; color: var(--dim); font-size: 10.5px; display: block; margin-top: 2px; }
+  .plate { background: var(--panel2); border: 1px solid #4a5650; border-radius: 5px; padding: 7px 7px 8px; box-shadow: inset 0 1px 0 rgba(255,255,255,0.06), 0 1px 2px rgba(0,0,0,0.6); }
+  .plate .t { display: block; color: #d9d6c6; font: 600 10px/1 "Segoe UI", sans-serif; letter-spacing: .14em; text-transform: uppercase; margin: 0 0 6px; padding-bottom: 4px; border-bottom: 1px solid #56635c; }
+  #lamps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px 2px; }
+  .knob { display: flex; flex-direction: column; align-items: center; cursor: ns-resize; user-select: none; touch-action: none; }
+  .knob .cap { width: 34px; height: 34px; border-radius: 50%; background: radial-gradient(circle at 40% 35%, #4a4a4a, #111 70%); box-shadow: 0 2px 3px rgba(0,0,0,0.8), 0 0 0 3px #222, 0 0 0 4px #5a665f; position: relative; }
+  .knob .cap i { position: absolute; left: 50%; top: 3px; width: 2px; height: 11px; margin-left: -1px; background: #f4f1e6; border-radius: 1px; }
+  .knob span { font-size: 9.5px; color: #d3d0c2; margin-top: 6px; text-align: center; line-height: 1.1; }
+  .knob b { font: 500 9.5px ui-monospace, Consolas, monospace; color: var(--lamp); }
+  .knob.sm .cap { width: 24px; height: 24px; } .knob.sm .cap i { height: 8px; top: 2px; } .knob.sm span { display: none; } .knob.sm { flex-direction: row; gap: 6px; justify-content: flex-start; padding-left: 6px; } .knob.sm b { font-size: 9.5px; white-space: nowrap; }
+  .mrow { display: grid; grid-template-columns: 74px 26px 26px 26px 1fr; align-items: center; gap: 3px; margin: 3px 0; }
+  .mrow em { grid-column: 1 / -1; font: normal 9.5px ui-monospace, Consolas, monospace; color: var(--lamp); min-height: 0; margin-top: -3px; }
+  .mrow em:empty { display: none; }
+  .mname { font-size: 10.5px; color: #e2dfd0; }
+  .pb { width: 26px; height: 24px; border-radius: 4px; border: 1px solid #0c0c0c; background: linear-gradient(#5d5f5a, #3c3d3a); color: #ddd; font-size: 11px; cursor: pointer; padding: 0; box-shadow: 0 2px 0 #111; }
+  .pb.lit { background: radial-gradient(#fff2b8, #f3b43c 70%); color: #3a2400; box-shadow: 0 0 8px rgba(255,190,70,0.7), 0 2px 0 #111; }
+  .pb.stop.lit { background: radial-gradient(#ffd7cf, #d9473a 70%); color: #300; box-shadow: 0 0 6px rgba(255,80,60,0.5), 0 2px 0 #111; }
+  .row { display: flex; flex-wrap: wrap; gap: 4px; }
+  .wb { flex: 1 1 auto; min-width: 60px; height: 26px; border-radius: 4px; border: 1px solid #0c0c0c; background: linear-gradient(#5d5f5a, #3c3d3a); color: #e6e3d6; font-size: 11px; cursor: pointer; box-shadow: 0 2px 0 #111; }
+  .wb.lit { background: radial-gradient(#fff2b8, #f3b43c 75%); color: #3a2400; box-shadow: 0 0 8px rgba(255,190,70,0.7), 0 2px 0 #111; }
+  .ro { display: grid; grid-template-columns: auto 1fr; gap: 2px 8px; font-size: 10.5px; }
+  .ro b { font: 600 12px ui-monospace, Consolas, monospace; color: #ffb347; background: #120d08; border: 1px solid #000; padding: 1px 5px; border-radius: 2px; text-align: right; text-shadow: 0 0 6px rgba(255,140,40,0.6); }
+  #ro_warn { grid-column: 1 / -1; color: #ff9e8e; font-size: 10px; } #ro_warn:empty { display: none; }
+  #yearsK { margin-top: 6px; } #yearsK .knob { flex-direction: row; gap: 8px; justify-content: flex-start; } #yearsK .knob span { margin-top: 0; font-size: 10.5px; } #yearsK .knob b { min-width: 80px; }
+  #bar .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; }
+  #bar button.ct { background: #34333a; color: #eee; border: 1px solid #555; border-radius: 4px; padding: 6px 4px; cursor: pointer; font-size: 12px; }
+  #bar button.ct:hover { background: #45444c; }
+  #bar button.big { font-size: 13px; font-weight: 600; padding: 8px 4px; }
+  #b_record.on { background: #6a2a30; border-color: var(--red); }
+  #b_record::before { content: "● "; color: var(--red); }
+  #bar label { display: block; font-size: 11.5px; } #bar select { float: right; background: #1f2421; color: #eee; border: 1px solid #555; max-width: 170px; }
+  #bar input[type=range] { width: 100%; }
+  #midiSt, #recSt, #fpsSt { font-size: 11px; color: #d8c9a8; }
+  #bar a { color: var(--amber); }
+  #help { position: absolute; left: 12px; top: 26px; width: min(580px, calc(100% - 24px)); max-height: calc(100% - 70px); overflow: auto; padding: 12px 18px; z-index: 6; background: rgba(20,20,22,0.95); border: 1px solid #444; border-radius: 8px; display: none; }
+  body.info #help { display: block; }
+  #help h3 { margin: 4px 0 6px; } #help h4 { margin: 12px 0 4px; color: var(--amber); }
+  #help p, #help li { color: #d6d2c8; } #help kbd { font: 11px ui-monospace, Consolas, monospace; background: #45424f; border-radius: 4px; padding: 1px 5px; }
+  #help .x { float: right; background: #34343a; color: #eee; border: 1px solid #555; border-radius: 4px; cursor: pointer; }
+  .fx { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin: 3px 0; font-size: 11px; }   /* A14 (item 65) */
+  .fx kbd { font: 9.5px ui-monospace, Consolas, monospace; color: var(--dim); }
+  .sw { width: 52px; height: 22px; border-radius: 4px; border: 1px solid #0c0c0c; background: linear-gradient(#5d5f5a, #3c3d3a); color: #cfccbf; font: 600 10.5px "Segoe UI", sans-serif; cursor: pointer; box-shadow: 0 2px 0 #111; }
+  .sw.lit { background: radial-gradient(#fff2b8, #f3b43c 75%); color: #3a2400; box-shadow: 0 0 8px rgba(255,190,70,0.7), 0 2px 0 #111; }
+  body.earth .alienOnly { display: none; }   /* B1 (item 87): the alien world's own switches only show in the alien world */
+  #lampsPlate:not(.open) #lamps { display: none; }   /* B2 (item 99) */
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="gl"></canvas>
+  <div id="notice">Open issues: the console layout, the mounting and most sizes are reconstructions or estimates, not from Zeiss drawings — <a href="ISSUES.html" target="_blank">see Issues</a></div>
+  <div id="hud"></div>
+  <canvas id="compass" width="420" height="44" title="Compass: the direction the camera looks (B6)"></canvas>   <!-- B6 (item 110) -->
+  <div id="copy">© 2026 Michael Wahrman. All rights reserved.</div>
+  <div id="toast"></div>
+  <div id="recDot"><i></i><span id="recTime">0:00</span></div>
+  <button id="barBtn" title="Show / hide the console (H)">☰</button>
+  <div id="help">
+    <button class="x" data-a="info">✕</button>
+    <h3>The Zeiss Model VI planetarium projector</h3>
+    <p>The "dumbbell" projector of the big American planetariums of the 1960s and 1970s, in a 75-foot dome. The two blue globes project the
+    fixed stars (one globe for each half of the sky); the open cages between them hold the projectors for the sun, the moon and the five naked-eye planets.
+    Every star is drawn where its globe projects it on the dome; the plates are assumed corrected for the globes sitting off-centre (see Issues).</p>
+    <h4>The four motions</h4>
+    <ul>
+      <li><b>Latitude</b> tilts the whole instrument in its fork about the east-west trunnions (the dial on the east bearing).</li>
+      <li><b>Daily motion</b> turns it about the polar axis (the central body with the ZEISS band).</li>
+      <li><b>Precession</b> turns the dumbbell about its own long axis, the axis of the ecliptic, set 23.4° from the polar axis.</li>
+      <li><b>Annual motion</b> turns the sun, moon and planet projectors inside the cages about the same axis.</li>
+    </ul>
+    <p>Each has ◀ reverse, ■ stop and ▶ forward and a speed knob. <b>Coupled</b>: daily and annual motion keep solar time together.
+    <b>Home</b> drives the latitude back to the theatre's own; <b>Southern hemisphere</b> drives it to the same latitude south of the equator (and back north).
+    One clock drives all four motions: the read-outs show latitude, sidereal time, the local date and time (standard time, Julian calendar before 1582), UT, and the year counter (precession).
+    The <b>Years</b> knob runs the clock through the years, forward or back, a whole year at a time; centre stops it.</p>
+    <p><b>House lights down / up</b> fade the house lights out and back to their pre-show level (8 s). <b>Labels</b> names the planets and the first-magnitude stars.
+    <b>Smoke</b> fills the beams from the lenses (0 = clear air).</p>
+    <p><b>Horizon text</b> (A4, A5): the line is typed letter by letter just above the horizon, 32 letters at a time, then slides off to the left. Type your own line and press <b>Show text</b> to start it again. It is thrown by cove slide projectors, an auxiliary of the theatre, not part of the Zeiss. Its brightness is the <b>Text</b> dimmer.</p>
+    <p><b>Effects</b> (A5, show projectors, not the Zeiss): the stars are a made-up crowded sky near a galaxy's centre (A8). A moon like ours at half size is up from the start. Seven small moons in an uneven line with gaps cross the western sky slowly from 20 s after start or Reset; a second line of five bigger, spinning moons crosses in another plane at 100 s. A14: each effect has its own switch that says ON or OFF; pressing one by hand also cancels that effect's auto cue until Reset. <b>Back lights</b> (A6) light the space behind the perforated dome, so the dome turns see-through and shows the frame it is mounted on. <b>Planets</b> are at their true size, so they are coloured points; zoom in with the wheel (down to 0.2°) to see their discs.</p>
+    <h4>Earth and the alien world (B1)</h4>
+    <p>The program starts on <b>Earth</b>: our stars, Moon, Sun and planets, and the Milky Way from NASA's Deep Star Maps 2020 (a picture of the real sky; Milky Way dimmer). The <b>Alien world</b> button on the World plate switches to the alien world: the made-up sky, its own moon (ours is off) and its satellites, all up at once and coming round again; pressed again it goes back to Earth. The alien world's own switches (lines of moons, second moon, planets, fast satellites, rosette, asteroid belt, moon fragments) only show in the alien world. Reset keeps the world you are in.</p>
+    <h4>The alien sky (A20)</h4>
+    <p>Added in A20, on when the alien world starts (B1: except the fast satellites and the rosette, which start off), each with its own switch on the Effects plate: three <b>planets</b> (a red one, a large bright one, and a dimmer one with rings that rises in the east later) that turn with the stars, so each is up at its own time; a <b>row of fast, very small, bright satellites</b> of an old war and surveillance system, first seen about a minute after the start, then a pass every 2 minutes; a slow <b>rosette</b> of satellites going round in opposite directions, each slowly brightening and fading; a faint <b>asteroid belt</b> along the planets' plane; the <b>fragments of a moon</b> that no longer exists. Some stars are faintly red or blue. All are show effects, not the Zeiss.</p>
+    <h4>B2 additions</h4>
+    <p><b>Constellations</b> draws the constellation figures and names (Earth only); <b>Planet names</b> and <b>Star names</b> are now separate buttons. Over the sky the mouse becomes the lecturer's <b>arrow pointer</b>, a small light arrow on the dome. <b>Spring / Summer / Fall / Winter</b> set 9 pm on the day of that equinox or solstice this year (in the southern hemisphere the seasons swap). <b>Date &amp; time</b> types the sky's date and time on the horizon. <b>Lat / Long / Set</b> puts the theatre anywhere (east and north positive; the clock's time zone is the longitude ÷ 15, rounded). <b>Our Moon</b> turns our Moon on with its phase for the date; the line under it gives the phase and whether it is up. <b>Meteor shower</b> sends Geminids from their radiant in Gemini (far more often than real); <b>One meteor</b> fires a single one anywhere. The Milky Way starts at 15. The light-level knobs (Lamps) are folded away; click the <b>Lamps</b> heading to open or close them.</p>
+    <h4>Looking around</h4>
+    <p>Drag to look; right-drag or Shift-drag to move; wheel or pinch to zoom; double-click goes back to the seat.</p>
+    <h4>Keys</h4>
+    <p><kbd>D</kbd>/<kbd>E</kbd> daily ▶/◀ · <kbd>Y</kbd>/<kbd>T</kbd> annual · <kbd>L</kbd>/<kbd>K</kbd> latitude · <kbd>P</kbd>/<kbd>O</kbd> precession · <kbd>Space</kbd> all stop ·
+    <kbd>M</kbd> meridian · <kbd>Q</kbd> equator · <kbd>C</kbd> ecliptic · <kbd>N</kbd> labels · <kbd>X</kbd> horizon text · <kbd>J</kbd> first line of moons · <kbd>A</kbd> second line of moons · <kbd>B</kbd> second moon · <kbd>W</kbd> back lights · <kbd>7</kbd> planets · <kbd>8</kbd> fast satellites · <kbd>9</kbd> rosette · <kbd>0</kbd> asteroid belt · <kbd>Z</kbd> moon fragments (each on/off) · <kbd>S</kbd> southern hemisphere · <kbd>G</kbd>/<kbd>U</kbd> house lights down/up · <kbd>1</kbd>–<kbd>6</kbd> views (6 = top of the dome) · <kbd>R</kbd> reset · <kbd>V</kbd> record · <kbd>H</kbd> console · <kbd>I</kbd> this info · <kbd>F</kbd> full screen</p>
+    <h4>MIDI</h4>
+    <p id="midiHelp"></p>
+    <h4>Recording</h4>
+    <p>● Record makes an MP4 of the picture at its size on screen (up to 3840×2160), without sound, at a steady 30 (or 24, 60) frames a second;
+    press again to stop, and it downloads. Chrome or Edge.</p>
+    <h4>Disclaimer</h4>
+    <p>These mini-applications are sketches, not final or well-tested code. They are intended to be finger exercises to judge the utility of AI coding for a variety of real-time and/or animated applications. Because some of them are at least somewhat entertaining, I make them available in order to increase the perceived well-being of my fellow biped mammals. Use with caution. Remember that you get what you pay for, generally speaking. No fitness for purpose is implied. Comments, hopefully complements, can be sent to michael.wahrman@gmail.com. Tips are gratefully accepted.</p>
+    <p>© 2026 Michael Wahrman. All rights reserved.</p>
+  </div>
+</div>
+<div id="bar">
+  <h2>ZEISS · PLANETARIUM MODEL VI <span class="ver">CT83.B6.Planetarium · console (reconstruction) · WebGL</span></h2>
+  <div class="plate"><span class="t">Camera</span><label>Camera <select id="view" title="Camera position (keys 1–6; double-click the picture for the seat)"></select></label> <button class="wb" id="b_compass" data-a="compass" title="Show or hide the compass at the bottom of the picture (B6)">Compass</button></div>   <!-- A14 (item 64): moved to the top so it needs no scrolling -->
+  <div class="plate"><span class="t">World</span>   <!-- B1 (item 85): Earth is the default; the alien world is under this button -->
+    <div class="row"><button class="wb" id="b_world" data-a="world" title="OFF: Earth (the default): our stars, Moon, Sun, planets and the Milky Way. ON: the alien world and its effects">Alien world: OFF</button></div>
+  </div>
+  <div class="plate"><span class="t">Sky</span>   <!-- B2 (items 93, 96-98) -->
+    <div class="row"><button class="wb" data-a="spring" title="9 pm on the day of the spring equinox, this year">Spring</button><button class="wb" data-a="summer" title="9 pm on the day of the summer solstice, this year">Summer</button><button class="wb" data-a="fall" title="9 pm on the day of the autumn equinox, this year">Fall</button><button class="wb" data-a="winter" title="9 pm on the day of the winter solstice, this year">Winter</button></div>
+    <div class="row" style="margin-top:4px"><button class="wb" id="b_moonOn" data-a="moonOn" title="Our Moon, with its phase for the date set (the Moon dimmer)">Our Moon: OFF</button></div>
+    <div style="font-size:10px;color:#bdb9a8;margin-top:3px" id="moonSt"></div>
+    <div class="row" style="margin-top:4px"><button class="wb" id="b_shower" data-a="shower" title="A meteor shower from the Geminid radiant in Gemini (on/off)">Meteor shower</button><button class="wb" data-a="meteor" title="Fire one meteor">One meteor</button></div>
+    <div class="row" style="margin-top:4px"><button class="wb" id="b_aurora" data-a="aurora" title="Aurora: off, then low in the north (a great storm seen from here), then overhead (as under the auroral oval). Procedural, not a photograph (B5)">Aurora: OFF</button><button class="wb" id="b_nuke" data-a="nuke" title="A nuclear burst in low Earth orbit, low in the east, after the Starfish Prime test of 1962: flash, green ball, white fingers, rings, red sky and coloured ribbons for about 5 minutes. Press again to end it (B5)">Nuclear burst in orbit</button></div>
+    <div class="row" style="margin-top:4px"><button class="wb" data-a="t1" title="Time runs at 1 minute per second (daily motion)">1 min/s</button><button class="wb" data-a="t10" title="Time runs at 10 minutes per second (daily motion)">10 min/s</button><button class="wb" data-a="t60" title="Time runs at 1 hour per second (daily motion)">1 hr/s</button><button class="wb" data-a="days" title="The days go by, one a second, at the same time of night: watch the Moon's phases (annual motion, coupled)">Day by day</button><button class="wb" data-a="dawn" title="Glide to the next dawn (Sun 6° below the horizon)">Dawn</button></div>
+    <div style="font-size:10px;color:#bdb9a8;margin-top:3px" id="timeSt"></div>   <!-- B5 (items 105, 106, 108) -->
+  </div>
+  <div class="plate" id="lampsPlate"><span class="t" id="lampsHead" style="cursor:pointer" title="Show or hide the light-level knobs (B2, item 99)">▸ Lamps (light levels, blur…)</span><div id="lamps"></div>   <!-- B2 (item 99): the knobs are folded away until the heading is clicked -->
+    <div class="row" style="margin-top:6px">
+      <button class="wb" id="b_housedown" data-a="housedown" title="Fade the house lights down to off, 8 s (G)">House lights down</button>
+      <button class="wb" id="b_houseup" data-a="houseup" title="Fade the house lights back up to their pre-show level, 8 s (U)">House lights up</button>
+    </div></div>
+  <div class="plate"><span class="t">Motions</span><div id="motions"></div>
+    <div class="row" style="margin-top:5px">
+      <button class="wb" id="b_couple" data-a="couple" title="Daily and annual motion keep solar time together">Coupled</button>
+      <button class="wb" id="b_home" data-a="home" title="Drive the latitude back to the theatre's own">Home</button>
+      <button class="wb" id="b_allstop" data-a="allstop" title="Stop every motion and the Years knob (Space)">All stop</button>
+    </div>
+    <div class="row" style="margin-top:4px">
+      <button class="wb" id="b_south" data-a="south" title="Drive the latitude to the southern hemisphere (the theatre's latitude, mirrored); again to drive back north (S)">Southern hemisphere</button>
+    </div>
+  </div>
+  <div class="plate"><span class="t">Coordinates</span>
+    <div class="row"><button class="wb" id="b_meridian" data-a="meridian">Meridian</button><button class="wb" id="b_equator" data-a="equator">Equator</button><button class="wb" id="b_ecliptic" data-a="ecliptic">Ecliptic</button><button class="wb" id="b_labels" data-a="labels" title="Name the first-magnitude stars (N)">Star names</button></div>
+    <div class="row" style="margin-top:4px"><button class="wb" id="b_const" data-a="constel" title="Constellation lines and names (B2; d3-celestial figures)">Constellations</button><button class="wb" id="b_plabels" data-a="plabels" title="Name the planets (B2)">Planet names</button></div>
+  </div>
+  <div class="plate"><span class="t">Horizon text (cove slide projectors · auxiliary, not Zeiss)</span>
+    <input id="txt" type="text" maxlength="200" placeholder="Type the text to project" style="width:100%;box-sizing:border-box;background:#1f2421;color:#eee;border:1px solid #555;font-size:12px;padding:3px 5px">
+    <div class="row" style="margin-top:4px">
+      <select id="txtDir" title="Where on the horizon"><option value="all">All four sides</option><option value="N">North</option><option value="E">East</option><option value="S">South</option><option value="W">West</option></select>
+      <button class="wb" id="b_text" data-a="text" title="Show: the text is typed again from the start; Hide: it fades out in 1.5 s (X)">Show text</button>
+      <button class="wb" id="b_dtext" data-a="dateText" title="Put the sky's date and time (local) into the text and type it (B2)">Date &amp; time</button>
+    </div>
+  </div>
+  <div class="plate"><span class="t">Effects (show projectors · auxiliary, not Zeiss)</span>   <!-- A14 (item 65): one on/off switch per effect, each saying ON or OFF -->
+    <div class="alienOnly">
+    <div class="fx"><span>First line of moons <kbd>J</kbd></span><button class="sw" id="b_seven" data-a="seven" title="The first line of small moons (satellites), uneven gaps, very slow (J)">OFF</button></div>
+    <div class="fx"><span>Second line of moons <kbd>A</kbd></span><button class="sw" id="b_line2" data-a="line2" title="The second line of moons, in another plane; each brightens and dims as if spinning (A)">OFF</button></div>
+    <div class="fx"><span>Second moon <kbd>B</kbd></span><button class="sw" id="b_moon2" data-a="moon2" title="A moon like ours at half the size, turning with the stars; 3 s fade (B)">OFF</button></div>
+    </div>
+    <div class="fx"><span>Back lights <kbd>W</kbd></span><button class="sw" id="b_back" data-a="backlights" title="Back lights behind the perforated dome, showing the frame it is mounted on; 6 s fade (W). Level: the Back lights dimmer">OFF</button></div>
+    <div class="alienOnly">   <!-- A20 (items 75-79) -->
+    <div class="fx"><span>Planets <kbd>7</kbd></span><button class="sw" id="b_pl3" data-a="pl3" title="Three planets of the alien sky: red, a large bright one, and one with rings; they turn with the stars, so each is up at its own time (7)">OFF</button></div>
+    <div class="fx"><span>Fast satellites <kbd>8</kbd></span><button class="sw" id="b_fast" data-a="fast" title="A row of very small, bright, fast satellites of the old war and surveillance system; first pass 60 s after start; then a pass every 120 s on a different path (8)">OFF</button></div>
+    <div class="fx"><span>Rosette <kbd>9</kbd></span><button class="sw" id="b_ros" data-a="ros" title="Two sets of satellites going round a rosette in opposite directions (9)">OFF</button></div>
+    <div class="fx"><span>Asteroid belt <kbd>0</kbd></span><button class="sw" id="b_belt" data-a="belt" title="A faint band of asteroids along the planets' plane (0)">OFF</button></div>
+    <div class="fx"><span>Moon fragments <kbd>Z</kbd></span><button class="sw" id="b_frag" data-a="frag" title="The broken pieces of a moon that no longer exists; they turn with the stars (Z)">OFF</button></div>
+    <div style="font-size:10px;color:#bdb9a8;margin-top:3px" id="fxSt"></div>
+    </div>
+  </div>
+  <div class="plate"><span class="t">Indicators</span>
+    <div class="ro"><span>Latitude</span><b id="ro_lat"></b><span>Sidereal time</span><b id="ro_lst"></b><span>Date (local)</span><b id="ro_date"></b><span>Time (local std)</span><b id="ro_time"></b><span>UT</span><b id="ro_ut"></b><span>Year counter</span><b id="ro_year"></b><span id="ro_warn"></span></div>
+    <div id="yearsK" title="Years: turn right to run forward through the years, left to run back; centre stops"></div>
+  </div>
+  <div class="grid">
+    <button class="ct big" data-a="restart" title="Tonight at 9 pm at the theatre, motions stopped (R)">Reset</button>
+    <button class="ct big" id="b_record" data-a="record" title="Record a video (V)">Record</button>
+    <button class="ct" data-a="info" title="Info and help (I)">Info</button>
+    <button class="ct" data-a="picture" title="Save a still picture">Save picture</button>
+  </div>
+  <label>Theatre <select id="site"></select></label>
+  <div class="row" style="align-items:center;font-size:11px">Lat <input id="inLat" type="number" step="0.0001" min="-90" max="90" style="width:72px;background:#1f2421;color:#eee;border:1px solid #555" title="Latitude, degrees, north +">
+    Long <input id="inLon" type="number" step="0.0001" min="-180" max="180" style="width:78px;background:#1f2421;color:#eee;border:1px solid #555" title="Longitude, degrees, east +"><button class="ct" data-a="setPlace" title="Put the theatre here (B2)">Set</button></div>
+  <label>Exposure <input type="range" id="expo" min="0" max="1" step="0.01"></label>
+  <label>Frame rate <select id="fps"><option value="24">24 fps</option><option value="30">30 fps</option><option value="60">60 fps</option></select></label>
+  <div id="fpsSt">Achieved: … fps</div>
+  <div id="recSt"></div>
+  <div><button class="ct" data-a="midi">Connect MIDI</button> <span id="midiSt"></span></div>
+  <div><a href="CT83.B6.Planetarium.html" target="_blank">About</a> · <a href="ISSUES.html" target="_blank">Issues</a> · <a href="LICENSES.html" target="_blank">Licences</a> · <a href="research/INDEX.html" target="_blank">Research</a></div>
+</div>
+<script src="lib/three.r186.min.js"></script>
+<script src="lib/mp4-muxer.5.2.1.js"></script>
+<script src="lib/ct45.profiles.js"></script>
+<script src="lib/ct45midi.js"></script>
+<script src="data/stars.js"></script>
+<script src="assets/milkyway_nasa_svs.js"></script>
+<script src="data/constellations.js"></script>   <!-- B2 (item 90): d3-celestial constellation figures (BSD 3-clause) -->   <!-- B1 (item 88): NASA Deep Star Maps 2020 Milky Way, Earth mode -->
+<script src="CT83.B6.Planetarium_rec.js"></script>
+<script src="CT83.B6.Planetarium_astro.js"></script>
+<script src="CT83.B6.Planetarium_gl.js"></script>
+<script src="CT83.B6.Planetarium_main.js"></script>
+</body>
+</html>

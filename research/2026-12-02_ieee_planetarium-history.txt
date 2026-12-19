@@ -1,0 +1,151 @@
+ 
+ Raven.config('https://6b64f5cc8af542cbb920e0238864390a@sentry.io/147999').install();
+ A Brief History of the World’s First Planetarium - IEEE Spectrum 
+ IEEE.org IEEE Xplore IEEE Standards IEEE Job Site More Sites 
+ Sign In Join IEEE 
+The December issue of IEEE Spectrum is here! 
+ Download PDF  ↓ 
+ Close bar
+A Brief History of the World’s First Planetarium Share 
+FOR THE TECHNOLOGY INSIDER 
+ Search: 
+ Explore by topic 
+ Aerospace AI Biomedical Climate Tech Computing Consumer Electronics Energy History of Technology Robotics Semiconductors Telecommunications Transportation 
+ IEEE Spectrum
+FOR THE TECHNOLOGY INSIDER 
+Topics 
+ Aerospace AI Biomedical Climate Tech Computing Consumer Electronics Energy History of Technology Robotics Semiconductors Telecommunications Transportation 
+Sections 
+ Features News Opinion Careers DIY Engineering Resources 
+More 
+ Newsletters Special Reports Collections Explainers Top Programming Languages Robots Guide ↗ IEEE Job Site ↗ 
+For IEEE Members 
+ Current Issue Magazine Archive The Institute The Institute Archive 
+For IEEE Members 
+ Current Issue Magazine Archive The Institute The Institute Archive 
+IEEE Spectrum 
+ About Us Contact Us Reprints & Permissions ↗ Advertising ↗ 
+Follow IEEE Spectrum 
+Support IEEE Spectrum 
+ IEEE Spectrum is the flagship publication of the IEEE — the world’s largest professional organization devoted to engineering and applied sciences. Our articles, videos, and infographics inform our readers about developments in technology, engineering, and science. 
+ Subscribe 
+ About IEEE Contact & Support Accessibility Nondiscrimination Policy Terms IEEE Privacy Policy Cookie Preferences Ad Privacy Options 
+© Copyright 2026 IEEE — All rights reserved. A public charity, IEEE is the world's largest technical professional organization dedicated to advancing technology for the benefit of humanity. 
+ Enjoy more free content and benefits by creating an account
+ Saving articles to read later requires an IEEE Spectrum account
+ The Institute content is only available for members
+ Downloading full PDF issues is exclusive for IEEE Members
+ Downloading this e-book is exclusive for IEEE Members
+ Access to
+ Spectrum 
+ 's Digital Edition is exclusive for IEEE Members
+ Following topics is a feature exclusive for IEEE Members
+ Adding your response to an article requires an IEEE Spectrum account
+ Create an account to access more content and features on
+ IEEE Spectrum 
+ , including the ability to save articles to read later, download Spectrum Collections, and participate in
+ conversations with readers and editors. For more exclusive content and features, consider
+ Joining IEEE 
+ .
+ Join the world’s largest professional organization devoted to engineering and applied sciences and get access to
+ all of Spectrum’s articles, archives, PDF downloads, and other benefits.
+ Learn more about IEEE → 
+ Join the world’s largest professional organization devoted to engineering and applied sciences and get access to
+ this e-book plus all of
+ IEEE Spectrum’s 
+ articles, archives, PDF downloads, and other benefits.
+ Learn more about IEEE → 
+ CREATE AN ACCOUNT SIGN IN 
+ JOIN IEEE SIGN IN 
+ Close 
+Access Thousands of Articles — Completely Free 
+ Create an account and get exclusive content and features:
+ Save articles, download collections, 
+ and
+ post comments 
+ — all free! For full access and benefits,
+ subscribe 
+ to
+ Spectrum 
+ .
+ CREATE AN ACCOUNT SIGN IN 
+ History of Technology Aerospace Magazine Past Forward Article May 2024 
+ A Brief History of the World’s First Planetarium
+Crowds flocked to see an artificial starry sky projected onto a dome 
+ Allison Marsh 
+ 01 May 2024 
+6 min read 
+Allison Marsh is a professor at the University of South Carolina and the codirector of the Ann Johnson Institute for Science, Technology & Society. 
+The Zeiss Model I planetarium, created for the Deutsches Museum, opened to the public in May 1925. 
+ Deutsches Museum
+In 1912, Oskar von Miller , an electrical engineer and founder of the Deutsches Museum , had an idea: Could you project an artificial starry sky onto a dome, as a way of demonstrating astronomical principles to the public? 
+It was such a novel concept that when von Miller approached the Carl Zeiss company in Jena, Germany , to manufacture such a projector, they initially rebuffed him. Eventually, they agreed, and under the guidance of lead engineer Walther Bauersfeld , Zeiss created something amazing. 
+The use of models to show the movements of the planets and stars goes back centuries, starting with mechanical orreries that used clockwork mechanisms to depict our solar system . A modern upgrade was Clair Omar Musser’s desktop electric orrery , which he designed for the Seattle World’s Fair in 1962. 
+The projector that Zeiss planned for the Deutsches Museum would be far more elaborate. For starters, there would be two planetariums. One would showcase the Copernican, or heliocentric, sky, displaying the stars and planets as they revolved around the sun. The other would show the Ptolemaic, or geocentric, sky, with the viewer fully immersed in the view, as if standing on the surface of the Earth, seemingly at the center of the universe. 
+The task of realizing those ideas fell to Bauersfeld, a mechanical engineer by training and a managing director at Zeiss. 
+ Zeiss engineer Walther Bauersfeld worked out the electromechanical details of the planetarium. In this May 1920 entry from his lab notebook [right], he sketched the two-axis system for showing the daily and annual motions of the stars. ZEISS Archive 
+At first, Bauersfeld focused on projecting just the sun, moon , and planets of our solar system. At the suggestion of his boss, Rudolf Straubel , he added stars. World War I interrupted the work, but by 1920 Bauersfeld was back at it. One entry in May 1920 in Bauersfeld’s meticulous lab notebook showed the earliest depiction of the two-axis design that allowed for the display of the daily as well as the annual motions of the stars. (The notebook is preserved in the Zeiss Archive.) 
+The planetarium projector was in fact a concatenation of many smaller projectors and a host of gears. According to the Zeiss Archive, a large sphere held all of the projectors for the fixed stars as well as a “planet cage” that held projectors for the sun, the moon, and the planets Mercury , Venus , Mars , Jupiter , and Saturn . The fixed-star sphere was positioned so that it projected outward from the exact center of the dome. The planetarium also had projectors for the Milky Way and the names of major constellations. 
+The projectors within the planet cage were organized in tiers with complex gearing that allowed a motorized drive to move them around one axis to simulate the annual rotations of these celestial objects against the backdrop of the stars. The entire projector could also rotate around a second axis, simulating the Earth’s polar axis, to show the rising and setting of the sun, moon, and planets over the horizon. 
+ The Zeiss planetarium projected onto a spherical surface, which consisted of a geodesic steel lattice overlaid with concrete. Zeiss Archive 
+Bauersfeld also contributed to the design of the surrounding projection dome , which achieved its exactly spherical surface by way of a geodesic network of steel rods covered by a thin layer of concrete. 
+Planetariums catch on worldwide 
+The first demonstration of what became known as the Zeiss Model I projector took place on 21 October 1923 before the Deutsches Museum committee in their not-yet-completed building, in Munich. “This planetarium is a marvel,” von Miller declared in an administrative report. 
+ In 1924, public demonstrations of the Zeiss planetarium took place on the roof of the company’s factory in Jena, Germany. ZEISS Archive 
+The projector then returned north to Jena for further adjustments and testing. The company also began offering demonstrations of the projector in a makeshift dome on the roof of its factory. From July to September 1924, more than 30,000 visitors experienced the Zeisshimmel (Zeiss sky) this way. These demonstrations became informal visitor-experience studies and allowed Zeiss and the museum to make refinements and improvements. 
+On 7 May 1925, the world’s first projection planetarium officially opened to the public at the Deutsches Museum. The Zeiss Model I displayed 4,500 stars, the band of the Milky Way, the sun, moon, Mercury, Venus, Mars, Jupiter, and Saturn. Gears and motors moved the projector to replicate the changes in the sky as Earth rotated on its axis and revolved around the sun. Visitors viewed this simulation of the night sky from the latitude of Munich and in the comfort of a climate-controlled building, although at first chairs were not provided. (I get a crick in the neck just thinking about it.) The projector was bolted to the floor, but later versions were mounted on rails to move them back and forth. A presenter operated the machine and lectured on astronomical topics, pointing out constellations and the orbits of the planets. 
+ Word of the Zeiss planetarium spread quickly, through postcards and images. ZEISS Archive 
+The planetarium’s influence quickly extended far beyond Germany, as museums and schools around the world incorporated the technology into immersive experiences for science education and public outreach. Each new planetarium was greeted with curiosity and excitement. Postcards and images of planetariums (both the distinctive domed buildings and the complicated machines) circulated widely. 
+In 1926, Zeiss opened its own planetarium in Jena based on Bauersfeld’s specifications. The first city outside of Germany to acquire a Zeiss planetarium was Vienna . It opened in a temporary structure on 7 May 1927 and in a permanent structure four years later, only to be destroyed during World War II. 
+The Zeiss planetarium in Rome , which opened in 1928, projected the stars onto the domed vault of the 3rd-century Aula Ottagona, part of the ancient Baths of Diocletian. 
+The first planetarium in the western hemisphere opened in Chicago in May 1930. Philanthropist Max Adler, a former executive at Sears, contributed funds to the building that now bears his name. He called it a “classroom under the heavens.” 
+ Japan’s first planetarium , a Zeiss Model II, opened in Osaka in 1937 at the Osaka City Electricity Science Museum. As its name suggests, the museum showcased exhibits on electricity, funded by the municipal power company. The city council had to be convinced of the educational value of the planetarium. But the mayor and other enthusiasts supported it. The planetarium operated for 50 years. 
+Who doesn’t love a planetarium? 
+After World War II and the division of Germany, the Zeiss company also split in two, with operations continuing at Oberkochen in the west and Jena in the east. Both branches continued to develop the planetarium through the Zeiss Model VI before shifting the nomenclature to more exotic names, such as the Spacemaster, Skymaster, and Cosmorama. 
+ The two large spheres of the Zeiss Model II, introduced in 1926, displayed the skies of the northern and southern hemispheres, respectively. Each sphere contained a number of smaller projectors. ZEISS Archive 
+Over the years, refinements included increased precision, the addition of more stars, automatic controls that allowed the programming of complete shows, and a shift to fiber optics and LED lighting . Zeiss still produces planetariums in a variety of configurations for different size domes. 
+Today more than 4,000 planetariums are in operation globally. A planetarium is often the first place where children connect what they see in the night sky to a broader science and an understanding of the universe. My hometown of Richmond, Va., opened its first planetarium in April 1983 at the Science Museum of Virginia. That was a bit late in the big scheme of things, but just in time to wow me as a kid. I still remember the first show I saw, narrated by an animatronic Mark Twain with a focus on the 1986 visit of Halley’s Comet. 
+By then the museum also had a giant OmniMax screen that let me soar over the Grand Canyon, watch beavers transform the landscape, and swim with whale sharks, all from the comfort of my reclining seat. No wonder the museum is where I got my start as a public historian of science and technology. I began volunteering there at age 14 and have never looked back. 
+ Part of a continuing series looking at historical artifacts that embrace the boundless potential of technology. 
+ An abridged version of this article appears in the May 2024 print issue as “A Planetarium Is Born.” 
+ References
+In 2023, the Deutsches Museum celebrated the centennial of its planetarium, with the exhibition 100 Years of the Planetarium , which included artifacts such as astrolabes and armillary spheres as well as a star show in a specially built planetarium dome.
+ I am always appreciative of corporations that recognize their own history and maintain robust archives. Zeiss has a wonderful collection of historic photos online with detailed descriptions.
+I also consulted The Zeiss Works and the Carl Zeiss Foundation in Jena by Felix Auerbach, although I read an English translation that was in the Robert B. Ariail Collection of Historical Astronomy , part of the University of South Carolina’s special collections. 
+From Your Site Articles 
+ Electronically Assisted Astronomy on the Cheap › 
+ What We Lose When We Lose Museums › 
+ The Marimba Virtuoso’s Desktop Planetarium › 
+Related Articles Around the Web 
+ Planetariums - How it all began | ZEISS › 
+ astronomy carl zeiss company deutsches museum museums past forward planetarium science education type:departments 
+ Allison Marsh 
+ Allison Marsh is a professor in Women and Gender Studies at the University of South Carolina and codirector of the university’s Ann Johnson Institute for Science, Technology & Society. She combines her interests in engineering, history, and museum objects to write the Past Forward column, which tells the story of technology through historical artifacts. Marsh is currently working on a book on the history of women in electrical engineering. 
+The Conversation (1) 
+ Wim L C Rutten 09 May, 2024 
+ M
+Hi Allison, maybe you are not aware of the first planetarium, built in 1774, by Eise Eysinga in Franeker, the Netherlands. It is still working perfectly and recognised as World Heritage Monument by Unesco. Albeit it 2dimensional, not 3D, like the Zeiss versions of your article. Regards, Wim Rutten. 
+ 0 
+ Replies
+ Hide replies
+Show More Replies 
+ AI News Computing 
+ AWS Bets Formal Logic Can Keep AI Agents in Line
+ 23h 
+4 min read 
+ AI Robotics Sponsored Article 
+ 28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?
+ 16 Nov 2026 
+4 min read 
+ Semiconductors Energy Opinion 
+ Glenn Zorpette: The Editor Who Went to See for Himself
+ 01 Dec 2026 
+3 min read 
+ Related Stories
+ History of Technology Magazine Past Forward Article December 2026 Consumer Electronics 
+ The Inventor of the Erector Set Believed Toys Were Transformative
+ History of Technology Magazine Energy Past Forward Article November 2026 Transportation 
+ When Electric Cars Were for Women
+ History of Technology Magazine Past Forward Article Computing October 2026 
+ A Brief History of the Bloomberg Terminal
+ 

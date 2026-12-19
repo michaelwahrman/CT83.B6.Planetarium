@@ -1,0 +1,162 @@
+{
+ "checks": 20800,
+ "maxErrDeg": 0.001985779494750613,
+ "worst": {
+  "hr": 424,
+  "name": "1Alp UMi",
+  "lat": -89,
+  "lst": 270,
+  "year": 14000
+ },
+ "polarAxisMaxErrDeg": 8.537736462515939e-7,
+ "maxUncompensatedParallaxDeg": 6.423726726256479,
+ "dailyTrace": [
+  {
+   "lst": 0,
+   "polarisAlt": 41.213,
+   "polarisAz": 0.605,
+   "vegaAlt": 30.415,
+   "vegaWantAlt": 30.415,
+   "vegaAz": 296.958,
+   "vegaWantAz": 296.958
+  },
+  {
+   "lst": 30,
+   "polarisAlt": 41.384,
+   "polarisAz": 0.237,
+   "vegaAlt": 11.668,
+   "vegaWantAlt": 11.668,
+   "vegaAz": 311.833,
+   "vegaWantAz": 311.833
+  },
+  {
+   "lst": 60,
+   "polarisAlt": 41.392,
+   "polarisAz": 359.804,
+   "vegaAlt": -2.652,
+   "vegaWantAlt": -2.652,
+   "vegaAz": 330.283,
+   "vegaWantAz": 330.283
+  },
+  {
+   "lst": 90,
+   "polarisAlt": 41.235,
+   "polarisAz": 359.424,
+   "vegaAlt": -9.945,
+   "vegaWantAlt": -9.945,
+   "vegaAz": 352.534,
+   "vegaWantAz": 352.534
+  },
+  {
+   "lst": 120,
+   "polarisAlt": 40.956,
+   "polarisAz": 359.202,
+   "vegaAlt": -8.232,
+   "vegaWantAlt": -8.232,
+   "vegaAz": 16.042,
+   "vegaWantAz": 16.042
+  },
+  {
+   "lst": 150,
+   "polarisAlt": 40.631,
+   "polarisAz": 359.195,
+   "vegaAlt": 1.971,
+   "vegaWantAlt": 1.971,
+   "vegaAz": 37.017,
+   "vegaWantAz": 37.017
+  },
+  {
+   "lst": 180,
+   "polarisAlt": 40.347,
+   "polarisAz": 359.402,
+   "vegaAlt": 18.206,
+   "vegaWantAlt": 18.206,
+   "vegaAz": 54.016,
+   "vegaWantAz": 54.016
+  },
+  {
+   "lst": 210,
+   "polarisAlt": 40.178,
+   "polarisAz": 359.767,
+   "vegaAlt": 38.057,
+   "vegaWantAlt": 38.057,
+   "vegaAz": 67.927,
+   "vegaWantAz": 67.927
+  },
+  {
+   "lst": 240,
+   "polarisAlt": 40.17,
+   "polarisAz": 0.193,
+   "vegaAlt": 59.878,
+   "vegaWantAlt": 59.878,
+   "vegaAz": 80.651,
+   "vegaWantAz": 80.651
+  },
+  {
+   "lst": 270,
+   "polarisAlt": 40.324,
+   "polarisAz": 0.568,
+   "vegaAlt": 82.477,
+   "vegaWantAlt": 82.477,
+   "vegaAz": 102.143,
+   "vegaWantAz": 102.143
+  },
+  {
+   "lst": 300,
+   "polarisAlt": 40.601,
+   "polarisAz": 0.794,
+   "vegaAlt": 74.127,
+   "vegaWantAlt": 74.127,
+   "vegaAz": 269.566,
+   "vegaWantAz": 269.566
+  },
+  {
+   "lst": 330,
+   "polarisAlt": 40.926,
+   "polarisAz": 0.809,
+   "vegaAlt": 51.656,
+   "vegaWantAlt": 51.656,
+   "vegaAz": 284.097,
+   "vegaWantAz": 284.097
+  }
+ ],
+ "pixel": [
+  {
+   "hr": 424,
+   "name": "1Alp UMi",
+   "alt": 40.41,
+   "az": 0.66,
+   "screen": [
+    429,
+    577
+   ],
+   "peakRGBsum": 765,
+   "peakOffsetPx": [
+    -1,
+    0
+   ],
+   "elsewhereRGBsum": 63
+  },
+  {
+   "hr": 7001,
+   "name": "3Alp Lyr",
+   "alt": 87.98,
+   "az": 192.19,
+   "screen": [
+    608,
+    610
+   ],
+   "peakRGBsum": 765,
+   "peakOffsetPx": [
+    -1,
+    -1
+   ],
+   "elsewhereRGBsum": 63
+  },
+  {
+   "hr": 1708,
+   "name": "13Alp Aur",
+   "note": "below horizon"
+  }
+ ]
+}
